@@ -4,8 +4,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#ffffff" name="theme-color"/>
-<title>Owner Admin Panel | Balaji Pet Shop &amp; Dog Kennel - Lucknow</title>
-<meta content="Owner product management console for Balaji Pet Shop &amp; Dog Kennel." name="description"/>
+<title>Demo Product Editor | Balaji Pet Shop &amp; Dog Kennel - Lucknow</title>
+<meta content="Browser-only demo product management editor for Balaji Pet Shop &amp; Dog Kennel." name="description"/>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff790e'/%3E%3Cellipse cx='17' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cellipse cx='27' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='38' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='47' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cpath d='M32 29c-8.2 0-15.2 6.2-15.2 13.4 0 4.6 3.9 8 9 8 2.6 0 4.2-1 6.2-1s3.6 1 6.2 1c5.1 0 9-3.4 9-8C47.2 35.2 40.2 29 32 29z' fill='%23fff'/%3E%3C/svg%3E"/>
 <style>
   :root {
@@ -105,17 +105,6 @@
   .banner.err { background: var(--err-bg); border-color: #fecaca; color: var(--err); }
   .banner.warn { background: var(--cream); border-color: #ffd8b3; color: #9a3412; }
 
-  .login-card {
-    max-width: 540px;
-    margin: 18px auto 26px;
-    padding: 26px;
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    background: linear-gradient(155deg, #fff 0%, #f8fbff 100%);
-    box-shadow: 0 12px 28px rgba(16, 43, 67, .07);
-  }
-  .login-card h1 { margin: 0 0 8px; font-size: 24px; color: var(--navy); }
-  .login-card p { margin: 0 0 16px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
   .field { display: grid; gap: 6px; margin-bottom: 14px; }
   .field label { font-size: 12.5px; font-weight: 800; color: #334155; }
   .field input, .field select, .field textarea {
@@ -130,8 +119,6 @@
   }
   .field textarea { min-height: 82px; resize: vertical; line-height: 1.45; }
   .hint { font-size: 11.5px; color: var(--muted); line-height: 1.45; }
-  .login-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
-  .divider { border: 0; border-top: 1px solid #e7edf5; margin: 20px 0; }
 
   .stats-row {
     display: flex;
@@ -236,55 +223,25 @@
   <header>
     <a class="brand" href="index.html">
       <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-      <span>Balaji Pet Shop · Admin</span>
+      <span>Balaji Pet Shop · Demo Editor</span>
     </a>
     <div class="header-links">
       <a class="btn" href="index.html">View Live Site</a>
-      <button class="btn" hidden id="logoutBtn" type="button">Sign Out</button>
     </div>
   </header>
 
   <main>
     <div class="banner" hidden id="statusBanner" role="status"></div>
 
-    <!-- Owner Sign-In View (No hardcoded passwords, no DB required) -->
-    <section class="login-card" id="loginView">
-      <h1>Owner Sign In</h1>
-      <p>
-        Manage products directly on your GitHub Pages site (<strong>Dr-MrBot/pet-shop</strong>) with <strong>no database</strong> and <strong>no passwords stored in the repository</strong>.
-        Sign in with a GitHub fine-grained Personal Access Token scoped to <code>Contents: Read and write</code> on <code>Dr-MrBot/pet-shop</code> to publish changes live for all visitors.
-      </p>
-      <form id="loginForm">
-        <div class="field">
-          <label for="tokenInput">GitHub Personal Access Token</label>
-          <input autocomplete="off" id="tokenInput" placeholder="github_pat_... or ghp_..." required type="password"/>
-          <span class="hint">
-            Kept only in your current browser tab (<code>sessionStorage</code>) and sent exclusively to <code>api.github.com</code>.
-            Create one at GitHub → Settings → Developer settings → Fine-grained tokens.
-          </span>
-        </div>
-        <div class="login-actions">
-          <button class="btn btn-primary" id="loginSubmitBtn" type="submit">Sign In &amp; Connect Repo</button>
-          <button class="btn" id="localModeBtn" type="button">Preview Locally (No Token)</button>
-        </div>
-      </form>
-      <hr class="divider"/>
-      <p class="hint" style="margin:0">
-        <strong>Security note:</strong> GitHub Pages serves static files only (it does not execute PHP). Never commit passwords or tokens into a public GitHub repository.
-        In Local Preview mode you can test edits in this browser and download <code>products.json</code> to upload manually.
-      </p>
-    </section>
-
-    <!-- Admin Dashboard -->
-    <section hidden id="adminView">
+    <!-- Admin Demo Editor -->
+    <section id="adminView">
       <div class="stats-row">
         <div class="stats-badges">
-          <span class="badge live" id="modeBadge">Connected</span>
+          <span class="badge draft" id="modeBadge">Demo Editor · Browser Only</span>
           <span class="badge" id="totalCountBadge">0 items</span>
-          <span class="badge draft" hidden id="unsavedBadge">Unsaved changes</span>
+          <span class="badge draft" hidden id="unsavedBadge">Local draft active</span>
         </div>
         <div class="header-links">
-          <button class="btn btn-primary" hidden id="publishBtn" type="button">Publish Live to GitHub</button>
           <button class="btn btn-navy" id="downloadJsonBtn" type="button">Download products.json</button>
           <button class="btn" hidden id="discardDraftBtn" type="button">Discard Local Draft</button>
         </div>
@@ -327,7 +284,7 @@
               <label for="prodImgFile">Or Upload Photo (Auto-resized)</label>
               <input accept="image/*" id="prodImgFile" type="file"/>
               <img alt="Selected product preview" class="preview-img" hidden id="prodImgPreview"/>
-              <span class="hint" id="uploadHint">When connected to GitHub, uploaded photos commit directly into <code>images/uploads/</code>.</span>
+              <span class="hint">Uploaded photos are resized and saved inside your browser draft for instant preview (export <code>products.json</code> to keep changes).</span>
             </div>
             <div class="field">
               <label for="prodDesc">Description</label>
@@ -362,16 +319,11 @@
     </section>
   </main>
 
-  <footer>Balaji Pet Shop &amp; Dog Kennel · Alambagh, Lucknow · Owner Admin Console</footer>
+  <footer>Balaji Pet Shop &amp; Dog Kennel · Alambagh, Lucknow · Demo Product Editor (No Login Required)</footer>
 </div>
 
 <script>
 (function () {
-  const REPO_OWNER = 'Dr-MrBot';
-  const REPO_NAME = 'pet-shop';
-  const REPO_BRANCH = 'main';
-  const DATA_PATH = 'data/products.json';
-  const TOKEN_KEY = 'balaji_gh_admin_token';
   const DRAFT_KEY = 'balaji_admin_draft_products_v1';
 
   const CATEGORY_META = {
@@ -382,18 +334,8 @@
   };
 
   const statusBanner = document.getElementById('statusBanner');
-  const loginView = document.getElementById('loginView');
-  const adminView = document.getElementById('adminView');
-  const logoutBtn = document.getElementById('logoutBtn');
-  const loginForm = document.getElementById('loginForm');
-  const loginSubmitBtn = document.getElementById('loginSubmitBtn');
-  const tokenInput = document.getElementById('tokenInput');
-  const localModeBtn = document.getElementById('localModeBtn');
-
-  const modeBadge = document.getElementById('modeBadge');
   const totalCountBadge = document.getElementById('totalCountBadge');
   const unsavedBadge = document.getElementById('unsavedBadge');
-  const publishBtn = document.getElementById('publishBtn');
   const downloadJsonBtn = document.getElementById('downloadJsonBtn');
   const discardDraftBtn = document.getElementById('discardDraftBtn');
 
@@ -412,13 +354,8 @@
   const listFilter = document.getElementById('listFilter');
   const prodList = document.getElementById('prodList');
 
-  let authToken = '';
-  let githubUser = '';
   let catalog = [];
-  let fileSha = null;
-  let dirty = false;
   let uploadedDataUrl = '';
-  let uploadedFilename = '';
 
   function showStatus(msg, type) {
     statusBanner.textContent = msg;
@@ -449,45 +386,12 @@
     }
     discardDraftBtn.hidden = false;
     unsavedBadge.hidden = false;
-    dirty = true;
   }
 
   function clearDraft() {
     try { localStorage.removeItem(DRAFT_KEY); } catch {}
     discardDraftBtn.hidden = true;
     unsavedBadge.hidden = true;
-    dirty = false;
-  }
-
-  function utf8ToBase64(str) {
-    const bytes = new TextEncoder().encode(str);
-    let binary = '';
-    const chunk = 0x8000;
-    for (let i = 0; i < bytes.length; i += chunk) {
-      binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
-    }
-    return btoa(binary);
-  }
-
-  function base64ToUtf8(b64) {
-    const clean = b64.replace(/\s+/g, '');
-    const binary = atob(clean);
-    const bytes = new Uint8Array(binary.length);
-    for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-    return new TextDecoder().decode(bytes);
-  }
-
-  async function ghRequest(endpoint, options) {
-    const headers = Object.assign({
-      Accept: 'application/vnd.github+json',
-      Authorization: 'Bearer ' + authToken
-    }, (options && options.headers) || {});
-    const res = await fetch('https://api.github.com' + endpoint, Object.assign({}, options, { headers }));
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      throw new Error(data.message || ('GitHub API error ' + res.status));
-    }
-    return data;
   }
 
   function renderCatalog() {
@@ -537,7 +441,7 @@
         catalog = catalog.filter((p) => p.id !== item.id);
         saveDraft();
         renderCatalog();
-        showStatus('Removed "' + item.name + '". ' + (authToken ? 'Click "Publish Live to GitHub" to update the live site.' : 'Download products.json to apply permanently.'), 'warn');
+        showStatus('Removed "' + item.name + '" in this browser preview. Click "Download products.json" to save permanently.', 'warn');
       });
 
       row.append(img, meta, delBtn);
@@ -552,102 +456,34 @@
     return Array.isArray(data.products) ? data.products : [];
   }
 
-  async function enterDashboard(connected) {
-    loginView.hidden = true;
-    adminView.hidden = false;
-    logoutBtn.hidden = false;
-
-    if (connected) {
-      modeBadge.textContent = 'GitHub connected (@' + githubUser + ')';
-      modeBadge.className = 'badge live';
-      publishBtn.hidden = false;
-    } else {
-      modeBadge.textContent = 'Local Preview Mode';
-      modeBadge.className = 'badge draft';
-      publishBtn.hidden = true;
-    }
-
+  async function initDemoEditor() {
     try {
       const rawDraft = localStorage.getItem(DRAFT_KEY);
       if (rawDraft) {
         const draft = JSON.parse(rawDraft);
         if (draft && Array.isArray(draft.products)) {
           catalog = draft.products;
-          dirty = true;
           discardDraftBtn.hidden = false;
           unsavedBadge.hidden = false;
           renderCatalog();
-          showStatus('Loaded your local draft edits. Click "Publish Live to GitHub" or "Discard Local Draft".', 'warn');
+          showStatus('Demo Editor active — loaded your local browser draft. Open any category page to preview, download products.json, or click "Discard Local Draft".', 'warn');
           return;
         }
       }
     } catch {}
 
-    if (connected) {
-      const fileData = await ghRequest('/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + DATA_PATH + '?ref=' + REPO_BRANCH);
-      fileSha = fileData.sha;
-      const parsed = JSON.parse(base64ToUtf8(fileData.content || ''));
-      catalog = Array.isArray(parsed.products) ? parsed.products : [];
-      showStatus('Signed in as @' + githubUser + '. Changes you publish go live automatically on GitHub Pages.', 'ok');
-    } else {
+    try {
       catalog = await loadCatalogFromSite();
-      showStatus('Local Preview mode active. Add/remove products to preview in this browser, then download products.json.', '');
-    }
-    renderCatalog();
-  }
-
-  async function connectWithToken(token) {
-    authToken = token.trim();
-    if (!authToken) throw new Error('Please enter a GitHub Personal Access Token.');
-    const user = await ghRequest('/user');
-    const repo = await ghRequest('/repos/' + REPO_OWNER + '/' + REPO_NAME);
-    if (!repo.permissions || !repo.permissions.push) {
-      throw new Error('This token does not have write (Contents: Read and write) permission for ' + REPO_OWNER + '/' + REPO_NAME + '.');
-    }
-    githubUser = user.login || 'owner';
-    try { sessionStorage.setItem(TOKEN_KEY, authToken); } catch {}
-    await enterDashboard(true);
-  }
-
-  loginForm.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    loginSubmitBtn.disabled = true;
-    showStatus('Verifying token with GitHub…', '');
-    try {
-      await connectWithToken(tokenInput.value);
-      tokenInput.value = '';
-    } catch (err) {
-      authToken = '';
-      showStatus('Sign-in failed: ' + err.message, 'err');
-    } finally {
-      loginSubmitBtn.disabled = false;
-    }
-  });
-
-  localModeBtn.addEventListener('click', async () => {
-    authToken = '';
-    try {
-      await enterDashboard(false);
+      renderCatalog();
+      showStatus('Demo Editor active (no login required). Add or remove products to preview instantly across the site in this browser, or click "Download products.json" to save changes.', '');
     } catch (err) {
       showStatus('Could not load catalog: ' + err.message, 'err');
     }
-  });
-
-  logoutBtn.addEventListener('click', () => {
-    authToken = '';
-    githubUser = '';
-    fileSha = null;
-    try { sessionStorage.removeItem(TOKEN_KEY); } catch {}
-    adminView.hidden = true;
-    loginView.hidden = false;
-    logoutBtn.hidden = true;
-    showStatus('Signed out cleanly. Token cleared from browser memory.', 'ok');
-  });
+  }
 
   // Auto-resize uploaded image into compact JPEG (max 960x720)
   prodImgFile.addEventListener('change', () => {
     uploadedDataUrl = '';
-    uploadedFilename = '';
     const file = prodImgFile.files && prodImgFile.files[0];
     if (!file) { prodImgPreview.hidden = true; return; }
     if (!file.type.startsWith('image/')) {
@@ -669,7 +505,6 @@
         canvas.height = h;
         canvas.getContext('2d').drawImage(img, 0, 0, w, h);
         uploadedDataUrl = canvas.toDataURL('image/jpeg', 0.82);
-        uploadedFilename = slugify(file.name.replace(/\.[^.]+$/, '')) + '-' + Date.now() + '.jpg';
         prodImgPreview.src = uploadedDataUrl;
         prodImgPreview.hidden = false;
       };
@@ -678,120 +513,55 @@
     reader.readAsDataURL(file);
   });
 
-  async function uploadImageToGitHub(dataUrl, filename) {
-    const base64Body = dataUrl.split(',')[1];
-    const repoPath = 'images/uploads/' + filename;
-    await ghRequest('/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + repoPath, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        message: 'Upload product image ' + filename + ' via admin panel',
-        content: base64Body,
-        branch: REPO_BRANCH
-      })
-    });
-    return repoPath;
-  }
-
-  addForm.addEventListener('submit', async (e) => {
+  addForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const cat = prodCategory.value;
     const name = (prodName.value || '').trim();
     if (!name) return;
 
-    const submitBtn = addForm.querySelector('button[type="submit"]');
-    submitBtn.disabled = true;
+    const defaults = {
+      dogs: 'images/Dogs/02_Golden_Retriever.jpg',
+      cats: 'images/Cats/06_Maine_Coon_Kitten.jpg',
+      food: 'images/Food/01_Dog_Food.jpg',
+      accessories: 'images/Accessories/00_Toys_Accessories_Group.jpg'
+    };
+    const finalImg = uploadedDataUrl || (prodImgUrl.value || '').trim() || defaults[cat] || 'images/hero_pets.jpg';
 
-    try {
-      let finalImg = (prodImgUrl.value || '').trim();
-      if (uploadedDataUrl) {
-        if (authToken) {
-          showStatus('Uploading photo to GitHub…', '');
-          finalImg = await uploadImageToGitHub(uploadedDataUrl, uploadedFilename);
-        } else {
-          finalImg = uploadedDataUrl;
-        }
-      }
-      if (!finalImg) {
-        const defaults = {
-          dogs: 'images/Dogs/02_Golden_Retriever.jpg',
-          cats: 'images/Cats/06_Maine_Coon_Kitten.jpg',
-          food: 'images/Food/01_Dog_Food.jpg',
-          accessories: 'images/Accessories/00_Toys_Accessories_Group.jpg'
-        };
-        finalImg = defaults[cat] || 'images/hero_pets.jpg';
-      }
-
-      let id = slugify(name);
-      while (catalog.some((p) => p.id === id)) {
-        id = slugify(name) + '-' + Math.floor(Math.random() * 900 + 100);
-      }
-
-      const meta = CATEGORY_META[cat] || { label: cat, back: 'index.html' };
-      const group = (prodGroup.value || '').trim().toLowerCase();
-      const bullets = (prodBullets.value || '')
-        .split('\n')
-        .map((line) => line.trim())
-        .filter(Boolean);
-
-      catalog.push({
-        id,
-        name,
-        category: cat,
-        categoryLabel: (prodBadge.value || '').trim() || meta.label,
-        back: meta.back,
-        img: finalImg,
-        group,
-        search: (name + ' ' + group + ' ' + cat).toLowerCase(),
-        highlights: [
-          ['Category', (prodBadge.value || '').trim() || meta.label],
-          ['Availability', 'Contact for availability (Lucknow)']
-        ],
-        desc: (prodDesc.value || '').trim() || 'Available at Balaji Pet Shop & Dog Kennel, Alambagh, Lucknow. Contact us on WhatsApp or call for details.',
-        bullets
-      });
-
-      saveDraft();
-      renderCatalog();
-      addForm.reset();
-      uploadedDataUrl = '';
-      uploadedFilename = '';
-      prodImgPreview.hidden = true;
-      showStatus('Added "' + name + '". ' + (authToken ? 'Click "Publish Live to GitHub" to push live for all visitors!' : 'Preview it on the category page or download products.json.'), 'ok');
-    } catch (err) {
-      showStatus('Could not add product: ' + err.message, 'err');
-    } finally {
-      submitBtn.disabled = false;
+    let id = slugify(name);
+    while (catalog.some((p) => p.id === id)) {
+      id = slugify(name) + '-' + Math.floor(Math.random() * 900 + 100);
     }
-  });
 
-  publishBtn.addEventListener('click', async () => {
-    if (!authToken) return;
-    publishBtn.disabled = true;
-    showStatus('Publishing catalog live to GitHub…', '');
-    try {
-      // Refresh latest SHA right before committing
-      const current = await ghRequest('/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + DATA_PATH + '?ref=' + REPO_BRANCH);
-      fileSha = current.sha;
-      const jsonText = JSON.stringify({ updatedAt: new Date().toISOString().slice(0, 10), products: catalog }, null, 2) + '\n';
-      const updated = await ghRequest('/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + DATA_PATH, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          message: 'Update product catalog via admin panel (' + catalog.length + ' items)',
-          content: utf8ToBase64(jsonText),
-          sha: fileSha,
-          branch: REPO_BRANCH
-        })
-      });
-      fileSha = updated.content && updated.content.sha ? updated.content.sha : fileSha;
-      clearDraft();
-      showStatus('Published live to GitHub! GitHub Pages will reflect the changes for all visitors in ~30–60 seconds.', 'ok');
-    } catch (err) {
-      showStatus('Publish failed: ' + err.message, 'err');
-    } finally {
-      publishBtn.disabled = false;
-    }
+    const meta = CATEGORY_META[cat] || { label: cat, back: 'index.html' };
+    const group = (prodGroup.value || '').trim().toLowerCase();
+    const bullets = (prodBullets.value || '')
+      .split('\n')
+      .map((line) => line.trim())
+      .filter(Boolean);
+
+    catalog.push({
+      id,
+      name,
+      category: cat,
+      categoryLabel: (prodBadge.value || '').trim() || meta.label,
+      back: meta.back,
+      img: finalImg,
+      group,
+      search: (name + ' ' + group + ' ' + cat).toLowerCase(),
+      highlights: [
+        ['Category', (prodBadge.value || '').trim() || meta.label],
+        ['Availability', 'Contact for availability (Lucknow)']
+      ],
+      desc: (prodDesc.value || '').trim() || 'Available at Balaji Pet Shop & Dog Kennel, Alambagh, Lucknow. Contact us on WhatsApp or call for details.',
+      bullets
+    });
+
+    saveDraft();
+    renderCatalog();
+    addForm.reset();
+    uploadedDataUrl = '';
+    prodImgPreview.hidden = true;
+    showStatus('Added "' + name + '". Preview it on the category page in this browser or download products.json to apply permanently.', 'ok');
   });
 
   downloadJsonBtn.addEventListener('click', () => {
@@ -802,21 +572,14 @@
     a.download = 'products.json';
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1500);
-    showStatus('Downloaded products.json. Upload it to data/products.json in Dr-MrBot/pet-shop to publish.', 'ok');
+    showStatus('Downloaded products.json. Replace data/products.json in Dr-MrBot/pet-shop to apply permanently.', 'ok');
   });
 
   discardDraftBtn.addEventListener('click', async () => {
     if (!window.confirm('Discard your local draft and reload the published catalog?')) return;
     clearDraft();
     try {
-      if (authToken) {
-        const fileData = await ghRequest('/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + DATA_PATH + '?ref=' + REPO_BRANCH);
-        fileSha = fileData.sha;
-        const parsed = JSON.parse(base64ToUtf8(fileData.content || ''));
-        catalog = Array.isArray(parsed.products) ? parsed.products : [];
-      } else {
-        catalog = await loadCatalogFromSite();
-      }
+      catalog = await loadCatalogFromSite();
       renderCatalog();
       showStatus('Local draft discarded. Showing published catalog.', 'ok');
     } catch (err) {
@@ -827,15 +590,7 @@
   listSearch.addEventListener('input', renderCatalog);
   listFilter.addEventListener('change', renderCatalog);
 
-  // Resume active tab session if token is already in sessionStorage
-  try {
-    const savedToken = sessionStorage.getItem(TOKEN_KEY);
-    if (savedToken) {
-      connectWithToken(savedToken).catch(() => {
-        try { sessionStorage.removeItem(TOKEN_KEY); } catch {}
-      });
-    }
-  } catch {}
+  initDemoEditor();
 })();
 </script>
 </body>

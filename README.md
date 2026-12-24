@@ -16,7 +16,7 @@ Responsive website for **Balaji Pet Shop & Dog Kennel** (Jafar Khera, Krishna Na
 - `accessories.html` — Toys, beds, collars, and leashes.
 - `details.html` — Full pet/product profile page with synced favourites (`localStorage`), allowlisted back links, and direct inquiry.
 - `data/products.json` — Single-file JSON catalog (no database required) loaded dynamically by all category and details pages.
-- `admin.html` — Zero-database Owner Admin Panel to add/remove products and upload images directly to `Dr-MrBot/pet-shop` (via a GitHub fine-grained Personal Access Token stored only in `sessionStorage`—never committed to the repo) or preview locally and download `products.json`.
+- `admin.html` — Instant no-login Demo Editor to add/remove products and preview photo uploads in the browser (`localStorage` draft across all pages) and download `products.json`.
 
 ## Optional Live Google Reviews Backend (`server/`)
 
