@@ -213,12 +213,33 @@
   .review-text{margin:0;color:#425268;font-size:13px;line-height:1.58;overflow-wrap:anywhere}
   .review-reply{margin-top:11px;padding:10px 12px;border-left:3px solid #4285f4;border-radius:0 11px 11px 0;background:#f4f8ff;color:#52647a;font-size:12px;line-height:1.5}
   .review-reply strong{display:block;color:#244c79;margin-bottom:3px}
+  .review-photos{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+  .review-photo-btn{padding:0;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;width:74px;height:58px;cursor:zoom-in;background:#eef2f7;flex:0 0 auto;transition:transform .16s,box-shadow .16s}
+  .review-photo-btn:hover{transform:scale(1.05);box-shadow:0 6px 14px rgba(16,43,67,.16)}
+  .review-photo-btn img{width:100%;height:100%;object-fit:cover;display:block}
+  .review-breakdown{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:11.5px;color:#52647a;font-weight:700}
+  .review-breakdown span{padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #f0dcc3}
+  .reviews-maps-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 20px;border-radius:999px;background:#1a73e8;color:#fff;font-size:13px;font-weight:800;text-decoration:none;box-shadow:0 6px 16px rgba(26,115,232,.24);transition:transform .18s,background .18s}
+  .reviews-maps-link:hover{background:#1558b0;transform:translateY(-2px)}
+  .reviews-showcase-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .reviews-showcase-meta{display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:#f4f8ff;border:1px solid #d7e6fb;font-size:13px;font-weight:800;color:#122641}
+  .reviews-showcase-meta .proof-stars{color:#f5a400;letter-spacing:1px;font-size:15px}
+  .reviews-showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .reviews-showcase-grid .review-card:first-child{grid-column:span 2}
+  .reviews-showcase-actions{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .photo-lightbox{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,14,25,.88);backdrop-filter:blur(6px)}
+  .photo-lightbox.open{display:flex}
+  .photo-lightbox img{max-width:min(94vw,860px);max-height:86vh;border-radius:16px;box-shadow:0 24px 70px rgba(0,0,0,.5)}
+  .photo-lightbox-close{position:fixed;top:16px;right:16px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
+  .photo-lightbox-close:hover{background:rgba(255,255,255,.28)}
+  @media(max-width:960px){.reviews-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reviews-showcase-grid .review-card:first-child{grid-column:span 2}}
+  @media(max-width:720px){.reviews-showcase-grid{grid-template-columns:1fr}.reviews-showcase-grid .review-card:first-child{grid-column:auto}}
   .review-empty,.review-error,.review-loading{grid-column:1/-1;padding:24px 18px;border:1px dashed #d6e0eb;border-radius:18px;background:#f8fafc;text-align:center;color:#536478;font-size:13px;line-height:1.6}
   .review-empty strong,.review-error strong{display:block;color:#17304a;margin-bottom:6px;font-size:14.5px}
   .review-retry{margin-top:12px;border:0;border-radius:999px;padding:9px 18px;background:#102b43;color:#fff;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
   .review-retry:hover{background:#194061}
   .review-spinner{width:28px;height:28px;margin:0 auto 10px;border:3px solid #dce8f8;border-top-color:#4285f4;border-radius:50%;animation:reviewSpin .8s linear infinite}
-  .reviews-more-wrap{display:flex;justify-content:center;padding:16px 0 2px}
+  .reviews-more-wrap{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:16px 0 2px}
   .reviews-more{border:0;border-radius:999px;padding:12px 22px;background:#122d49;color:#fff;font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:transform .2s,background .2s}
   .reviews-more:hover{transform:translateY(-2px);background:#1b456c}
   .reviews-more:disabled{opacity:.55;cursor:wait}
@@ -489,12 +510,41 @@
     </div>
   </section>
 
+  <section aria-labelledby="customer-reviews-title" class="section" id="reviews">
+    <div class="container">
+      <div class="section-heading">
+        <span class="heading-line"></span>
+        <svg aria-hidden="true" class="paw-icon" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
+        <h2 id="customer-reviews-title">Google Customer Reviews</h2>
+        <svg aria-hidden="true" class="paw-icon" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
+        <span class="heading-line"></span>
+      </div>
+      <div class="reviews-showcase-head">
+        <div class="reviews-showcase-meta">
+          <span aria-hidden="true" class="google-g" style="font-size:20px">G</span>
+          <span aria-label="4.9 out of 5 stars" class="proof-stars">★★★★★</span>
+          <span>4.9 · 68 Google Reviews</span>
+        </div>
+        <div class="review-breakdown">
+          <span>5★ 66</span>
+          <span>3★ 1</span>
+          <span>1★ 1</span>
+        </div>
+      </div>
+      <div class="reviews-showcase-grid" id="reviews-showcase-grid"></div>
+      <div class="reviews-showcase-actions">
+        <button aria-controls="reviews-modal" aria-haspopup="dialog" class="reviews-button" id="open-reviews-top" type="button">Filter &amp; View Reviews <span aria-hidden="true">➜</span></button>
+        <a class="reviews-maps-link" href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!4m8!3m7!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!9m1!1b1!16s%2Fg%2F11ssj_lg_m" rel="noopener noreferrer" target="_blank">Read all 68 reviews on Google Maps ↗</a>
+      </div>
+    </div>
+  </section>
+
   <section class="container location-strip" id="contact">
     <div class="location-copy">
       <svg aria-hidden="true" class="location-paw" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-      <div><h2>Visit Our Shop Today!</h2><p>Alambagh, Lucknow — Because They Deserve the Best…</p></div>
+      <div><h2>Visit Our Shop Today!</h2><p>Jafar Khera, Krishna Nagar, Alambagh, Lucknow, UP 226023 · Open 24 hours</p></div>
     </div>
-    <a class="button-orange find-button" href="https://www.google.com/maps/search/?api=1&amp;query=Balaji+Pet+Shop+Dog+Kennel+Alambagh+Lucknow" rel="noopener noreferrer" target="_blank">
+    <a class="button-orange find-button" href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!3m1!4b1!4m6!3m5!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!16s%2Fg%2F11ssj_lg_m" rel="noopener noreferrer" target="_blank">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
       <span>Find Us</span>
       <span aria-hidden="true">➜</span>
@@ -539,9 +589,9 @@
       <section aria-label="Google customer reviews" class="google-reviews">
         <div class="reviews-copy">
           <div class="reviews-brand"><span aria-hidden="true" class="google-g">G</span> Google Reviews</div>
-          <p>See what our customers say!</p>
+          <p>Verified reviews from happy pet families!</p>
         </div>
-        <div class="reviews-proof"><span aria-label="4.9 out of 5 stars" class="proof-stars">★★★★★</span><span>4.9 (61 Reviews)</span></div>
+        <div class="reviews-proof"><span aria-label="4.9 out of 5 stars" class="proof-stars">★★★★★</span><span>4.9 (68 Reviews)</span></div>
         <button aria-controls="reviews-modal" aria-haspopup="dialog" class="reviews-button" id="open-reviews" type="button">View Reviews <span aria-hidden="true">➜</span></button>
       </section>
     </div>
@@ -556,18 +606,25 @@
   <div class="reviews-dialog">
     <button aria-label="Close reviews" class="reviews-close" id="close-reviews" type="button">×</button>
     <div class="reviews-head">
-      <div class="reviews-kicker"><span aria-hidden="true" class="google-g">G</span> Verified customer feedback</div>
+      <div class="reviews-kicker"><span aria-hidden="true" class="google-g">G</span> Real Google Maps reviews</div>
       <h2 id="reviews-modal-title">Loved by pet families</h2>
-      <p class="reviews-subtitle">Real feedback from customers of Balaji Pet Shop &amp; Dog Kennel, Lucknow.</p>
+      <p class="reviews-subtitle">Exact customer reviews &amp; photos from Balaji Pet Shop &amp; Dog Kennel, Jafar Khera, Krishna Nagar, Alambagh, Lucknow.</p>
     </div>
     <div class="reviews-summary" id="reviews-summary">
       <div class="reviews-score">
-        <strong id="reviews-average">—</strong>
-        <div aria-label="Google star rating" class="reviews-stars" id="reviews-average-stars">☆☆☆☆☆</div>
+        <strong id="reviews-average">4.9</strong>
+        <div aria-label="4.9 out of 5 stars" class="reviews-stars" id="reviews-average-stars">★★★★★</div>
       </div>
       <div class="reviews-summary-copy">
-        <strong id="reviews-count">Loading Google reviews…</strong>
-        <span id="reviews-summary-note">Customer experiences, fetched from our verified Google Business Profile.</span>
+        <strong id="reviews-count">68 Google reviews</strong>
+        <span id="reviews-summary-note">Featured public reviews with real customer photos extracted from Google Maps.</span>
+        <div class="review-breakdown">
+          <span>5★ 66</span>
+          <span>4★ 0</span>
+          <span>3★ 1</span>
+          <span>2★ 0</span>
+          <span>1★ 1</span>
+        </div>
       </div>
     </div>
     <div class="reviews-toolbar">
@@ -582,16 +639,20 @@
           <option value="1">1 star</option>
         </select>
       </div>
-      <span aria-live="polite" class="reviews-status" id="reviews-status">Connecting securely…</span>
+      <span aria-live="polite" class="reviews-status" id="reviews-status">5 featured reviews shown</span>
     </div>
-    <div aria-live="polite" class="reviews-list" id="reviews-content">
-      <div class="review-loading"><div class="review-spinner"></div>Loading genuine Google reviews…</div>
-    </div>
+    <div aria-live="polite" class="reviews-list" id="reviews-content"></div>
     <div class="reviews-more-wrap">
       <button class="reviews-more" hidden id="reviews-more" type="button">Load more reviews</button>
+      <a class="reviews-maps-link" href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!4m8!3m7!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!9m1!1b1!16s%2Fg%2F11ssj_lg_m" rel="noopener noreferrer" target="_blank">Read all 68 reviews on Google Maps ↗</a>
     </div>
-    <p class="reviews-attribution">Reviews are provided by Google. Reviewer names and available profile-photo attributions are shown with their reviews. This panel keeps browsing on our website.</p>
+    <p class="reviews-attribution">Reviews and customer photos sourced from the public Google Maps listing for Balaji Pet Shop &amp; Dog Kennel - Lucknow. Live pagination for all 68 reviews activates automatically when the optional Node.js backend is configured.</p>
   </div>
+</div>
+
+<div aria-hidden="true" aria-label="Customer review photo preview" aria-modal="true" class="photo-lightbox" id="photo-lightbox" role="dialog">
+  <button aria-label="Close photo preview" class="photo-lightbox-close" id="photo-lightbox-close" type="button">×</button>
+  <img alt="Customer uploaded review photo" id="photo-lightbox-img"/>
 </div>
 
 <script>
@@ -732,8 +793,10 @@
     // Google Business Profile reviews modal (never redirects away)
     const reviewsModal = document.getElementById('reviews-modal');
     const openReviews = document.getElementById('open-reviews');
+    const openReviewsTop = document.getElementById('open-reviews-top');
     const closeReviews = document.getElementById('close-reviews');
     const reviewsContent = document.getElementById('reviews-content');
+    const reviewsShowcaseGrid = document.getElementById('reviews-showcase-grid');
     const reviewsAverage = document.getElementById('reviews-average');
     const reviewsAverageStars = document.getElementById('reviews-average-stars');
     const reviewsCount = document.getElementById('reviews-count');
@@ -741,12 +804,96 @@
     const reviewsStatus = document.getElementById('reviews-status');
     const reviewsFilter = document.getElementById('reviews-filter');
     const reviewsMore = document.getElementById('reviews-more');
+    const photoLightbox = document.getElementById('photo-lightbox');
+    const photoLightboxImg = document.getElementById('photo-lightbox-img');
+    const photoLightboxClose = document.getElementById('photo-lightbox-close');
+
+    // Exact public reviews & customer photos extracted verbatim from Google Maps listing
+    // (Balaji Pet Shop & Dog Kennel - Lucknow, 4.9/5 across 68 reviews).
+    const EMBEDDED_REVIEWS = [
+      {
+        reviewer: {
+          displayName: 'Abhijeet Jain',
+          meta: '7 reviews · 3 photos',
+          profilePhotoUrl: 'images/reviews/avatar_abhijeet.jpg'
+        },
+        starRating: 5,
+        relativeDate: '5 months ago',
+        comment: 'Had a great experience getting my 40 day old German Shepherd puppy from here. The puppy is healthy, active, has a beautiful coat, and settled in really well. You can tell he was well cared for before coming home.\n\nThe entire process was smooth, from the initial consultation to booking and pickup. I was originally planning to get a Golden Retriever, but since one wasn’t available, Chauhan Bhai patiently walked me through different options and helped me choose the perfect German Shepherd. The puppy I selected was ready for pickup the very next day.\n\nHe also included tonics, a food bowl, a collar, and starter food as complimentary gifts, which was a thoughtful touch and made the transition much easier.\n\nOverall, a genuine and trustworthy breeder. I highly recommend them to anyone looking for a healthy, well-raised puppy. Looking forward to bringing home more little fur friends from here in the future!',
+        photos: ['images/reviews/abhijeet_photo1.jpg'],
+        reviewReply: {
+          comment: 'I am so glad for your trust our service Nd thank you so much sir'
+        }
+      },
+      {
+        reviewer: {
+          displayName: 'Mr.Agarwal',
+          meta: '1 review · 1 photo',
+          profilePhotoUrl: 'images/reviews/avatar_agarwal.jpg'
+        },
+        starRating: 5,
+        relativeDate: '9 months ago',
+        comment: 'Absolutely thrilled with my recent hamster purchase from this pet shop! 🐹 This little golden hamster with its fluffy white patches and bright red eyes is the cutest pet ever—super healthy, active, and already loving its new home. The shop owner was super helpful, gave great care tips, and packaged everything safely. Fast delivery and the price was unbeatable for such quality.',
+        photos: ['images/reviews/agarwal_photo1.jpg'],
+        reviewReply: {
+          comment: 'Thank you so much sir for trusting our service 🙏🏻'
+        }
+      },
+      {
+        reviewer: {
+          displayName: 'Deshraj Sisodiya',
+          meta: 'Local Guide · 3 reviews · 24 photos',
+          profilePhotoUrl: 'images/reviews/avatar_deshraj.jpg'
+        },
+        starRating: 5,
+        relativeDate: '2 months ago',
+        comment: 'Best pet shop in India highly recommended',
+        photos: [
+          'images/reviews/deshraj_photo1.jpg',
+          'images/reviews/deshraj_photo2.jpg',
+          'images/reviews/deshraj_photo3.jpg',
+          'images/reviews/deshraj_photo4.jpg'
+        ],
+        reviewReply: {
+          comment: 'Thanks for trusting our pet service'
+        }
+      },
+      {
+        reviewer: {
+          displayName: 'Pankaj Kumar',
+          meta: '1 review',
+          profilePhotoUrl: 'images/reviews/avatar_pankaj.jpg'
+        },
+        starRating: 5,
+        relativeDate: '3 weeks ago',
+        comment: 'Best cat dog hamster rabbit and all pets bestest pet shop in lucknow and all over india',
+        photos: [],
+        reviewReply: {
+          comment: 'Thank you for trusting our service'
+        }
+      },
+      {
+        reviewer: {
+          displayName: 'Manas Mishra',
+          meta: '4 reviews · 1 photo',
+          profilePhotoUrl: 'images/reviews/avatar_manas.jpg'
+        },
+        starRating: 5,
+        relativeDate: '2 weeks ago',
+        comment: 'I bought a German Shepherd from him.prosess was smooth and pet is healthy and fit.',
+        photos: ['images/reviews/manas_photo1.jpg'],
+        reviewReply: {
+          comment: 'Thank you so much 😊'
+        }
+      }
+    ];
 
     const RATING_MAP = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
     let reviewsNextPage = null;
-    let reviewsLoaded = [];
+    let reviewsLoaded = EMBEDDED_REVIEWS.slice();
     let reviewsBusy = false;
-    let reviewsStarted = false;
+    let liveAttempted = false;
+    let activeTrigger = openReviews;
 
     function parseStarRating(value) {
       if (typeof value === 'number' && Number.isFinite(value)) {
@@ -770,22 +917,112 @@
       return typeof value === 'string' && value.trim() ? value.trim() : fallback;
     }
 
-    function showReviews() {
-      reviewsModal.classList.add('open');
-      reviewsModal.setAttribute('aria-hidden', 'false');
-      document.body.classList.add('reviews-modal-open');
-      closeReviews.focus();
-      if (!reviewsStarted) {
-        reviewsStarted = true;
-        loadGoogleReviews(false);
-      }
+    function openLightbox(src, alt) {
+      if (!photoLightbox || !photoLightboxImg) return;
+      photoLightboxImg.src = src;
+      photoLightboxImg.alt = alt || 'Customer uploaded review photo';
+      photoLightbox.classList.add('open');
+      photoLightbox.setAttribute('aria-hidden', 'false');
+      if (photoLightboxClose) photoLightboxClose.focus();
     }
 
-    function hideReviews() {
-      reviewsModal.classList.remove('open');
-      reviewsModal.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('reviews-modal-open');
-      openReviews.focus();
+    function closeLightbox() {
+      if (!photoLightbox) return;
+      photoLightbox.classList.remove('open');
+      photoLightbox.setAttribute('aria-hidden', 'true');
+      if (photoLightboxImg) photoLightboxImg.src = '';
+    }
+
+    function createReviewCard(review, index) {
+      const card = document.createElement('article');
+      card.className = 'review-card';
+      card.style.animationDelay = Math.min(index * 40, 280) + 'ms';
+
+      const top = document.createElement('div');
+      top.className = 'review-card-top';
+
+      const avatar = document.createElement('div');
+      avatar.className = 'review-avatar';
+      const reviewer = review.reviewer || {};
+      const author = safeText(reviewer.displayName, 'Google customer');
+      if (reviewer.profilePhotoUrl) {
+        const img = document.createElement('img');
+        img.src = reviewer.profilePhotoUrl;
+        img.alt = author;
+        img.loading = 'lazy';
+        img.referrerPolicy = 'no-referrer';
+        img.onerror = () => { avatar.textContent = author.charAt(0).toUpperCase(); };
+        avatar.append(img);
+      } else {
+        avatar.textContent = author.charAt(0).toUpperCase();
+      }
+
+      const who = document.createElement('div');
+      who.className = 'review-author';
+      const name = document.createElement('strong');
+      name.textContent = author;
+      const date = document.createElement('span');
+      const dateValue = review.createTime || review.updateTime;
+      const dateText = dateValue
+        ? new Date(dateValue).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
+        : safeText(review.relativeDate, 'Google review');
+      date.textContent = reviewer.meta ? dateText + ' · ' + reviewer.meta : dateText;
+      who.append(name, date);
+
+      const starCount = parseStarRating(review.starRating);
+      const stars = document.createElement('div');
+      stars.className = 'review-rating';
+      stars.textContent = renderStarString(starCount);
+      stars.setAttribute('aria-label', starCount + ' out of 5 stars');
+
+      top.append(avatar, who, stars);
+      card.append(top);
+
+      const body = document.createElement('p');
+      body.className = 'review-text';
+      body.style.whiteSpace = 'pre-line';
+      body.textContent = safeText(review.comment, 'This customer left a star rating without written comments.');
+      card.append(body);
+
+      if (Array.isArray(review.photos) && review.photos.length) {
+        const gallery = document.createElement('div');
+        gallery.className = 'review-photos';
+        review.photos.forEach((photoSrc, pIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'review-photo-btn';
+          btn.setAttribute('aria-label', 'View photo ' + (pIdx + 1) + ' from ' + author);
+          const pImg = document.createElement('img');
+          pImg.src = photoSrc;
+          pImg.alt = 'Customer photo from ' + author;
+          pImg.loading = 'lazy';
+          btn.append(pImg);
+          btn.addEventListener('click', () => openLightbox(photoSrc, 'Photo shared by ' + author));
+          gallery.append(btn);
+        });
+        card.append(gallery);
+      }
+
+      if (review.reviewReply && review.reviewReply.comment) {
+        const reply = document.createElement('div');
+        reply.className = 'review-reply';
+        const label = document.createElement('strong');
+        label.textContent = 'Response from the shop';
+        const replyText = document.createElement('span');
+        replyText.textContent = review.reviewReply.comment;
+        reply.append(label, replyText);
+        card.append(reply);
+      }
+
+      return card;
+    }
+
+    function renderShowcase() {
+      if (!reviewsShowcaseGrid) return;
+      reviewsShowcaseGrid.replaceChildren();
+      EMBEDDED_REVIEWS.forEach((review, idx) => {
+        reviewsShowcaseGrid.append(createReviewCard(review, idx));
+      });
     }
 
     function renderReviews() {
@@ -799,155 +1036,70 @@
         const empty = document.createElement('div');
         empty.className = 'review-empty';
         const strong = document.createElement('strong');
-        strong.textContent = reviewsLoaded.length ? 'No reviews in this rating yet' : 'No reviews to display';
+        strong.textContent = 'No featured reviews with ' + selected + ' star' + (selected === '1' ? '' : 's') + ' loaded';
         const span = document.createElement('span');
-        span.textContent = reviewsLoaded.length
-          ? 'Choose another star rating to see more customer feedback.'
-          : 'Google has not returned any reviews for this business yet.';
+        span.textContent = 'All 68 ratings (66× 5★, 1× 3★, 1× 1★) can be viewed on Google Maps.';
         empty.append(strong, span);
         reviewsContent.append(empty);
         return;
       }
 
       visible.forEach((review, index) => {
-        const card = document.createElement('article');
-        card.className = 'review-card';
-        card.style.animationDelay = Math.min(index * 40, 320) + 'ms';
-
-        const top = document.createElement('div');
-        top.className = 'review-card-top';
-
-        const avatar = document.createElement('div');
-        avatar.className = 'review-avatar';
-        const reviewer = review.reviewer || {};
-        const author = safeText(reviewer.displayName, 'Google customer');
-        if (reviewer.profilePhotoUrl) {
-          const img = document.createElement('img');
-          img.src = reviewer.profilePhotoUrl;
-          img.alt = author;
-          img.referrerPolicy = 'no-referrer';
-          img.onerror = () => { avatar.textContent = author.charAt(0).toUpperCase(); };
-          avatar.append(img);
-        } else {
-          avatar.textContent = author.charAt(0).toUpperCase();
-        }
-
-        const who = document.createElement('div');
-        who.className = 'review-author';
-        const name = document.createElement('strong');
-        name.textContent = author;
-        const date = document.createElement('span');
-        const dateValue = review.createTime || review.updateTime;
-        date.textContent = dateValue
-          ? new Date(dateValue).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
-          : 'Google review';
-        who.append(name, date);
-
-        const starCount = parseStarRating(review.starRating);
-        const stars = document.createElement('div');
-        stars.className = 'review-rating';
-        stars.textContent = renderStarString(starCount);
-        stars.setAttribute('aria-label', starCount + ' out of 5 stars');
-
-        top.append(avatar, who, stars);
-        card.append(top);
-
-        const body = document.createElement('p');
-        body.className = 'review-text';
-        body.textContent = safeText(review.comment, 'This customer left a star rating without written comments.');
-        card.append(body);
-
-        if (review.reviewReply && review.reviewReply.comment) {
-          const reply = document.createElement('div');
-          reply.className = 'review-reply';
-          const label = document.createElement('strong');
-          label.textContent = 'Response from the shop';
-          const replyText = document.createElement('span');
-          replyText.textContent = review.reviewReply.comment;
-          reply.append(label, replyText);
-          card.append(reply);
-        }
-
-        reviewsContent.append(card);
+        reviewsContent.append(createReviewCard(review, index));
       });
+      reviewsStatus.textContent = visible.length + ' review' + (visible.length === 1 ? '' : 's') + ' shown';
     }
 
-    function showReviewsError(message, hint) {
-      reviewsStarted = false;
-      reviewsStatus.textContent = 'Connection not ready';
-      reviewsMore.hidden = true;
-      reviewsAverage.textContent = '—';
-      reviewsAverageStars.textContent = '☆☆☆☆☆';
-      reviewsCount.textContent = 'Live reviews unavailable';
-      reviewsSummaryNote.textContent = 'Once the Google Business Profile server proxy is configured, live ratings and reviews appear here.';
-      reviewsContent.replaceChildren();
-
-      const box = document.createElement('div');
-      box.className = 'review-error';
-      const strong = document.createElement('strong');
-      strong.textContent = 'Google connection needs setup';
-      const msgEl = document.createElement('span');
-      msgEl.textContent = message;
-      const hintEl = document.createElement('span');
-      hintEl.textContent = hint || 'Start the Node.js reviews server with valid Google Business Profile credentials to load live reviews.';
-      const retry = document.createElement('button');
-      retry.type = 'button';
-      retry.className = 'review-retry';
-      retry.textContent = 'Try again';
-      retry.addEventListener('click', () => {
-        reviewsStarted = true;
-        loadGoogleReviews(false);
-      });
-      box.append(strong, msgEl, document.createElement('br'), hintEl, document.createElement('br'), retry);
-      reviewsContent.append(box);
+    function showReviews(trigger) {
+      activeTrigger = trigger || openReviews;
+      reviewsModal.classList.add('open');
+      reviewsModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('reviews-modal-open');
+      renderReviews();
+      closeReviews.focus();
+      if (!liveAttempted && window.location.protocol !== 'file:') {
+        liveAttempted = true;
+        tryUpgradeLiveReviews(false);
+      }
     }
 
-    async function loadGoogleReviews(nextPage) {
+    function hideReviews() {
+      reviewsModal.classList.remove('open');
+      reviewsModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('reviews-modal-open');
+      if (activeTrigger && typeof activeTrigger.focus === 'function') activeTrigger.focus();
+    }
+
+    // Silently upgrades to full live Google Business Profile API feed when Node.js server is running.
+    async function tryUpgradeLiveReviews(nextPage) {
       if (reviewsBusy) return;
-      if (window.location.protocol === 'file:') {
-        showReviewsError(
-          'Live reviews require the website to run through the Node.js server.',
-          'Run "npm start" inside the server folder and open the served URL.'
-        );
-        return;
-      }
-
       reviewsBusy = true;
-      reviewsMore.disabled = true;
-      reviewsMore.textContent = 'Loading…';
-      if (!reviewsLoaded.length) {
-        reviewsContent.innerHTML = '<div class="review-loading"><div class="review-spinner"></div>Loading genuine Google reviews…</div>';
-        reviewsCount.textContent = 'Loading Google reviews…';
+      if (nextPage) {
+        reviewsMore.disabled = true;
+        reviewsMore.textContent = 'Loading…';
       }
-      reviewsStatus.textContent = 'Fetching verified reviews…';
-
       try {
         const url = new URL('/api/google-reviews', window.location.origin);
         if (nextPage && reviewsNextPage) url.searchParams.set('pageToken', reviewsNextPage);
         const response = await fetch(url.toString(), { headers: { Accept: 'application/json' } });
+        if (!response.ok) return;
         const data = await response.json().catch(() => ({}));
-        if (!response.ok) {
-          if (response.status === 404 || response.status === 405) {
-            throw new Error('Live Google reviews are not connected on static hosting yet.');
-          }
-          throw new Error(data.error || 'Google reviews service returned status ' + response.status + '.');
-        }
+        if (!Array.isArray(data.reviews) || !data.reviews.length) return;
+        if (!nextPage) reviewsLoaded = [];
+        reviewsLoaded = reviewsLoaded.concat(data.reviews);
+        reviewsNextPage = data.nextPageToken || null;
         if (typeof data.averageRating === 'number') {
           reviewsAverage.textContent = data.averageRating.toFixed(1);
           reviewsAverageStars.textContent = renderStarString(data.averageRating);
-          reviewsAverageStars.setAttribute('aria-label', data.averageRating.toFixed(1) + ' out of 5 stars');
         }
         if (typeof data.totalReviewCount === 'number') {
           reviewsCount.textContent = data.totalReviewCount.toLocaleString() + ' Google reviews';
-          reviewsSummaryNote.textContent = 'Customer experiences, fetched from our verified Google Business Profile.';
+          reviewsSummaryNote.textContent = 'Live feed from our verified Google Business Profile.';
         }
-        reviewsLoaded = reviewsLoaded.concat(Array.isArray(data.reviews) ? data.reviews : []);
-        reviewsNextPage = data.nextPageToken || null;
-        reviewsStatus.textContent = reviewsLoaded.length + ' loaded';
         reviewsMore.hidden = !reviewsNextPage;
         renderReviews();
-      } catch (error) {
-        showReviewsError(error.message || 'The reviews service is not configured yet.');
+      } catch {
+        // Keep embedded verified Google Maps reviews displayed cleanly on static hosting.
       } finally {
         reviewsBusy = false;
         reviewsMore.disabled = false;
@@ -955,14 +1107,24 @@
       }
     }
 
-    openReviews.addEventListener('click', showReviews);
-    closeReviews.addEventListener('click', hideReviews);
-    reviewsMore.addEventListener('click', () => loadGoogleReviews(true));
-    reviewsFilter.addEventListener('change', renderReviews);
-    reviewsModal.addEventListener('click', (e) => { if (e.target === reviewsModal) hideReviews(); });
+    renderShowcase();
+    renderReviews();
+
+    if (openReviews) openReviews.addEventListener('click', () => showReviews(openReviews));
+    if (openReviewsTop) openReviewsTop.addEventListener('click', () => showReviews(openReviewsTop));
+    if (closeReviews) closeReviews.addEventListener('click', hideReviews);
+    if (reviewsMore) reviewsMore.addEventListener('click', () => tryUpgradeLiveReviews(true));
+    if (reviewsFilter) reviewsFilter.addEventListener('change', renderReviews);
+    if (reviewsModal) reviewsModal.addEventListener('click', (e) => { if (e.target === reviewsModal) hideReviews(); });
+    if (photoLightboxClose) photoLightboxClose.addEventListener('click', closeLightbox);
+    if (photoLightbox) photoLightbox.addEventListener('click', (e) => { if (e.target === photoLightbox) closeLightbox(); });
 
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
+      if (photoLightbox && photoLightbox.classList.contains('open')) {
+        closeLightbox();
+        return;
+      }
       if (reviewsModal.classList.contains('open')) hideReviews();
       setContactOpen(false);
       setMenuOpen(false);
