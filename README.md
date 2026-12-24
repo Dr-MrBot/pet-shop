@@ -1,39 +1,35 @@
 # Balaji Pet Shop & Dog Kennel — Lucknow
 
-Responsive static website for **Balaji Pet Shop & Dog Kennel** (Alambagh, Lucknow), featuring local imagery, fast search & filtering, persisted favourites, detailed pet/product profiles, direct WhatsApp & phone inquiry modals, and an optional secure Node.js proxy for live Google Business Profile reviews.
+Responsive website for **Balaji Pet Shop & Dog Kennel** (Jafar Khera, Krishna Nagar, Alambagh, Lucknow, UP 226023), hosted on GitHub Pages with local images, real embedded Google Maps customer reviews & photos, search & filtering, persisted favourites, detailed product/breed profiles, WhatsApp/Call inquiry modals, and a zero-database Owner Admin Panel.
 
-## Live Site
+## Live URLs
 
-Hosted via GitHub Pages at:
-https://dr-mrbot.github.io/pet-shop/
+- **Website:** https://dr-mrbot.github.io/pet-shop/
+- **Owner Admin Panel:** https://dr-mrbot.github.io/pet-shop/admin.html
 
-## Pages
+## Pages & Data
 
-- `index.html` — Homepage with hero banner, category search, contact popover, promo banner, location link, social links, and Google Reviews modal.
-- `dogs.html` — 16 dog breeds with size/popularity filters, search, favourites, and quick WhatsApp/Call inquiry.
-- `cats.html` — 7 cats & kittens with breed/age/tier filters, search, favourites, and quick inquiry.
-- `food.html` — Dog food, cat food, treats, dry food, and wet food gravy pouches with category & type filters.
-- `accessories.html` — Toys, beds, collars, and leashes with category & type filters.
-- `details.html` — Full pet/product profile view with highlights, care notes, synced favourites (`localStorage`), allowlisted back navigation, and direct inquiry.
+- `index.html` — Homepage with hero banner, category search, Contact Us popover, promo banner, embedded Google Maps customer reviews (`4.9 · 68 Reviews`) with local customer photos & lightbox, and social links.
+- `dogs.html` — Dog breeds with size/popularity filters, search, favourites, and clean **Inquiry** buttons.
+- `cats.html` — Cats & kittens with breed/age/tier filters, search, favourites, and **Inquiry** buttons.
+- `food.html` — Dog food, cat food, treats, dry food, and wet food gravy pouches.
+- `accessories.html` — Toys, beds, collars, and leashes.
+- `details.html` — Full pet/product profile page with synced favourites (`localStorage`), allowlisted back links, and direct inquiry.
+- `data/products.json` — Single-file JSON catalog (no database required) loaded dynamically by all category and details pages.
+- `admin.html` — Zero-database Owner Admin Panel to add/remove products and upload images directly to `Dr-MrBot/pet-shop` (via a GitHub fine-grained Personal Access Token stored only in `sessionStorage`—never committed to the repo) or preview locally and download `products.json`.
 
-## Optional Live Google Reviews Backend
+## Optional Live Google Reviews Backend (`server/`)
 
-GitHub Pages serves the frontend as a static site (all browsing, search, filtering, favourites, details, and WhatsApp/Call/Maps actions work fully). To load live Google Business Profile reviews:
+GitHub Pages runs the full frontend as a static site (it does not execute PHP or Node.js). To fetch all paginated live Google Business Profile reviews instead of the 5 embedded public reviews:
 
-1. Use Node.js 18+ inside `server/`:
-   ```bash
-   cd server
-   npm install
-   cp .env.example .env
-   ```
-2. Fill in `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN`, `GOOGLE_ACCOUNT_ID`, and `GOOGLE_LOCATION_ID` privately in `server/.env` (never commit `.env`).
-3. Start the server:
-   ```bash
-   npm start
-   ```
-   `server/server.js` allowlists only public site assets (never exposing `server/.env` or backend files) and serves `/api/google-reviews`.
+```bash
+cd server
+npm install
+cp .env.example .env
+# Fill GOOGLE_* values privately in server/.env (gitignored)
+npm start
+```
 
-## Placeholders to Fill Later
+## Security Note
 
-- **Email Us** option in the Contact popover (disabled until shop email is added).
-- **Facebook & YouTube** links in the footer (show a coming-soon notice until URLs are provided).
+Never commit passwords, tokens, or `.env` files to a public GitHub repository. GitHub Pages does not execute `.php` files; serving a PHP file on GitHub Pages exposes its raw source code.

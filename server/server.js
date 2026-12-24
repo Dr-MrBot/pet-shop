@@ -17,6 +17,7 @@ const ALLOWED_FILES = new Set([
   'food.html',
   'accessories.html',
   'details.html',
+  'admin.html',
   'category.css',
   'category.js'
 ]);
@@ -46,6 +47,11 @@ app.use('/images', express.static(path.join(PUBLIC_ROOT, 'images'), {
   fallthrough: false,
   maxAge: '7d'
 }));
+
+app.get('/data/products.json', (_req, res) => {
+  res.set('Cache-Control', 'no-store');
+  res.sendFile(path.join(PUBLIC_ROOT, 'data', 'products.json'));
+});
 
 app.get('/', (_req, res) => {
   res.sendFile(path.join(PUBLIC_ROOT, 'index.html'));
