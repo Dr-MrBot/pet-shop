@@ -161,16 +161,16 @@ function verifyToken(token) {
   }
 }
 
-function setSessionCookie(res, admin) {
+function setSessionCookie(req, res, admin) {
   const token = signToken({
     email: admin.email,
     tv: admin.tokenVersion || 1,
     exp: Date.now() + 1000 * 60 * 60 * 24 * 7 // 7 days
   });
-  const isProd = process.env.NODE_ENV === 'production';
+  const isHttps = req.secure || String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim() === 'https';
   res.setHeader(
     'Set-Cookie',
-    `${COOKIE_NAME}=${encodeURIComponent(token)}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${60 * 60 * 24 * 7}${isProd ? '; Secure' : ''}`
+    `${COOKIE_NAME}=${encodeURIComponent(token)}; HttpOnly; SameSite=Strict; Path=/; Max-Age=${60 * 60 * 24 * 7}${isHttps ? '; Secure' : ''}`
   );
 }
 
@@ -346,7 +346,7 @@ app.post('/api/admin/login', (req, res) => {
   }
 
   clearFailures(ip);
-  setSessionCookie(res, admin);
+  setSessionCookie(req, res, admin);
   res.json({ ok: true, email: admin.email, updatedAt: admin.updatedAt });
 });
 
@@ -372,8 +372,8 @@ app.post('/api/admin/change-password', requireAdmin, (req, res) => {
     return res.status(400).json({ error: 'Current password is incorrect.' });
   }
 
-  if (newPassword.length < 8) {
-    return res.status(400).json({ error: 'New password must be at least 8 characters long.' });
+  if (newPassword.length < 4) {
+    return res.status(400).json({ error: 'New password must be at least 4 characters long.' });
   }
 
   if (newEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(newEmail)) {
@@ -392,7 +392,7 @@ app.post('/api/admin/change-password', requireAdmin, (req, res) => {
   };
 
   writeJsonAtomic(ADMIN_FILE, updated);
-  setSessionCookie(res, updated);
+  setSessionCookie(req, res, updated);
   res.json({ ok: true, email: updated.email, updatedAt: updated.updatedAt, message: 'Password updated and stored securely as a salted scrypt hash in data/admin.json.' });
 });
 

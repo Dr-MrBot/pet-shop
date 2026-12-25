@@ -86,8 +86,17 @@
 
   const IS_STATIC_GH_PAGES = /\.github\.io$/i.test(location.hostname || '');
 
-  // Fetch catalog with graceful fallback from API -> static JSON
+  // Fetch catalog with graceful fallback from API -> localStorage draft (on GH Pages) -> static JSON
   async function loadCatalog() {
+    if (IS_STATIC_GH_PAGES) {
+      try {
+        const draft = localStorage.getItem('balaji_gh_catalog_v1');
+        if (draft) {
+          const parsed = JSON.parse(draft);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch {}
+    }
     const urls = IS_STATIC_GH_PAGES ? ['data/catalog.json'] : ['/api/catalog', 'data/catalog.json'];
     for (const url of urls) {
       try {
@@ -102,8 +111,17 @@
     return [];
   }
 
-  // Fetch dynamic categories with fallback from API -> static JSON
+  // Fetch dynamic categories with fallback from API -> localStorage draft (on GH Pages) -> static JSON
   async function loadCategories() {
+    if (IS_STATIC_GH_PAGES) {
+      try {
+        const draft = localStorage.getItem('balaji_gh_categories_v1');
+        if (draft) {
+          const parsed = JSON.parse(draft);
+          if (Array.isArray(parsed) && parsed.length) return parsed;
+        }
+      } catch {}
+    }
     const urls = IS_STATIC_GH_PAGES ? ['data/categories.json'] : ['/api/categories', 'data/categories.json'];
     for (const url of urls) {
       try {

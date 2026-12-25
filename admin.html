@@ -18,6 +18,7 @@
         <p id="signedInEmail">Signed in</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-glass btn-sm" id="exportJsonBtn" hidden>Export JSON</button>
         <button type="button" class="btn btn-primary btn-sm" id="openAddItemBtn">+ Add Catalog Item</button>
         <button type="button" class="btn btn-glass btn-sm" id="logoutBtn">Sign Out</button>
       </div>
@@ -197,12 +198,12 @@
             <input id="secCurrentPass" type="password" required autocomplete="current-password" placeholder="Enter current password"/>
           </div>
           <div class="field">
-            <label for="secNewPass">New Password * (min 8 characters)</label>
-            <input id="secNewPass" type="password" required minlength="8" autocomplete="new-password" placeholder="Enter new strong password"/>
+            <label for="secNewPass">New Password * (min 4 characters)</label>
+            <input id="secNewPass" type="password" required minlength="4" autocomplete="new-password" placeholder="Enter new password"/>
           </div>
           <div class="field">
             <label for="secConfirmPass">Confirm New Password *</label>
-            <input id="secConfirmPass" type="password" required minlength="8" autocomplete="new-password" placeholder="Repeat new password"/>
+            <input id="secConfirmPass" type="password" required minlength="4" autocomplete="new-password" placeholder="Repeat new password"/>
           </div>
           <button type="submit" class="btn btn-navy" id="secSubmitBtn">Update Password &amp; Re-hash</button>
         </form>
@@ -263,16 +264,28 @@
   </div>
 
   <script src="scripts/icons.js"></script>
+  <script src="scripts/static-admin.js"></script>
   <script>
     (async function () {
       const UI = window.BalajiUI;
+      const API = window.BalajiStaticAPI;
+      const apiFetch = (u, o) => API.fetch(u, o);
       UI.mountHeader('');
       document.getElementById('itemModalClose').innerHTML = UI.ICONS.close;
+
+      if (API.IS_STATIC) {
+        const expBtn = document.getElementById('exportJsonBtn');
+        expBtn.hidden = false;
+        expBtn.addEventListener('click', async () => {
+          await API.exportAll();
+          UI.toast('Exported catalog.json, categories.json & reviews.json', 'success');
+        });
+      }
 
       // Verify auth session
       let sessionEmail = '';
       try {
-        const res = await fetch('/api/admin/me', { credentials: 'same-origin' });
+        const res = await apiFetch('/api/admin/me', { credentials: 'same-origin' });
         if (!res.ok) {
           window.location.replace('admin-login.html');
           return;
@@ -299,7 +312,7 @@
 
       // Logout
       document.getElementById('logoutBtn').addEventListener('click', async () => {
-        await fetch('/api/admin/logout', { method: 'POST', credentials: 'same-origin' });
+        await apiFetch('/api/admin/logout', { method: 'POST', credentials: 'same-origin' });
         window.location.replace('admin-login.html');
       });
 
@@ -372,7 +385,7 @@
               : `Delete custom category "${btn.dataset.name}"?`;
             if (!confirm(msg)) return;
             const url = `/api/admin/categories/${encodeURIComponent(btn.dataset.slug)}${count > 0 ? '?removeItems=true' : ''}`;
-            const res = await fetch(url, { method: 'DELETE', credentials: 'same-origin' });
+            const res = await apiFetch(url, { method: 'DELETE', credentials: 'same-origin' });
             const data = await res.json().catch(() => ({}));
             if (res.ok) {
               UI.toast(`Deleted category "${btn.dataset.name}"`, 'success');
@@ -386,8 +399,8 @@
 
       async function fetchCategoriesAndCatalog() {
         const [catRes, itemRes] = await Promise.all([
-          fetch('/api/categories', { cache: 'no-store' }),
-          fetch('/api/catalog', { cache: 'no-store' })
+          apiFetch('/api/categories', { cache: 'no-store' }),
+          apiFetch('/api/catalog', { cache: 'no-store' })
         ]);
         categoriesList = catRes.ok ? await catRes.json() : [];
         catalogItems = itemRes.ok ? await itemRes.json() : [];
@@ -405,7 +418,7 @@
           if (fileInput.files && fileInput.files[0]) {
             imageData = await readFileAsDataUrl(fileInput.files[0]);
           }
-          const res = await fetch('/api/admin/categories', {
+          const res = await apiFetch('/api/admin/categories', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             credentials: 'same-origin',
@@ -472,7 +485,7 @@
         tableBody.querySelectorAll('.del-item-btn').forEach(btn => {
           btn.addEventListener('click', async () => {
             if (!confirm(`Remove "${btn.dataset.name}" from the catalog?`)) return;
-            const res = await fetch('/api/admin/catalog/' + encodeURIComponent(btn.dataset.id), {
+            const res = await apiFetch('/api/admin/catalog/' + encodeURIComponent(btn.dataset.id), {
               method: 'DELETE', credentials: 'same-origin'
             });
             if (res.ok) {
@@ -540,7 +553,7 @@
             imageData
           };
           const url = editId ? `/api/admin/catalog/${encodeURIComponent(editId)}` : '/api/admin/catalog';
-          const res = await fetch(url, {
+          const res = await apiFetch(url, {
             method: editId ? 'PUT' : 'POST',
             headers: { 'Content-Type': 'application/json' },
             credentials: 'same-origin',
@@ -563,7 +576,7 @@
       // REVIEWS MANAGEMENT
       // ============================
       async function fetchReviews() {
-        const res = await fetch('/api/reviews', { cache: 'no-store' });
+        const res = await apiFetch('/api/reviews', { cache: 'no-store' });
         const data = res.ok ? await res.json() : { reviews: [] };
         const grid = document.getElementById('adminReviewsGrid');
         const list = data.reviews || [];
@@ -589,7 +602,7 @@
         grid.querySelectorAll('.del-rev-btn').forEach(btn => {
           btn.addEventListener('click', async () => {
             if (!confirm('Delete this review?')) return;
-            const res = await fetch('/api/admin/reviews/' + encodeURIComponent(btn.dataset.id), {
+            const res = await apiFetch('/api/admin/reviews/' + encodeURIComponent(btn.dataset.id), {
               method: 'DELETE', credentials: 'same-origin'
             });
             if (res.ok) {
@@ -610,7 +623,7 @@
           if (fileInput.files && fileInput.files[0]) {
             imageData = await readFileAsDataUrl(fileInput.files[0]);
           }
-          const res = await fetch('/api/admin/reviews', {
+          const res = await apiFetch('/api/admin/reviews', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             credentials: 'same-origin',
@@ -659,7 +672,7 @@
         btn.disabled = true;
         btn.textContent = 'Updating...';
         try {
-          const res = await fetch('/api/admin/change-password', {
+          const res = await apiFetch('/api/admin/change-password', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             credentials: 'same-origin',

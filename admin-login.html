@@ -24,7 +24,7 @@
       <p class="auth-sub">Sign in to manage catalog listings, customer reviews, and your account password.</p>
 
       <div id="ghPagesNotice" class="alert alert-info" hidden style="margin-bottom:14px;font-size:12.5px;line-height:1.5;">
-        <strong>Static Hosting Notice:</strong> GitHub Pages serves static files only and cannot run the Node.js login API. To sign in and edit <code>data/catalog.json</code>, <code>data/categories.json</code>, <code>data/reviews.json</code>, and <code>data/admin.json</code>, run <code>cd server &amp;&amp; npm start</code> locally or host the Node server on Render / Railway.
+        <strong>GitHub Pages Mode:</strong> Sign-in works right in your browser using salted <strong>SHA-256 JSON storage</strong> (no database). Changes appear live in this browser, and you can export JSON files from the dashboard.
       </div>
 
       <div id="loginAlert" class="alert alert-error" hidden></div>
@@ -32,7 +32,7 @@
       <form id="loginForm" novalidate>
         <div class="field">
           <label for="emailInput">Admin Email</label>
-          <input id="emailInput" name="email" type="email" autocomplete="username" placeholder="admin@balajipetshop.com" required/>
+          <input id="emailInput" name="email" type="email" autocomplete="username" placeholder="admin@gmail.com" required/>
         </div>
 
         <div class="field">
@@ -53,21 +53,22 @@
   </main>
 
   <script src="scripts/icons.js"></script>
+  <script src="scripts/static-admin.js"></script>
   <script>
     (function () {
       const UI = window.BalajiUI;
+      const API = window.BalajiStaticAPI;
       UI.mountHeader('');
       document.getElementById('authLogo').innerHTML = UI.ICONS.lock;
 
-      // Warn cleanly on GitHub Pages (static-only hosting)
-      if (/\.github\.io$/i.test(location.hostname || '')) {
+      if (API.IS_STATIC) {
         document.getElementById('ghPagesNotice').hidden = false;
-      } else {
-        // Redirect immediately if already authenticated
-        fetch('/api/admin/me', { credentials: 'same-origin' })
-          .then(res => { if (res.ok) window.location.replace('admin.html'); })
-          .catch(() => {});
       }
+
+      // Redirect immediately if already authenticated
+      API.fetch('/api/admin/me', { credentials: 'same-origin' })
+        .then(res => { if (res.ok) window.location.replace('admin.html'); })
+        .catch(() => {});
 
       const passInput = document.getElementById('passwordInput');
       const toggleBtn = document.getElementById('togglePassBtn');
@@ -97,7 +98,7 @@
         submitBtn.disabled = true;
         submitBtn.textContent = 'Verifying...';
         try {
-          const res = await fetch('/api/admin/login', {
+          const res = await API.fetch('/api/admin/login', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             credentials: 'same-origin',

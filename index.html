@@ -385,12 +385,33 @@
 
       async function loadLocalReviews() {
         const isGhPages = /\.github\.io$/i.test(location.hostname || '');
+        if (isGhPages) {
+          try {
+            const draft = localStorage.getItem('balaji_gh_reviews_v1');
+            if (draft) {
+              const data = JSON.parse(draft);
+              if (data && Array.isArray(data.reviews)) {
+                applyReviewsData(data);
+                return;
+              }
+            }
+          } catch {}
+        }
         const urls = isGhPages ? ['data/reviews.json'] : ['/api/reviews', 'data/reviews.json'];
         for (const url of urls) {
           try {
             const res = await fetch(url, { cache: 'no-store' });
             if (res.ok) {
               const data = await res.json();
+              applyReviewsData(data);
+              return;
+            }
+          } catch {}
+        }
+        renderReviews();
+      }
+
+      function applyReviewsData(data) {
               if (data.summary) {
                 if (data.summary.rating) {
                   document.getElementById('rev-avg').textContent = Number(data.summary.rating).toFixed(1);
@@ -426,11 +447,6 @@
               }
               loadedReviews = Array.isArray(data.reviews) ? data.reviews : [];
               renderReviews();
-              return;
-            }
-          } catch {}
-        }
-        renderReviews();
       }
 
       revFilter.addEventListener('change', renderReviews);
