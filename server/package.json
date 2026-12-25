@@ -1,12 +1,10 @@
 {
   "name": "balaji-pet-shop-reviews-server",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "private": true,
-  "engines": {
-    "node": ">=18"
-  },
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "init-admin": "node init-admin.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

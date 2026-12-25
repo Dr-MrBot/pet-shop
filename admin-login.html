@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#f4f7fb"/>
+  <title>Admin Login | Balaji Pet Shop &amp; Dog Kennel</title>
+  <link rel="stylesheet" href="styles/theme.css"/>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="auth-wrap">
+    <section class="auth-card glass" aria-labelledby="loginTitle">
+      <div class="auth-brand">
+        <span class="brand-mark" id="authLogo"></span>
+        <div class="brand-text">
+          <span class="brand-name">Balaji Pet Shop</span>
+          <span class="brand-sub">Admin Portal · <span>Secured</span></span>
+        </div>
+      </div>
+
+      <h1 id="loginTitle">Admin Sign In</h1>
+      <p class="auth-sub">Sign in to manage catalog listings, customer reviews, and your account password.</p>
+
+      <div id="ghPagesNotice" class="alert alert-info" hidden style="margin-bottom:14px;font-size:12.5px;line-height:1.5;">
+        <strong>Static Hosting Notice:</strong> GitHub Pages serves static files only and cannot run the Node.js login API. To sign in and edit <code>data/catalog.json</code>, <code>data/categories.json</code>, <code>data/reviews.json</code>, and <code>data/admin.json</code>, run <code>cd server &amp;&amp; npm start</code> locally or host the Node server on Render / Railway.
+      </div>
+
+      <div id="loginAlert" class="alert alert-error" hidden></div>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="emailInput">Admin Email</label>
+          <input id="emailInput" name="email" type="email" autocomplete="username" placeholder="admin@balajipetshop.com" required/>
+        </div>
+
+        <div class="field">
+          <label for="passwordInput">Password</label>
+          <div style="position:relative;">
+            <input id="passwordInput" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required style="padding-right:52px;"/>
+            <button type="button" id="togglePassBtn" aria-label="Show password" style="position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:700;cursor:pointer;padding:8px;">Show</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;margin-top:6px;">Sign In to Dashboard</button>
+      </form>
+
+      <div class="alert alert-info" style="margin-top:18px;margin-bottom:0;font-size:12px;line-height:1.5;">
+        Credentials are verified server-side against a salted <strong>scrypt hash</strong> stored in <code>data/admin.json</code> (no database used).
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts/icons.js"></script>
+  <script>
+    (function () {
+      const UI = window.BalajiUI;
+      UI.mountHeader('');
+      document.getElementById('authLogo').innerHTML = UI.ICONS.lock;
+
+      // Warn cleanly on GitHub Pages (static-only hosting)
+      if (/\.github\.io$/i.test(location.hostname || '')) {
+        document.getElementById('ghPagesNotice').hidden = false;
+      } else {
+        // Redirect immediately if already authenticated
+        fetch('/api/admin/me', { credentials: 'same-origin' })
+          .then(res => { if (res.ok) window.location.replace('admin.html'); })
+          .catch(() => {});
+      }
+
+      const passInput = document.getElementById('passwordInput');
+      const toggleBtn = document.getElementById('togglePassBtn');
+      toggleBtn.addEventListener('click', () => {
+        const show = passInput.type === 'password';
+        passInput.type = show ? 'text' : 'password';
+        toggleBtn.textContent = show ? 'Hide' : 'Show';
+        toggleBtn.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+      });
+
+      const form = document.getElementById('loginForm');
+      const alertBox = document.getElementById('loginAlert');
+      const submitBtn = document.getElementById('submitBtn');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        alertBox.hidden = true;
+        const email = document.getElementById('emailInput').value.trim();
+        const password = passInput.value;
+
+        if (!email || !password) {
+          alertBox.textContent = 'Please enter both email and password.';
+          alertBox.hidden = false;
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Verifying...';
+        try {
+          const res = await fetch('/api/admin/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: 'same-origin',
+            body: JSON.stringify({ email, password })
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) {
+            throw new Error(data.error || 'Could not sign in. Make sure the Node server is running (npm start inside /server).');
+          }
+          window.location.replace('admin.html');
+        } catch (err) {
+          alertBox.textContent = err.message || 'Server unreachable. Run the Node server first.';
+          alertBox.hidden = false;
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Sign In to Dashboard';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

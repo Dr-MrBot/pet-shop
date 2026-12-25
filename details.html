@@ -1,299 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#ffffff" name="theme-color"/>
-<title>Item Details | Balaji Pet Shop &amp; Dog Kennel - Lucknow</title>
-<meta content="View pet and product information from Balaji Pet Shop &amp; Dog Kennel in Lucknow and send a direct WhatsApp inquiry." name="description"/>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff790e'/%3E%3Cellipse cx='17' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cellipse cx='27' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='38' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='47' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cpath d='M32 29c-8.2 0-15.2 6.2-15.2 13.4 0 4.6 3.9 8 9 8 2.6 0 4.2-1 6.2-1s3.6 1 6.2 1c5.1 0 9-3.4 9-8C47.2 35.2 40.2 29 32 29z' fill='%23fff'/%3E%3C/svg%3E"/>
-<style>
-:root{--orange:#ff6b00;--orange-dark:#e35800;--navy:#0b2540;--ink:#14243a;--muted:#5b6b7f;--soft:#fbf7f1;--line:#efe1d1;--cream:#fff7ee}
-*{box-sizing:border-box}
-html,body{margin:0;overflow-x:clip;-webkit-text-size-adjust:100%}
-body{background:var(--soft);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:100dvh;-webkit-font-smoothing:antialiased}
-button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid rgba(255,107,0,.45);outline-offset:2px}
-img,svg{display:block;max-width:100%}
-.shell{width:min(1040px,calc(100% - 28px));margin:18px auto;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 14px 38px rgba(11,37,64,.09);display:flex;flex-direction:column;min-height:calc(100dvh - 36px)}
-header{height:66px;padding:10px 20px;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);position:sticky;top:0;z-index:30;border-bottom:1px solid #eef2f7;border-radius:24px 24px 0 0}
-.back-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;border-radius:999px;background:#f1f3fa;color:var(--navy);text-decoration:none;font-weight:800;font-size:13px;flex:none;transition:background .15s}
-.back-btn:hover{background:#e4eaf5}
-.brand-home{font-weight:850;font-size:14.5px;line-height:1.15;flex:1;color:inherit;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:inline-flex;align-items:center;gap:7px}
-.brand-home svg{width:22px;height:22px;fill:var(--orange);flex:none}
-.brand-home span{color:var(--orange)}
-.desktop-nav{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:700}
-.desktop-nav a{color:var(--ink);text-decoration:none;padding:6px 9px;border-radius:999px;transition:background .15s,color .15s}
-.desktop-nav a:hover{background:#fff1df;color:var(--orange-dark)}
-.head-actions{position:relative;flex:none}
-.icon-btn{width:40px;height:40px;display:none;place-items:center;border:0;background:transparent;border-radius:50%;font-size:22px;color:var(--navy);cursor:pointer}
-.icon-btn:hover,.icon-btn[aria-expanded=true]{background:#fff1df;color:var(--orange)}
-.menu-panel{display:none;position:absolute;right:0;top:48px;z-index:40;min-width:196px;padding:8px;background:#fff;border:1px solid #e2e8f2;border-radius:16px;box-shadow:0 14px 32px rgba(16,43,67,.18)}
-.menu-panel.open{display:grid;gap:3px}
-.menu-panel a{padding:11px 13px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:750;font-size:14px}
-.menu-panel a:hover{background:#fff1df;color:var(--orange-dark)}
-.detail-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;padding:24px;flex:1;align-items:start}
-.hero-photo-wrap{position:relative;background:#eef2f7;border-radius:20px;overflow:hidden;box-shadow:0 8px 22px rgba(16,43,67,.08)}
-.hero-photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eef2f7}
-.heart{position:absolute;right:14px;bottom:14px;border:0;background:rgba(255,255,255,.95);border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer;color:#34445c;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.2);transition:transform .15s}
-.heart:hover{transform:scale(1.08)}
-.heart[aria-pressed=true]{color:#e43d55}
-.content{min-width:0}
-.badge{display:inline-block;background:#fff1df;color:#d95a00;font-weight:800;font-size:11.5px;padding:5px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.5px}
-h1{margin:10px 0 6px;font-size:clamp(24px,3.2vw,32px);line-height:1.15;color:var(--navy)}
-.demo-tag{margin:0 0 16px;font-size:12px;color:var(--muted)}
-.highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
-.hi-card{background:#f8faff;border:1px solid #e9eef6;border-radius:14px;padding:11px 12px}
-.hi-label{font-size:11px;color:var(--muted);font-weight:700;margin-bottom:3px}
-.hi-val{font-size:13.5px;font-weight:800;color:var(--navy)}
-.section-title{margin:18px 0 8px;font-size:15.5px;font-weight:800;color:var(--navy)}
-.desc{margin:0;font-size:14px;line-height:1.62;color:#3c4b62}
-.bullets{margin:8px 0 0;padding-left:18px;color:#3c4b62;font-size:13.5px;line-height:1.68}
-.inq-box{margin-top:20px;padding:16px;background:var(--cream);border:1px solid #ffe0c2;border-radius:18px}
-.inq-box h2{margin:0 0 10px;font-size:16px;color:var(--navy)}
-.inq-field{display:grid;gap:5px;margin-bottom:10px}
-.inq-field label{font-size:12px;font-weight:750;color:#4a586d}
-.inq-field input,.inq-field textarea{width:100%;border:1px solid #d5dfec;border-radius:12px;padding:10px 12px;font-family:inherit;font-size:15px;color:var(--ink);background:#fff;line-height:1.45}
-.inq-field textarea{min-height:104px;resize:vertical}
-.inq-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.inq-wa,.inq-call{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px;border-radius:14px;font-weight:800;font-size:14px;text-decoration:none;text-align:center}
-.inq-wa{background:#25d366;color:#fff}
-.inq-wa:hover{background:#1fb857}
-.inq-call{background:var(--navy);color:#fff}
-.inq-call:hover{background:#0f3b68}
-footer{padding:14px 20px max(14px,env(safe-area-inset-bottom));text-align:center;color:#7c8aa0;font-size:12.5px;border-top:1px solid #f0f2f7;border-radius:0 0 24px 24px}
-@media(max-width:820px){
-  .detail-layout{grid-template-columns:1fr;gap:16px;padding:16px}
-}
-@media(max-width:720px){
-  .desktop-nav{display:none}
-  .icon-btn{display:grid}
-  .shell{width:100%;margin:0;border:0;border-radius:0;min-height:100dvh;box-shadow:none}
-  header{padding:8px 10px;height:60px;border-radius:0;gap:8px}
-  .back-btn{padding:7px 11px;font-size:12px}
-  .brand-home{font-size:13px;gap:5px}
-  .brand-home svg{width:19px;height:19px}
-  .detail-layout{padding:0 0 20px;gap:14px}
-  .hero-photo-wrap{border-radius:0;box-shadow:none}
-  .content{padding:0 16px}
-  footer{border-radius:0}
-}
-</style>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#f4f7fb"/>
+  <meta name="description" content="View pet and product information from Balaji Pet Shop &amp; Dog Kennel in Lucknow and send a direct WhatsApp inquiry."/>
+  <title>Item Details | Balaji Pet Shop &amp; Dog Kennel — Lucknow</title>
+  <link rel="stylesheet" href="styles/theme.css"/>
 </head>
 <body>
-<div class="shell">
-  <header>
-    <a class="back-btn" href="dogs.html" id="backLink">← Back</a>
-    <a class="brand-home" href="index.html">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-      <span>Balaji Pet Shop · Lucknow</span>
-    </a>
-    <nav aria-label="Website pages" class="desktop-nav">
-      <a href="index.html">Home</a>
-      <a href="dogs.html">Dogs</a>
-      <a href="cats.html">Cats</a>
-      <a href="food.html">Food</a>
-      <a href="accessories.html">Accessories</a>
-    </nav>
-    <div class="head-actions">
-      <button aria-controls="menuPanel" aria-expanded="false" aria-label="Open navigation menu" class="icon-btn" id="menuToggle" type="button">☰</button>
-      <nav aria-label="Mobile pages" class="menu-panel" id="menuPanel">
-        <a href="index.html">Home</a>
-        <a href="dogs.html">Dogs</a>
-        <a href="cats.html">Cats</a>
-        <a href="food.html">Food</a>
-        <a href="accessories.html">Accessories</a>
-      </nav>
-    </div>
-  </header>
+  <header id="site-header"></header>
 
-  <main class="detail-layout">
-    <div class="hero-photo-wrap">
-      <img alt="Pet item" class="hero-photo" decoding="async" id="itemImg" loading="eager"/>
-      <button aria-label="Add to favourites" aria-pressed="false" class="heart" id="favBtn" type="button">♡</button>
+  <main class="container">
+    <div style="margin-top:16px;">
+      <a href="dogs.html" id="backLink" class="btn btn-glass btn-sm">
+        <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+        Back to Catalog
+      </a>
     </div>
-    <div class="content">
-      <span class="badge" id="itemBadge">Category</span>
-      <h1 id="itemTitle">Item Name</h1>
-      <p class="demo-tag">Profile Info · Balaji Pet Shop &amp; Dog Kennel, Lucknow</p>
-      <div class="highlights" id="itemHighlights"></div>
-      <h2 class="section-title">About</h2>
-      <p class="desc" id="itemDesc"></p>
-      <h2 class="section-title">Key Highlights</h2>
-      <ul class="bullets" id="itemBullets"></ul>
-      <section aria-label="Product Inquiry" class="inq-box">
-        <h2>Quick Inquiry</h2>
-        <div class="inq-field">
-          <label for="inqName">Your Name (Optional)</label>
-          <input id="inqName" placeholder="Enter your name" type="text"/>
+
+    <div class="details-layout" id="detailsContainer">
+      <div class="details-photo-card glass">
+        <img id="itemImg" src="images/hero-pets.jpg" alt="Pet item" decoding="async"/>
+        <button type="button" class="fav-btn" id="favBtn" aria-pressed="false" aria-label="Save to favourites" style="top:22px;right:22px;width:44px;height:44px;"></button>
+      </div>
+
+      <div class="details-info-card glass">
+        <span class="badge-pill" id="itemBadge" style="background:rgba(249,115,22,0.12);color:var(--orange-dark);">Loading</span>
+        <h1 id="itemTitle">Loading details...</h1>
+        <p style="margin:0;color:var(--muted);font-size:13px;font-weight:600;">Balaji Pet Shop &amp; Dog Kennel · Alambagh, Lucknow</p>
+
+        <div class="highlights-grid" id="itemHighlights"></div>
+
+        <h2 class="details-section-title">About</h2>
+        <p class="details-desc" id="itemDesc"></p>
+
+        <div id="bulletsWrap" hidden>
+          <h2 class="details-section-title">Care &amp; Highlights</h2>
+          <ul class="details-bullets" id="itemBullets"></ul>
         </div>
-        <div class="inq-field">
-          <label for="inqMsg">Message</label>
-          <textarea id="inqMsg" rows="4"></textarea>
-        </div>
-        <div class="inq-actions">
-          <a class="inq-wa" href="https://wa.me/917755840778" id="inqWa" rel="noopener noreferrer" target="_blank">💬 WhatsApp</a>
-          <a class="inq-call" href="tel:+917755840778">📞 Call Now</a>
-        </div>
-      </section>
+
+        <section class="inquiry-card" aria-label="Quick Inquiry">
+          <h2 style="margin:0 0 12px;font-size:17px;color:var(--navy);">Direct Inquiry</h2>
+          <div class="field">
+            <label for="inqName">Your Name (Optional)</label>
+            <input id="inqName" type="text" placeholder="Enter your name"/>
+          </div>
+          <div class="field">
+            <label for="inqMsg">Message</label>
+            <textarea id="inqMsg"></textarea>
+          </div>
+          <div class="two-col-actions">
+            <a class="btn btn-whatsapp" id="inqWa" href="https://wa.me/917755840778" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-navy" href="tel:+917755840778">Call Now</a>
+          </div>
+        </section>
+      </div>
     </div>
   </main>
 
-  <footer>Balaji Pet Shop &amp; Dog Kennel · Lucknow</footer>
-</div>
+  <footer id="site-footer"></footer>
 
-<script>
-(function(){
-  const WA_NUMBER = '917755840778';
-  const FAV_KEY = 'balaji_favourites_v1';
-  const DRAFT_KEY = 'balaji_admin_draft_products_v1';
-  const ALLOWED_BACK = new Set(['index.html', 'dogs.html', 'cats.html', 'food.html', 'accessories.html']);
-  const ITEMS = {"golden-retriever-puppy": {"id": "golden-retriever-puppy", "name": "Golden Retriever", "img": "images/Dogs/02_Golden_Retriever.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Large (25–34 kg)"], ["Lifespan", "10–12 Years"], ["Temperament", "Gentle, Intelligent & Devoted"], ["India Climate Fit", "Moderate (Needs summer AC)"], ["Grooming", "Brush 2–4 times/week"], ["Ideal For", "Families with young kids & multi-pet homes"]], "desc": "Exceptionally gentle, smart, and affectionate family companion with a lush golden coat. Known for their calm patience with kids and joyful, playful nature.", "bullets": ["Coat & Care: Dense medium-long golden coat; brush regularly & dry well during monsoons.", "Favorite Foods: Lean chicken/turkey, salmon/fish oil, blueberries, sweet potatoes & coat-care kibble.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol, avocado & spicy scraps.", "Likes: Carrying soft plush toys, swimming, brushing sessions & family cuddles.", "Ideal Home: Loving indoor home with cool resting spots, summer AC & daily park walks."]}, "labrador-puppy": {"id": "labrador-puppy", "name": "Labrador Retriever", "img": "images/Dogs/01_Labrador_dog.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Large (25–36 kg)"], ["Lifespan", "11–13 Years"], ["Temperament", "Friendly, Loyal & Playful"], ["India Climate Fit", "Moderate–Good (AC in peak summer)"], ["Exercise Need", "45–60 mins daily"], ["Ideal For", "Families with kids & first-time owners"]], "desc": "India's #1 family dog — outgoing, gentle, and famously patient with children. Easy to train and full of playful energy, Labradors thrive in loving, active homes.", "bullets": ["Coat & Care: Short, water-repellent double coat; weekly brushing & regular ear checks.", "Favorite Foods: Boiled chicken, eggs, salmon, carrots, pumpkin & measured high-protein kibble.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & cooked bones.", "Likes: Fetch with tennis balls, swimming, belly rubs & greeting visitors.", "Ideal Home: Active family home or spacious apartment with daily outdoor play & summer AC."]}, "beagle-puppy": {"id": "beagle-puppy", "name": "Beagle", "img": "images/Dogs/04_Beagle.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Medium (9–14 kg)"], ["Lifespan", "10–15 Years"], ["Temperament", "Cheerful, Curious & Social"], ["India Climate Fit", "Good–Very Good (Short coat)"], ["Exercise Need", "~60 mins daily sniff walks"], ["Ideal For", "Apartments, kids & multi-dog homes"]], "desc": "Compact, merry, and endlessly curious scent hound that adapts wonderfully to Indian apartments and weather. Loves company and thrives on playful family interaction.", "bullets": ["Coat & Care: Low-maintenance short coat; weekly brushing & floppy-ear cleaning.", "Favorite Foods: Chicken, fish, apples, carrots, xylitol-free peanut butter & portioned kibble.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & overfeeding (weight-prone).", "Likes: Sniffari walks, puzzle feeders, squeaky toys & sofa cuddles.", "Ideal Home: Apartment or house with secure leash/fencing (loves following scents!)."]}, "german-shepherd": {"id": "german-shepherd", "name": "German Shepherd", "img": "images/Dogs/03_German_Shepherd.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Large (23–40 kg)"], ["Lifespan", "12–14 Years"], ["Temperament", "Courageous, Loyal & Protective"], ["India Climate Fit", "Moderate–Good (Shade & summer AC)"], ["Exercise Need", "90+ mins daily activity"], ["Ideal For", "Active owners & home security"]], "desc": "One of the world's smartest working and guard breeds — deeply loyal, confident, and naturally protective of family. Excels with early socialization and structured training.", "bullets": ["Coat & Care: Double coat; brush every few days, especially during seasonal shedding.", "Favorite Foods: High-protein chicken/lamb meals, boiled eggs, rice with curd & joint-support kibble.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & fatty table scraps.", "Likes: Obedience training, scent games, frisbee/ball fetch & patrolling with owners.", "Ideal Home: House with yard or active household committed to daily exercise & mental tasks."]}, "persian-cat": {"id": "persian-cat", "name": "Persian Cat", "img": "images/Cats/01_Persian_Cat.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Size & Weight", "Medium–Large (2.5–5 kg)"], ["Lifespan", "12–15 Years"], ["Temperament", "Calm, Quiet & Gentle Lap Cat"], ["India Climate Fit", "Low–Moderate (Summer AC essential)"], ["Grooming", "Daily brushing & eye cleaning"], ["Ideal For", "Peaceful indoor apartments & families"]], "desc": "India's #1 most popular pedigree cat — adored for its luxurious long coat, sweet expression, and calm, gentle lap-cat personality. Thrives in quiet, air-conditioned homes.", "bullets": ["Coat & Care: Long dense double coat; needs daily brushing, regular baths & daily eye wiping.", "Favorite Foods: Wet salmon/tuna pâté, boiled boneless chicken & hairball-control kibble.", "Avoid Feeding: Cow's milk, chocolate, onions/garlic, grapes/raisins & xylitol.", "Likes: Gentle chin scratches, plush cushions, slow feather-wand play & sunny window perches.", "Ideal Home: Quiet, peaceful indoor apartment with AC (April–September) & clean litter box."]}, "maine-coon-kitten": {"id": "maine-coon-kitten", "name": "Maine Coon Kitten", "img": "images/Cats/06_Maine_Coon_Kitten.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Breed", "Maine Coon"], ["Age (Demo)", "3 Months"], ["Coat", "Medium-Long"], ["Availability", "Available (Lucknow)"]], "desc": "Playful Maine Coon kitten known for its gentle giant personality, tufted ears, and friendly social behavior. (Demo details — editable anytime.)", "bullets": ["Social & affectionate temperament (demo)", "Vet-checked & dewormed", "Starter nutrition guidance provided"]}, "cute-kitten": {"id": "cute-kitten", "name": "Cute Kitten", "img": "images/Cats/07_Cute_Kitten.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Breed", "Domestic Short Hair"], ["Age (Demo)", "8–10 Weeks"], ["Temperament", "Playful & Active"], ["Availability", "Available (Lucknow)"]], "desc": "Adorable, active kitten ready for a loving home. Raised with care, litter-trained, and comfortable around people. (Demo details — editable anytime.)", "bullets": ["Litter-trained & playful (demo)", "Dewormed & health-checked", "Easy-care coat & feeding guide"]}, "siamese-cat": {"id": "siamese-cat", "name": "Siamese Cat", "img": "images/Cats/02_Siamese_Cat.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Size & Weight", "Medium (3–5 kg)"], ["Lifespan", "15–20 Years"], ["Temperament", "Intelligent, Social & Vocal"], ["India Climate Fit", "High (Heat-tolerant)"], ["Grooming", "Low (Weekly soft brushing)"], ["Ideal For", "Interactive, playful & WFH homes"]], "desc": "Sleek, sapphire-eyed classic breed famous for its affectionate, dog-like loyalty and playful 'conversations'. One of the best-adapted pedigree cats for India's warm climate.", "bullets": ["Coat & Care: Very short, smooth coat; minimal weekly brushing plus plenty of interactive play.", "Favorite Foods: Lean shredded chicken/turkey, ocean fish wet pouches & high-protein dental kibble.", "Avoid Feeding: Cow's milk, onions/garlic, chocolate, caffeine & xylitol.", "Likes: Talking back to owners, puzzle feeders, tall cat trees & sleeping under warm blankets.", "Ideal Home: Enriched indoor home with climbing shelves, toys & regular social company."]}, "pedigree-dog-food": {"id": "pedigree-dog-food", "name": "Pedigree Dog Food", "img": "images/Food/01_Dog_Food.jpg", "back": "food.html", "category": "Pet Food", "highlights": [["Brand", "Pedigree"], ["Type", "Dry Dog Food"], ["Pack Size (Demo)", "3 kg / 10 kg"], ["Availability", "In Stock (Lucknow)"]], "desc": "Complete and balanced daily nutrition for dogs, formulated with protein, vitamins, and minerals to support healthy skin, coat, and energy. (Demo details — editable anytime.)", "bullets": ["Supports immunity & digestion (demo)", "Available in multiple pack sizes", "Suitable for daily feeding"]}, "whiskas-cat-food": {"id": "whiskas-cat-food", "name": "Whiskas Cat Food", "img": "images/Food/02_Cat_Food.jpg", "back": "food.html", "category": "Pet Food", "highlights": [["Brand", "Whiskas"], ["Type", "Dry Cat Food"], ["Pack Size (Demo)", "1.2 kg / 3 kg"], ["Availability", "In Stock (Lucknow)"]], "desc": "Nutritious crunchy kibbles with tasty pockets crafted for adult cats to support coat health, vision, and vitality. (Demo details — editable anytime.)", "bullets": ["Balanced protein & omega fatty acids (demo)", "Supports urinary & coat health", "Multiple pack options available"]}, "healthy-pet-treats": {"id": "healthy-pet-treats", "name": "Healthy Pet Treats", "img": "images/Food/03_Pet_Treats.jpg", "back": "food.html", "category": "Pet Food", "highlights": [["Category", "Training Treats"], ["Type", "Soft & Crunchy"], ["Pack Size (Demo)", "150g / 300g"], ["Availability", "In Stock (Lucknow)"]], "desc": "Wholesome, tasty reward treats ideal for daily training sessions and positive reinforcement for dogs and puppies. (Demo details — editable anytime.)", "bullets": ["Easy-to-digest training rewards (demo)", "No harsh artificial fillers", "Great for obedience training"]}, "premium-dry-food": {"id": "premium-dry-food", "name": "Premium Dry Food", "img": "images/Food/04_Premium_Dry_Food.jpg", "back": "food.html", "category": "Pet Food", "highlights": [["Category", "Special Diet"], ["Type", "High-Protein Formula"], ["Pack Size (Demo)", "2 kg / 5 kg"], ["Availability", "In Stock (Lucknow)"]], "desc": "High-protein, nutrient-rich formula designed for active pets and sensitive stomachs, supporting lean muscle and shiny coats. (Demo details — editable anytime.)", "bullets": ["Rich in natural protein & fiber (demo)", "Gentle on digestion", "Suitable for active breeds"]}, "dog-toy-ball": {"id": "dog-toy-ball", "name": "Dog Toy Ball", "img": "images/Accessories/01_Dog_Toy_Ball.jpg", "back": "accessories.html", "category": "Accessories", "highlights": [["Type", "Interactive Chew Toy"], ["Material (Demo)", "Non-Toxic Rubber"], ["Size", "Medium / Large"], ["Availability", "In Stock (Lucknow)"]], "desc": "Durable, pet-safe rubber toy ball built for fetch, chewing, and keeping your dog active and entertained indoors or outdoors. (Demo details — editable anytime.)", "bullets": ["Bite-resistant non-toxic rubber (demo)", "Easy to clean & wash", "Helps reduce boredom"]}, "pet-bed": {"id": "pet-bed", "name": "Pet Bed", "img": "images/Accessories/02_Pet_Bed.jpg", "back": "accessories.html", "category": "Accessories", "highlights": [["Type", "Cushioned Lounger"], ["Material (Demo)", "Soft Plush & Cotton"], ["Size", "Small / Medium / Large"], ["Availability", "In Stock (Lucknow)"]], "desc": "Cozy, padded pet bed with raised sides for neck support, giving dogs and cats a warm, comfortable place to rest. (Demo details — editable anytime.)", "bullets": ["Soft, breathable cushioning (demo)", "Washable outer cover", "Non-slip bottom base"]}, "red-pet-collar": {"id": "red-pet-collar", "name": "Red Pet Collar", "img": "images/Accessories/03_Red_Pet_Collar.jpg", "back": "accessories.html", "category": "Accessories", "highlights": [["Type", "Adjustable Collar"], ["Material (Demo)", "Heavy-Duty Nylon"], ["Fit", "S / M / L Adjustable"], ["Availability", "In Stock (Lucknow)"]], "desc": "Strong, comfortable nylon collar with quick-release buckle and sturdy D-ring for leash attachment and ID tags. (Demo details — editable anytime.)", "bullets": ["Soft edges to prevent chafing (demo)", "Rust-resistant metal D-ring", "Easy length adjustment"]}, "pet-leash": {"id": "pet-leash", "name": "Pet Leash", "img": "images/Accessories/04_Pet_Leash.jpg", "back": "accessories.html", "category": "Accessories", "highlights": [["Type", "Walking Leash"], ["Material (Demo)", "Braided Nylon"], ["Length (Demo)", "1.5 Meters"], ["Availability", "In Stock (Lucknow)"]], "desc": "Reliable everyday walking leash with a padded grip handle and 360-degree swivel clasp for tangle-free walks. (Demo details — editable anytime.)", "bullets": ["Comfortable padded handle (demo)", "Strong swivel hook clasp", "Ideal for daily walks & training"]}, "shih-tzu": {"id": "shih-tzu", "name": "Shih Tzu", "img": "images/Dogs/05_Shih_Tzu.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Small (4–7.5 kg)"], ["Lifespan", "10–18 Years"], ["Temperament", "Affectionate, Playful & Calm"], ["India Climate Fit", "Moderate Indoors (Needs AC)"], ["Grooming", "Low-shedding; trim every 6–8 wks"], ["Ideal For", "Apartments, seniors & gentle families"]], "desc": "Bred as a royal indoor lapdog, the Shih Tzu is affectionate, people-focused, and low-shedding. One of India's fastest-growing apartment breeds.", "bullets": ["Coat & Care: Silky flowing coat (or easy 'puppy trim'); brush regularly & keep eyes clean.", "Favorite Foods: Small-bite chicken/lamb kibble, boiled shredded chicken, pumpkin & soft chews.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & spicy human food.", "Likes: Lap cuddles, plush squeaky toys, gentle brushing & short indoor fetch.", "Ideal Home: Air-conditioned indoor apartment with soft beds & cool dawn/dusk walks."]}, "pomeranian": {"id": "pomeranian", "name": "Pomeranian", "img": "images/Dogs/06_Pomeranian.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Small (1.5–3.2 kg)"], ["Lifespan", "12–16 Years"], ["Temperament", "Lively, Bold & Alert"], ["India Climate Fit", "Moderate (Dense coat; needs AC)"], ["Grooming", "Weekly brushing; groom every 4–6 wks"], ["Ideal For", "Apartments, singles & seniors"]], "desc": "Fluffy, fox-faced toy breed with a bold 'big-dog' personality and bright, inquisitive spirit. Makes an alert little watchdog and loyal indoor companion.", "bullets": ["Coat & Care: Fluffy double coat; brush weekly, use a harness (never collar) & regular dental care.", "Favorite Foods: Small-breed chicken/salmon kibble, boiled egg whites & finely diced carrots/apples.", "Avoid Feeding: Chocolate, xylitol, grapes/raisins, onions/garlic & hard/cooked bones.", "Likes: Learning tricks, fluffy squeaky toys, short harness walks & greeting visitors.", "Ideal Home: Cool, air-conditioned apartment with safe low furniture (tiny bones are delicate)."]}, "siberian-husky": {"id": "siberian-husky", "name": "Siberian Husky", "img": "images/Dogs/07_Siberian_Husky.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Medium–Large (16–27 kg)"], ["Lifespan", "12–15 Years"], ["Temperament", "Friendly, Playful & Independent"], ["India Climate Fit", "Low (Requires 18–24°C AC)"], ["Exercise Need", "1–2 hours vigorous daily play"], ["Ideal For", "Active, experienced owners with AC"]], "desc": "Striking, wolf-like sled dog with expressive eyes and a friendly, talkative personality. Needs plenty of exercise, cool indoor temperatures, and secure spaces.", "bullets": ["Coat & Care: Thick double coat; brush frequently during heavy shedding — never shave the coat.", "Favorite Foods: High-protein fish/poultry kibble, boneless meat, fish oil & summer ice/broth cubes.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & high-carb junk food.", "Likes: Running, vocal 'talking'/howling, puzzle toys, digging cool earth & ice cubes.", "Ideal Home: 18–24°C AC home with escape-proof fencing & cool early-morning/night walks."]}, "pug": {"id": "pug", "name": "Pug", "img": "images/Dogs/08_Pug.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Small (6.4–8.2 kg)"], ["Lifespan", "12–15 Years"], ["Temperament", "Charming, Even-Tempered & Loving"], ["India Climate Fit", "Low (Flat-faced; needs summer AC)"], ["Exercise Need", "~20 mins gentle daily walks"], ["Ideal For", "Apartments, kids, seniors & first-timers"]], "desc": "An all-time Indian household favorite — comical, affectionate, and easygoing. Sturdy enough for kids and perfectly sized for cozy apartment living.", "bullets": ["Coat & Care: Smooth short coat; clean & dry facial folds regularly and manage portion sizes.", "Favorite Foods: Measured small-breed kibble, plain pumpkin, boiled chicken & cucumber/carrot slices.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & salty/greasy snacks.", "Likes: Couch naps, snoring beside owners, short playful games & mealtime routines.", "Ideal Home: Cool, air-conditioned apartment with gentle cool-hour walks."]}, "french-bulldog": {"id": "french-bulldog", "name": "French Bulldog", "img": "images/Dogs/09_French_Bulldog.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Small (Under 12.7 kg)"], ["Lifespan", "10–12 Years"], ["Temperament", "Playful, Quiet & Affectionate"], ["India Climate Fit", "Low (24/7 summer AC mandatory)"], ["Exercise Need", "Short daily walks & indoor play"], ["Ideal For", "Urban professionals & calm families"]], "desc": "Compact, muscular companion famous for its adorable 'bat ears' and quiet, clownish charm. Rarely barks and loves lounging right next to its favorite humans.", "bullets": ["Coat & Care: Short smooth coat; minimal brushing, clean facial folds & keep away from deep pools.", "Favorite Foods: Hypoallergenic kibble (salmon, duck, lamb), plain pumpkin & blueberries.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & dairy/greasy foods.", "Likes: Short tug games, durable chew toys, cool beds & belly rubs.", "Ideal Home: Air-conditioned apartment with cool-hour strolls and close family company."]}, "doberman": {"id": "doberman", "name": "Doberman Pinscher", "img": "images/Dogs/10_Doberman.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Large (27–45 kg)"], ["Lifespan", "10–13 Years"], ["Temperament", "Loyal, Fearless & Highly Trainable"], ["India Climate Fit", "Good (Short single coat)"], ["Exercise Need", "High-energy daily runs & training"], ["Ideal For", "Experienced, active owners & security"]], "desc": "Sleek, athletic, and deeply devoted guardian breed that adapts well to Indian weather. Intelligent and eager to learn with consistent leadership and daily exercise.", "bullets": ["Coat & Care: Very low-maintenance 'wash and wear' short coat; quick weekly mitt brushing.", "Favorite Foods: High-protein meat kibble (lamb/chicken/beef), boiled eggs & omega fish oil.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol, macadamia nuts & cooked bones.", "Likes: Running alongside owners, advanced obedience/agility, tug toys & leaning on family.", "Ideal Home: Spacious home with active daily exercise, indoor sleeping & winter sweaters in North India."]}, "rottweiler": {"id": "rottweiler", "name": "Rottweiler", "img": "images/Dogs/11_Rottweiler.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Large (35–61 kg)"], ["Lifespan", "8–10 Years"], ["Temperament", "Calm, Confident & Devoted"], ["India Climate Fit", "Moderate (Shade & AC in summer)"], ["Exercise Need", "60–90 mins daily exercise"], ["Ideal For", "Experienced handlers & independent homes"]], "desc": "Powerful, confident, and deeply loyal family protector with a calm, steady nature at home. Thrives with early socialization, structured training, and dedicated owners.", "bullets": ["Coat & Care: Short black-and-rust coat; brush 1–3 times/week, clean ears weekly & dry after rain.", "Favorite Foods: Large-breed kibble (lamb/chicken/fish), boiled eggs, plain curd & carrots.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & fatty table scraps.", "Likes: Strength/tug games, structured training, carrying balls & guarding the home.", "Ideal Home: Independent home or villa with secure yard and cool indoor resting space."]}, "toy-pomeranian": {"id": "toy-pomeranian", "name": "Toy Pomeranian", "img": "images/Dogs/12_Toy_Pomeranian.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Toy / Tiny (1.4–3.2 kg)"], ["Lifespan", "12–16 Years"], ["Temperament", "Lively, Affectionate & Alert"], ["India Climate Fit", "Low–Moderate (AC above 32°C)"], ["Grooming", "Weekly brushing; groom every 4–6 wks"], ["Ideal For", "Apartments, singles & gentle families"]], "desc": "Ultra-compact, teddy-bear-fluffy Toy Pomeranian with a bright, affectionate personality. Loves being pampered and fits effortlessly into cozy apartment lifestyles.", "bullets": ["Coat & Care: Profuse double coat; weekly skin-deep brushing, harness-only walks — never shave.", "Favorite Foods: Extra-small kibble (chicken/salmon), tiny boiled chicken bits & steamed pumpkin.", "Avoid Feeding: Chocolate, xylitol, grapes/raisins, onions/garlic & hard bones.", "Likes: Sitting on laps, tiny squeaky plushies, trick training & gentle brushing.", "Ideal Home: Air-conditioned apartment with safe low seating and attentive care."]}, "dachshund": {"id": "dachshund", "name": "Dachshund", "img": "images/Dogs/13_Dachshund.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Small (Mini ≤5 kg | Std 7–14 kg)"], ["Lifespan", "12–16 Years"], ["Temperament", "Spunky, Loyal & Curious"], ["India Climate Fit", "Good (Especially Smooth coat)"], ["Exercise Need", "20–30 mins daily moderate walks"], ["Ideal For", "Apartments & ground-floor homes"]], "desc": "Iconic long-backed, short-legged companion with a big-dog bark and fearless, loving heart. Great for Indian weather and apartments when kept lean with spinal care.", "bullets": ["Coat & Care: Smooth coats need minimal wiping; keep lean & use pet ramps to protect the spine.", "Favorite Foods: Lean chicken/turkey kibble, green beans, carrots, pumpkin & seedless apples.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & fatty foods (obesity harms back).", "Likes: Burrowing under blankets, squeaky toys, scent games & loyal lap naps.", "Ideal Home: Apartment or ground-floor home with pet ramps (avoid stairs and high sofa jumps)."]}, "great-dane": {"id": "great-dane", "name": "Great Dane", "img": "images/Dogs/14_Great_Dane.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Giant (45–80+ kg)"], ["Lifespan", "6–10 Years"], ["Temperament", "Gentle Giant, Patient & Dependable"], ["India Climate Fit", "Moderate (Needs space & AC)"], ["Exercise Need", "30–60 mins brisk walks"], ["Ideal For", "Spacious independent homes & villas"]], "desc": "Known as the 'Apollo of Dogs', the Great Dane combines majestic giant stature with a sweet, patient, couch-loving personality. An impressive yet gentle family guardian.", "bullets": ["Coat & Care: Short smooth single coat; weekly brushing, nail trims & non-slip flooring.", "Favorite Foods: Giant-breed kibble in slow-feeder bowls, lean chicken/fish, pumpkin & oats.", "Avoid Feeding: Single huge meals (bloat risk), chocolate, grapes/raisins, onions/garlic & xylitol.", "Likes: Oversized orthopedic beds, leaning gently on owners & unhurried brisk walks.", "Ideal Home: Spacious independent house or villa with roomy lounging areas & summer cooling."]}, "toy-poodle": {"id": "toy-poodle", "name": "Toy Poodle", "img": "images/Dogs/15_Toy_Poodle.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Toy (2–3 kg)"], ["Lifespan", "10–18 Years"], ["Temperament", "Ultra-Smart, Agile & Affectionate"], ["India Climate Fit", "Moderate (AC & short summer clip)"], ["Grooming", "Low-shedding; clip every 4–6 wks"], ["Ideal For", "Apartments & allergy-sensitive homes"]], "desc": "Ranked the #2 smartest dog breed in the world, the Toy Poodle is clever, affectionate, and virtually non-shedding. A rising luxury apartment favorite across Indian metros.", "bullets": ["Coat & Care: Curly, hypoallergenic single coat; daily brushing or neat puppy clip every 4–6 weeks.", "Favorite Foods: Small-breed high-protein kibble (duck/salmon/chicken), blueberries & steamed carrots.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & sugary/salty snacks.", "Likes: Puzzle toys, trick & agility training, fetch & cuddling on soft throws.", "Ideal Home: Clean, air-conditioned apartment with mental enrichment and attentive owners."]}, "chihuahua": {"id": "chihuahua", "name": "Chihuahua", "img": "images/Dogs/16_Chihuahua.jpg", "back": "dogs.html", "category": "Dogs", "highlights": [["Size & Weight", "Tiny (1–3 kg)"], ["Lifespan", "14–16 Years"], ["Temperament", "Sassy, Alert & Fiercely Loyal"], ["India Climate Fit", "Good in dry heat (Sweater in winter)"], ["Exercise Need", "Indoor play & short harness walks"], ["Ideal For", "Singles, couples, seniors & apartments"]], "desc": "The world's smallest recognized dog breed — packed with charm, confidence, and fierce devotion to its owner. Easy to travel with and well-suited to warm Indian apartments.", "bullets": ["Coat & Care: Smooth or long coat; low grooming, harness-only walks & regular dental hygiene.", "Favorite Foods: Extra-small kibble, finely shredded boiled chicken, scrambled egg & blueberries.", "Avoid Feeding: Chocolate, xylitol, grapes/raisins, onions/garlic & oversized hard chews.", "Likes: Burrowing in warm blankets, sunbathing, cozy laps & tiny squeaky toys.", "Ideal Home: Cozy indoor apartment with calm routines (best without rough toddlers)."]}, "ragdoll-cat": {"id": "ragdoll-cat", "name": "Ragdoll Cat", "img": "images/Cats/03_Ragdoll_Cat.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Size & Weight", "Large (4.5–9.1 kg)"], ["Lifespan", "12–17 Years"], ["Temperament", "Docile, Gentle & Dog-Like"], ["India Climate Fit", "Moderate (Needs AC <26°C)"], ["Grooming", "Moderate (Brush twice weekly)"], ["Ideal For", "Families with kids & first-time owners"]], "desc": "Large, silky-coated luxury breed with striking blue eyes, famous for relaxing limp in your arms like a ragdoll. Exceptionally gentle with children and other pets.", "bullets": ["Coat & Care: Silky semi-long coat with minimal matting; brush twice weekly & provide large litter box.", "Favorite Foods: High-meat wet food (chicken, duck, salmon), broths & omega-3 coat kibble.", "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & raw yeast dough.", "Likes: Being cradled like a baby, following owners room-to-room & soft plush toys.", "Ideal Home: Spacious, cool indoor home (below 26°C in summer) with loving company."]}, "british-shorthair": {"id": "british-shorthair", "name": "British Shorthair", "img": "images/Cats/04_British_Shorthair.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Size & Weight", "Medium–Large (3–8 kg)"], ["Lifespan", "12–20 Years"], ["Temperament", "Calm, Loyal & Independent"], ["India Climate Fit", "Moderate (AC in peak summer)"], ["Grooming", "Low–Moderate (Regular brushing)"], ["Ideal For", "Apartments & busy professionals"]], "desc": "Iconic teddy-bear-cheeked breed with an ultra-plush coat and copper-orange eyes. Calm, tidy, and quietly affectionate — loves sitting right beside you without being clingy.", "bullets": ["Coat & Care: Short, ultra-dense plush coat; brush regularly in summer & monitor food portions.", "Favorite Foods: Poultry/lamb wet pâtés, dental large-kibble formulas & plain cooked fish.", "Avoid Feeding: Chocolate, onions/garlic, grapes/raisins, xylitol & salty/fatty scraps.", "Likes: Sitting calmly beside you, sturdy scratching posts, catnip mice & cool tiles in summer.", "Ideal Home: Tidy, calm apartment or house with summer AC & predictable routines."]}, "indian-domestic-shorthair": {"id": "indian-domestic-shorthair", "name": "Indian Domestic Shorthair", "img": "images/Cats/05_Indian_Domestic_Shorthair.jpg", "back": "cats.html", "category": "Cats", "highlights": [["Size & Weight", "Medium (2.5–6 kg)"], ["Lifespan", "12–18 Years"], ["Temperament", "Smart, Playful & Adaptable"], ["India Climate Fit", "Excellent (Naturally built for India)"], ["Grooming", "Very Low Maintenance"], ["Ideal For", "First-time cat parents & active families"]], "desc": "Smart, agile, and deeply affectionate native Indian cat with strong natural immunity. Thrives effortlessly in India's heat and monsoons with minimal grooming needed.", "bullets": ["Coat & Care: Sleek short coat; minimal brushing, routine vaccinations & indoor play.", "Favorite Foods: Boiled boneless fish/chicken, taurine-complete wet/dry cat food & pumpkin.", "Avoid Feeding: Cow's milk (causes diarrhea), onions/garlic, chocolate, cooked bones & spicy food.", "Likes: Chasing feather wands, climbing high perches, sun-basking & window bird-watching.", "Ideal Home: Compact apartments or independent homes with cat-netted balconies."]}, "wet-pet-food": {"id": "wet-pet-food", "name": "Wet Food (Gravy Pouches)", "img": "images/Food/05_Wet_Pet_Food.jpg", "back": "food.html", "category": "Pet Food", "highlights": [["Category", "Wet Food"], ["Type", "Chunks in Savory Gravy"], ["Pack Size (Demo)", "85g / 100g Pouches"], ["Availability", "In Stock (Lucknow)"]], "desc": "Tender, moisture-rich meat chunks in savory gravy suitable for dogs and cats, ideal for hydration, picky eaters, and mixing with dry kibble. (Demo details — editable anytime.)", "bullets": ["Supports healthy hydration & digestion (demo)", "Great as a standalone meal or kibble topper", "Available in multiple flavors for dogs & cats"]}};
+  <script src="scripts/icons.js"></script>
+  <script>
+    (async function () {
+      const UI = window.BalajiUI;
+      UI.mountHeader('');
+      UI.mountFooter();
 
-  function loadFavs(){
-    try {
-      const parsed = JSON.parse(localStorage.getItem(FAV_KEY) || '[]');
-      return new Set(Array.isArray(parsed) ? parsed : []);
-    } catch {
-      return new Set();
-    }
-  }
-  function saveFavs(set){
-    try { localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(set))); } catch {}
-  }
-  function safeImgSrc(src){
-    if (typeof src !== 'string') return 'images/hero_pets.jpg';
-    const trimmed = src.trim();
-    if (/^(images\/[a-zA-Z0-9._\-\/]+|https:\/\/[^\s]+|data:image\/(?:png|jpeg|jpg|webp|gif);base64,[A-Za-z0-9+/=]+)$/.test(trimmed)) return trimmed;
-    return 'images/hero_pets.jpg';
-  }
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id');
+      const from = params.get('from');
+      const backLink = document.getElementById('backLink');
+      const favBtn = document.getElementById('favBtn');
+      favBtn.innerHTML = UI.ICONS.heart;
 
-  const params = new URLSearchParams(window.location.search);
-  const requestedId = params.get('id') || 'golden-retriever-puppy';
-  const requestedFrom = params.get('from');
-  const inqName = document.getElementById('inqName');
-  const inqMsg = document.getElementById('inqMsg');
-  const inqWa = document.getElementById('inqWa');
-  const favBtn = document.getElementById('favBtn');
-  let activeItem = ITEMS['golden-retriever-puppy'];
+      const items = await UI.loadCatalog();
+      const item = items.find(i => i.id === id) || items[0];
 
-  function updateWa(){
-    const customer = (inqName.value || '').trim();
-    const msg = (inqMsg.value || '').trim() || ('Hi Balaji Pet Shop & Dog Kennel, I would like to inquire about ' + activeItem.name + '.');
-    const text = (customer ? 'Name: ' + customer + '\n' : '') + msg;
-    inqWa.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
-  }
-
-  function renderItem(item){
-    activeItem = item;
-    const safeBack = ALLOWED_BACK.has(requestedFrom) ? requestedFrom : (ALLOWED_BACK.has(item.back) ? item.back : 'index.html');
-    document.title = item.name + ' | Balaji Pet Shop & Dog Kennel - Lucknow';
-    document.getElementById('backLink').href = safeBack;
-
-    const imgEl = document.getElementById('itemImg');
-    imgEl.src = safeImgSrc(item.img);
-    imgEl.alt = item.name;
-    document.getElementById('itemBadge').textContent = item.categoryLabel || item.category || 'Pet Item';
-    document.getElementById('itemTitle').textContent = item.name;
-    document.getElementById('itemDesc').textContent = item.desc || 'Contact Balaji Pet Shop & Dog Kennel, Lucknow for availability and details.';
-
-    const hiWrap = document.getElementById('itemHighlights');
-    hiWrap.replaceChildren();
-    (item.highlights || []).forEach(([k, v]) => {
-      const card = document.createElement('div');
-      card.className = 'hi-card';
-      const lbl = document.createElement('div');
-      lbl.className = 'hi-label';
-      lbl.textContent = k;
-      const val = document.createElement('div');
-      val.className = 'hi-val';
-      val.textContent = v;
-      card.append(lbl, val);
-      hiWrap.appendChild(card);
-    });
-
-    const ul = document.getElementById('itemBullets');
-    ul.replaceChildren();
-    (item.bullets || []).forEach((b) => {
-      const li = document.createElement('li');
-      li.textContent = b;
-      ul.appendChild(li);
-    });
-
-    inqMsg.value = 'Hi Balaji Pet Shop & Dog Kennel, I would like to inquire about ' + item.name + '. Please share details and availability.';
-    updateWa();
-
-    const favs = loadFavs();
-    const liked = favs.has(item.id);
-    favBtn.setAttribute('aria-pressed', String(liked));
-    favBtn.setAttribute('aria-label', liked ? 'Remove from favourites' : 'Add to favourites');
-    favBtn.textContent = liked ? '♥' : '♡';
-  }
-
-  inqName.addEventListener('input', updateWa);
-  inqMsg.addEventListener('input', updateWa);
-  favBtn.addEventListener('click', () => {
-    const favs = loadFavs();
-    const liked = favBtn.getAttribute('aria-pressed') !== 'true';
-    favBtn.setAttribute('aria-pressed', String(liked));
-    favBtn.setAttribute('aria-label', liked ? 'Remove from favourites' : 'Add to favourites');
-    favBtn.textContent = liked ? '♥' : '♡';
-    if (liked) favs.add(activeItem.id);
-    else favs.delete(activeItem.id);
-    saveFavs(favs);
-  });
-
-  // Render embedded fallback immediately, then check local draft or data/products.json
-  if (Object.prototype.hasOwnProperty.call(ITEMS, requestedId)) {
-    renderItem(ITEMS[requestedId]);
-  } else {
-    renderItem(ITEMS['golden-retriever-puppy']);
-  }
-
-  (async function syncDetails(){
-    try {
-      const rawDraft = localStorage.getItem(DRAFT_KEY);
-      if (rawDraft) {
-        const draft = JSON.parse(rawDraft);
-        if (draft && Array.isArray(draft.products)) {
-          const found = draft.products.find((p) => p.id === requestedId);
-          if (found) { renderItem(found); return; }
-        }
+      if (!item) {
+        document.getElementById('itemTitle').textContent = 'Item not found';
+        document.getElementById('itemDesc').textContent = 'Please return to the catalog and select an available pet or product.';
+        return;
       }
-    } catch {}
-    if (window.location.protocol === 'file:') return;
-    try {
-      const res = await fetch('data/products.json?t=' + Date.now(), { cache: 'no-store' });
-      if (!res.ok) return;
-      const payload = await res.json();
-      if (payload && Array.isArray(payload.products)) {
-        const found = payload.products.find((p) => p.id === requestedId);
-        if (found) renderItem(found);
-      }
-    } catch {}
-  })();
 
-  const menuToggle = document.getElementById('menuToggle');
-  const menuPanel = document.getElementById('menuPanel');
-  if (menuToggle && menuPanel) {
-    const closeMenu = () => {
-      menuPanel.classList.remove('open');
-      menuToggle.setAttribute('aria-expanded', 'false');
-    };
-    menuToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const open = menuPanel.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(open));
-    });
-    menuPanel.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
-    document.addEventListener('click', (e) => {
-      if (!menuPanel.contains(e.target) && !menuToggle.contains(e.target)) closeMenu();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeMenu();
-    });
-  }
-})();
-</script>
+      const categoryPage = from || `${item.category || 'dogs'}.html`;
+      backLink.href = categoryPage;
+      document.title = `${item.name} | Balaji Pet Shop & Dog Kennel — Lucknow`;
+
+      const img = document.getElementById('itemImg');
+      img.src = item.img || 'images/hero-pets.jpg';
+      img.alt = item.name;
+      img.onerror = () => { img.onerror = null; img.src = 'images/hero-pets.jpg'; };
+
+      document.getElementById('itemBadge').textContent = item.categoryLabel || item.category;
+      document.getElementById('itemTitle').textContent = item.name;
+      document.getElementById('itemDesc').textContent = item.desc || 'Contact Balaji Pet Shop & Dog Kennel for complete details, current availability, and care guidance.';
+
+      const hiWrap = document.getElementById('itemHighlights');
+      const highlights = Array.isArray(item.highlights) ? item.highlights : [];
+      hiWrap.innerHTML = highlights.map(([k, v]) => `
+        <div class="highlight-card">
+          <span>${UI.escapeHtml(k)}</span>
+          <strong>${UI.escapeHtml(v)}</strong>
+        </div>
+      `).join('');
+
+      const bullets = Array.isArray(item.bullets) ? item.bullets : [];
+      if (bullets.length) {
+        document.getElementById('bulletsWrap').hidden = false;
+        document.getElementById('itemBullets').innerHTML = bullets.map(b => `<li>${UI.escapeHtml(b)}</li>`).join('');
+      }
+
+      // Favourites state
+      const isFav = UI.getFavs().has(item.id);
+      favBtn.setAttribute('aria-pressed', String(isFav));
+      favBtn.addEventListener('click', () => {
+        const added = UI.toggleFav(item.id);
+        favBtn.setAttribute('aria-pressed', String(added));
+        UI.toast(added ? 'Saved to favourites' : 'Removed from favourites');
+      });
+
+      // Inquiry form
+      const inqName = document.getElementById('inqName');
+      const inqMsg = document.getElementById('inqMsg');
+      const inqWa = document.getElementById('inqWa');
+      inqMsg.value = `Hi Balaji Pet Shop & Dog Kennel, I would like to inquire about ${item.name}. Please share availability and details.`;
+
+      function updateWa() {
+        const text = (inqName.value.trim() ? `Name: ${inqName.value.trim()}\n` : '') + inqMsg.value.trim();
+        inqWa.href = `https://wa.me/${UI.SHOP.waNumber}?text=${encodeURIComponent(text)}`;
+      }
+      updateWa();
+      inqName.addEventListener('input', updateWa);
+      inqMsg.addEventListener('input', updateWa);
+    })();
+  </script>
 </body>
 </html>

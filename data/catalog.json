@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "labrador-puppy",
+    "name": "Labrador Retriever",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/01_Labrador_dog.jpg",
+    "groups": [
+      "large",
+      "popular"
+    ],
+    "searchTerms": "labrador retriever dog puppy family large popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Large (25–36 kg)"
+      ],
+      [
+        "Lifespan",
+        "11–13 Years"
+      ],
+      [
+        "Temperament",
+        "Friendly, Loyal & Playful"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate–Good (AC in peak summer)"
+      ],
+      [
+        "Exercise Need",
+        "45–60 mins daily"
+      ],
+      [
+        "Ideal For",
+        "Families with kids & first-time owners"
+      ]
+    ],
+    "desc": "India's #1 family dog — outgoing, gentle, and famously patient with children. Easy to train and full of playful energy, Labradors thrive in loving, active homes.",
+    "bullets": [
+      "Coat & Care: Short, water-repellent double coat; weekly brushing & regular ear checks.",
+      "Favorite Foods: Boiled chicken, eggs, salmon, carrots, pumpkin & measured high-protein kibble.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & cooked bones.",
+      "Likes: Fetch with tennis balls, swimming, belly rubs & greeting visitors.",
+      "Ideal Home: Active family home or spacious apartment with daily outdoor play & summer AC."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "golden-retriever-puppy",
+    "name": "Golden Retriever",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/02_Golden_Retriever.jpg",
+    "groups": [
+      "large",
+      "popular"
+    ],
+    "searchTerms": "golden retriever dog puppy family large popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Large (25–34 kg)"
+      ],
+      [
+        "Lifespan",
+        "10–12 Years"
+      ],
+      [
+        "Temperament",
+        "Gentle, Intelligent & Devoted"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (Needs summer AC)"
+      ],
+      [
+        "Grooming",
+        "Brush 2–4 times/week"
+      ],
+      [
+        "Ideal For",
+        "Families with young kids & multi-pet homes"
+      ]
+    ],
+    "desc": "Exceptionally gentle, smart, and affectionate family companion with a lush golden coat. Known for their calm patience with kids and joyful, playful nature.",
+    "bullets": [
+      "Coat & Care: Dense medium-long golden coat; brush regularly & dry well during monsoons.",
+      "Favorite Foods: Lean chicken/turkey, salmon/fish oil, blueberries, sweet potatoes & coat-care kibble.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol, avocado & spicy scraps.",
+      "Likes: Carrying soft plush toys, swimming, brushing sessions & family cuddles.",
+      "Ideal Home: Loving indoor home with cool resting spots, summer AC & daily park walks."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "german-shepherd",
+    "name": "German Shepherd",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/03_German_Shepherd.jpg",
+    "groups": [
+      "large",
+      "popular"
+    ],
+    "searchTerms": "german shepherd alsatian guard working large popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Large (23–40 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–14 Years"
+      ],
+      [
+        "Temperament",
+        "Courageous, Loyal & Protective"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate–Good (Shade & summer AC)"
+      ],
+      [
+        "Exercise Need",
+        "90+ mins daily activity"
+      ],
+      [
+        "Ideal For",
+        "Active owners & home security"
+      ]
+    ],
+    "desc": "One of the world's smartest working and guard breeds — deeply loyal, confident, and naturally protective of family. Excels with early socialization and structured training.",
+    "bullets": [
+      "Coat & Care: Double coat; brush every few days, especially during seasonal shedding.",
+      "Favorite Foods: High-protein chicken/lamb meals, boiled eggs, rice with curd & joint-support kibble.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & fatty table scraps.",
+      "Likes: Obedience training, scent games, frisbee/ball fetch & patrolling with owners.",
+      "Ideal Home: House with yard or active household committed to daily exercise & mental tasks."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "beagle-puppy",
+    "name": "Beagle",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/04_Beagle.jpg",
+    "groups": [
+      "medium",
+      "popular"
+    ],
+    "searchTerms": "beagle hound puppy apartment medium popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Medium (9–14 kg)"
+      ],
+      [
+        "Lifespan",
+        "10–15 Years"
+      ],
+      [
+        "Temperament",
+        "Cheerful, Curious & Social"
+      ],
+      [
+        "India Climate Fit",
+        "Good–Very Good (Short coat)"
+      ],
+      [
+        "Exercise Need",
+        "~60 mins daily sniff walks"
+      ],
+      [
+        "Ideal For",
+        "Apartments, kids & multi-dog homes"
+      ]
+    ],
+    "desc": "Compact, merry, and endlessly curious scent hound that adapts wonderfully to Indian apartments and weather. Loves company and thrives on playful family interaction.",
+    "bullets": [
+      "Coat & Care: Low-maintenance short coat; weekly brushing & floppy-ear cleaning.",
+      "Favorite Foods: Chicken, fish, apples, carrots, xylitol-free peanut butter & portioned kibble.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & overfeeding (weight-prone).",
+      "Likes: Sniffari walks, puzzle feeders, squeaky toys & sofa cuddles.",
+      "Ideal Home: Apartment or house with secure leash/fencing (loves following scents!)."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shih-tzu",
+    "name": "Shih Tzu",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/05_Shih_Tzu.jpg",
+    "groups": [
+      "small",
+      "popular"
+    ],
+    "searchTerms": "shih tzu toy apartment small popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Small (4–7.5 kg)"
+      ],
+      [
+        "Lifespan",
+        "10–18 Years"
+      ],
+      [
+        "Temperament",
+        "Affectionate, Playful & Calm"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate Indoors (Needs AC)"
+      ],
+      [
+        "Grooming",
+        "Low-shedding; trim every 6–8 wks"
+      ],
+      [
+        "Ideal For",
+        "Apartments, seniors & gentle families"
+      ]
+    ],
+    "desc": "Bred as a royal indoor lapdog, the Shih Tzu is affectionate, people-focused, and low-shedding. One of India's fastest-growing apartment breeds.",
+    "bullets": [
+      "Coat & Care: Silky flowing coat (or easy 'puppy trim'); brush regularly & keep eyes clean.",
+      "Favorite Foods: Small-bite chicken/lamb kibble, boiled shredded chicken, pumpkin & soft chews.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & spicy human food.",
+      "Likes: Lap cuddles, plush squeaky toys, gentle brushing & short indoor fetch.",
+      "Ideal Home: Air-conditioned indoor apartment with soft beds & cool dawn/dusk walks."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "pomeranian",
+    "name": "Pomeranian",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/06_Pomeranian.jpg",
+    "groups": [
+      "small",
+      "popular"
+    ],
+    "searchTerms": "pomeranian pom fluffy toy small popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Small (1.5–3.2 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–16 Years"
+      ],
+      [
+        "Temperament",
+        "Lively, Bold & Alert"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (Dense coat; needs AC)"
+      ],
+      [
+        "Grooming",
+        "Weekly brushing; groom every 4–6 wks"
+      ],
+      [
+        "Ideal For",
+        "Apartments, singles & seniors"
+      ]
+    ],
+    "desc": "Fluffy, fox-faced toy breed with a bold 'big-dog' personality and bright, inquisitive spirit. Makes an alert little watchdog and loyal indoor companion.",
+    "bullets": [
+      "Coat & Care: Fluffy double coat; brush weekly, use a harness (never collar) & regular dental care.",
+      "Favorite Foods: Small-breed chicken/salmon kibble, boiled egg whites & finely diced carrots/apples.",
+      "Avoid Feeding: Chocolate, xylitol, grapes/raisins, onions/garlic & hard/cooked bones.",
+      "Likes: Learning tricks, fluffy squeaky toys, short harness walks & greeting visitors.",
+      "Ideal Home: Cool, air-conditioned apartment with safe low furniture (tiny bones are delicate)."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "siberian-husky",
+    "name": "Siberian Husky",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/07_Siberian_Husky.jpg",
+    "groups": [
+      "large",
+      "popular"
+    ],
+    "searchTerms": "siberian husky wolf blue eyes large popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Medium–Large (16–27 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–15 Years"
+      ],
+      [
+        "Temperament",
+        "Friendly, Playful & Independent"
+      ],
+      [
+        "India Climate Fit",
+        "Low (Requires 18–24°C AC)"
+      ],
+      [
+        "Exercise Need",
+        "1–2 hours vigorous daily play"
+      ],
+      [
+        "Ideal For",
+        "Active, experienced owners with AC"
+      ]
+    ],
+    "desc": "Striking, wolf-like sled dog with expressive eyes and a friendly, talkative personality. Needs plenty of exercise, cool indoor temperatures, and secure spaces.",
+    "bullets": [
+      "Coat & Care: Thick double coat; brush frequently during heavy shedding — never shave the coat.",
+      "Favorite Foods: High-protein fish/poultry kibble, boneless meat, fish oil & summer ice/broth cubes.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & high-carb junk food.",
+      "Likes: Running, vocal 'talking'/howling, puzzle toys, digging cool earth & ice cubes.",
+      "Ideal Home: 18–24°C AC home with escape-proof fencing & cool early-morning/night walks."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "pug",
+    "name": "Pug",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/08_Pug.jpg",
+    "groups": [
+      "small",
+      "popular"
+    ],
+    "searchTerms": "pug toy flat face apartment small popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Small (6.4–8.2 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–15 Years"
+      ],
+      [
+        "Temperament",
+        "Charming, Even-Tempered & Loving"
+      ],
+      [
+        "India Climate Fit",
+        "Low (Flat-faced; needs summer AC)"
+      ],
+      [
+        "Exercise Need",
+        "~20 mins gentle daily walks"
+      ],
+      [
+        "Ideal For",
+        "Apartments, kids, seniors & first-timers"
+      ]
+    ],
+    "desc": "An all-time Indian household favorite — comical, affectionate, and easygoing. Sturdy enough for kids and perfectly sized for cozy apartment living.",
+    "bullets": [
+      "Coat & Care: Smooth short coat; clean & dry facial folds regularly and manage portion sizes.",
+      "Favorite Foods: Measured small-breed kibble, plain pumpkin, boiled chicken & cucumber/carrot slices.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & salty/greasy snacks.",
+      "Likes: Couch naps, snoring beside owners, short playful games & mealtime routines.",
+      "Ideal Home: Cool, air-conditioned apartment with gentle cool-hour walks."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "french-bulldog",
+    "name": "French Bulldog",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/09_French_Bulldog.jpg",
+    "groups": [
+      "small",
+      "popular"
+    ],
+    "searchTerms": "french bulldog frenchie bat ears small popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Small (Under 12.7 kg)"
+      ],
+      [
+        "Lifespan",
+        "10–12 Years"
+      ],
+      [
+        "Temperament",
+        "Playful, Quiet & Affectionate"
+      ],
+      [
+        "India Climate Fit",
+        "Low (24/7 summer AC mandatory)"
+      ],
+      [
+        "Exercise Need",
+        "Short daily walks & indoor play"
+      ],
+      [
+        "Ideal For",
+        "Urban professionals & calm families"
+      ]
+    ],
+    "desc": "Compact, muscular companion famous for its adorable 'bat ears' and quiet, clownish charm. Rarely barks and loves lounging right next to its favorite humans.",
+    "bullets": [
+      "Coat & Care: Short smooth coat; minimal brushing, clean facial folds & keep away from deep pools.",
+      "Favorite Foods: Hypoallergenic kibble (salmon, duck, lamb), plain pumpkin & blueberries.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & dairy/greasy foods.",
+      "Likes: Short tug games, durable chew toys, cool beds & belly rubs.",
+      "Ideal Home: Air-conditioned apartment with cool-hour strolls and close family company."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "doberman",
+    "name": "Doberman Pinscher",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/10_Doberman.jpg",
+    "groups": [
+      "large"
+    ],
+    "searchTerms": "doberman pinscher guard athletic large",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Large (27–45 kg)"
+      ],
+      [
+        "Lifespan",
+        "10–13 Years"
+      ],
+      [
+        "Temperament",
+        "Loyal, Fearless & Highly Trainable"
+      ],
+      [
+        "India Climate Fit",
+        "Good (Short single coat)"
+      ],
+      [
+        "Exercise Need",
+        "High-energy daily runs & training"
+      ],
+      [
+        "Ideal For",
+        "Experienced, active owners & security"
+      ]
+    ],
+    "desc": "Sleek, athletic, and deeply devoted guardian breed that adapts well to Indian weather. Intelligent and eager to learn with consistent leadership and daily exercise.",
+    "bullets": [
+      "Coat & Care: Very low-maintenance 'wash and wear' short coat; quick weekly mitt brushing.",
+      "Favorite Foods: High-protein meat kibble (lamb/chicken/beef), boiled eggs & omega fish oil.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol, macadamia nuts & cooked bones.",
+      "Likes: Running alongside owners, advanced obedience/agility, tug toys & leaning on family.",
+      "Ideal Home: Spacious home with active daily exercise, indoor sleeping & winter sweaters in North India."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "rottweiler",
+    "name": "Rottweiler",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/11_Rottweiler.jpg",
+    "groups": [
+      "large"
+    ],
+    "searchTerms": "rottweiler guard working large",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Large (35–61 kg)"
+      ],
+      [
+        "Lifespan",
+        "8–10 Years"
+      ],
+      [
+        "Temperament",
+        "Calm, Confident & Devoted"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (Shade & AC in summer)"
+      ],
+      [
+        "Exercise Need",
+        "60–90 mins daily exercise"
+      ],
+      [
+        "Ideal For",
+        "Experienced handlers & independent homes"
+      ]
+    ],
+    "desc": "Powerful, confident, and deeply loyal family protector with a calm, steady nature at home. Thrives with early socialization, structured training, and dedicated owners.",
+    "bullets": [
+      "Coat & Care: Short black-and-rust coat; brush 1–3 times/week, clean ears weekly & dry after rain.",
+      "Favorite Foods: Large-breed kibble (lamb/chicken/fish), boiled eggs, plain curd & carrots.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & fatty table scraps.",
+      "Likes: Strength/tug games, structured training, carrying balls & guarding the home.",
+      "Ideal Home: Independent home or villa with secure yard and cool indoor resting space."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "toy-pomeranian",
+    "name": "Toy Pomeranian",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/12_Toy_Pomeranian.jpg",
+    "groups": [
+      "small",
+      "popular"
+    ],
+    "searchTerms": "toy pomeranian toy pom teacup fluffy small popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Toy / Tiny (1.4–3.2 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–16 Years"
+      ],
+      [
+        "Temperament",
+        "Lively, Affectionate & Alert"
+      ],
+      [
+        "India Climate Fit",
+        "Low–Moderate (AC above 32°C)"
+      ],
+      [
+        "Grooming",
+        "Weekly brushing; groom every 4–6 wks"
+      ],
+      [
+        "Ideal For",
+        "Apartments, singles & gentle families"
+      ]
+    ],
+    "desc": "Ultra-compact, teddy-bear-fluffy Toy Pomeranian with a bright, affectionate personality. Loves being pampered and fits effortlessly into cozy apartment lifestyles.",
+    "bullets": [
+      "Coat & Care: Profuse double coat; weekly skin-deep brushing, harness-only walks — never shave.",
+      "Favorite Foods: Extra-small kibble (chicken/salmon), tiny boiled chicken bits & steamed pumpkin.",
+      "Avoid Feeding: Chocolate, xylitol, grapes/raisins, onions/garlic & hard bones.",
+      "Likes: Sitting on laps, tiny squeaky plushies, trick training & gentle brushing.",
+      "Ideal Home: Air-conditioned apartment with safe low seating and attentive care."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dachshund",
+    "name": "Dachshund",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/13_Dachshund.jpg",
+    "groups": [
+      "small"
+    ],
+    "searchTerms": "dachshund sausage dog hound small apartment",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Small (Mini ≤5 kg | Std 7–14 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–16 Years"
+      ],
+      [
+        "Temperament",
+        "Spunky, Loyal & Curious"
+      ],
+      [
+        "India Climate Fit",
+        "Good (Especially Smooth coat)"
+      ],
+      [
+        "Exercise Need",
+        "20–30 mins daily moderate walks"
+      ],
+      [
+        "Ideal For",
+        "Apartments & ground-floor homes"
+      ]
+    ],
+    "desc": "Iconic long-backed, short-legged companion with a big-dog bark and fearless, loving heart. Great for Indian weather and apartments when kept lean with spinal care.",
+    "bullets": [
+      "Coat & Care: Smooth coats need minimal wiping; keep lean & use pet ramps to protect the spine.",
+      "Favorite Foods: Lean chicken/turkey kibble, green beans, carrots, pumpkin & seedless apples.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & fatty foods (obesity harms back).",
+      "Likes: Burrowing under blankets, squeaky toys, scent games & loyal lap naps.",
+      "Ideal Home: Apartment or ground-floor home with pet ramps (avoid stairs and high sofa jumps)."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "great-dane",
+    "name": "Great Dane",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/14_Great_Dane.jpg",
+    "groups": [
+      "large"
+    ],
+    "searchTerms": "great dane giant gentle large",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Giant (45–80+ kg)"
+      ],
+      [
+        "Lifespan",
+        "6–10 Years"
+      ],
+      [
+        "Temperament",
+        "Gentle Giant, Patient & Dependable"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (Needs space & AC)"
+      ],
+      [
+        "Exercise Need",
+        "30–60 mins brisk walks"
+      ],
+      [
+        "Ideal For",
+        "Spacious independent homes & villas"
+      ]
+    ],
+    "desc": "Known as the 'Apollo of Dogs', the Great Dane combines majestic giant stature with a sweet, patient, couch-loving personality. An impressive yet gentle family guardian.",
+    "bullets": [
+      "Coat & Care: Short smooth single coat; weekly brushing, nail trims & non-slip flooring.",
+      "Favorite Foods: Giant-breed kibble in slow-feeder bowls, lean chicken/fish, pumpkin & oats.",
+      "Avoid Feeding: Single huge meals (bloat risk), chocolate, grapes/raisins, onions/garlic & xylitol.",
+      "Likes: Oversized orthopedic beds, leaning gently on owners & unhurried brisk walks.",
+      "Ideal Home: Spacious independent house or villa with roomy lounging areas & summer cooling."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "toy-poodle",
+    "name": "Toy Poodle",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/15_Toy_Poodle.jpg",
+    "groups": [
+      "small",
+      "popular"
+    ],
+    "searchTerms": "toy poodle hypoallergenic curly smart small popular",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Toy (2–3 kg)"
+      ],
+      [
+        "Lifespan",
+        "10–18 Years"
+      ],
+      [
+        "Temperament",
+        "Ultra-Smart, Agile & Affectionate"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (AC & short summer clip)"
+      ],
+      [
+        "Grooming",
+        "Low-shedding; clip every 4–6 wks"
+      ],
+      [
+        "Ideal For",
+        "Apartments & allergy-sensitive homes"
+      ]
+    ],
+    "desc": "Ranked the #2 smartest dog breed in the world, the Toy Poodle is clever, affectionate, and virtually non-shedding. A rising luxury apartment favorite across Indian metros.",
+    "bullets": [
+      "Coat & Care: Curly, hypoallergenic single coat; daily brushing or neat puppy clip every 4–6 weeks.",
+      "Favorite Foods: Small-breed high-protein kibble (duck/salmon/chicken), blueberries & steamed carrots.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & sugary/salty snacks.",
+      "Likes: Puzzle toys, trick & agility training, fetch & cuddling on soft throws.",
+      "Ideal Home: Clean, air-conditioned apartment with mental enrichment and attentive owners."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "chihuahua",
+    "name": "Chihuahua",
+    "category": "dogs",
+    "categoryLabel": "Dogs",
+    "img": "images/Dogs/16_Chihuahua.jpg",
+    "groups": [
+      "small"
+    ],
+    "searchTerms": "chihuahua tiny toy purse dog small",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Tiny (1–3 kg)"
+      ],
+      [
+        "Lifespan",
+        "14–16 Years"
+      ],
+      [
+        "Temperament",
+        "Sassy, Alert & Fiercely Loyal"
+      ],
+      [
+        "India Climate Fit",
+        "Good in dry heat (Sweater in winter)"
+      ],
+      [
+        "Exercise Need",
+        "Indoor play & short harness walks"
+      ],
+      [
+        "Ideal For",
+        "Singles, couples, seniors & apartments"
+      ]
+    ],
+    "desc": "The world's smallest recognized dog breed — packed with charm, confidence, and fierce devotion to its owner. Easy to travel with and well-suited to warm Indian apartments.",
+    "bullets": [
+      "Coat & Care: Smooth or long coat; low grooming, harness-only walks & regular dental hygiene.",
+      "Favorite Foods: Extra-small kibble, finely shredded boiled chicken, scrambled egg & blueberries.",
+      "Avoid Feeding: Chocolate, xylitol, grapes/raisins, onions/garlic & oversized hard chews.",
+      "Likes: Burrowing in warm blankets, sunbathing, cozy laps & tiny squeaky toys.",
+      "Ideal Home: Cozy indoor apartment with calm routines (best without rough toddlers)."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "persian-cat",
+    "name": "Persian Cat",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "images/Cats/01_Persian_Cat.jpg",
+    "groups": [
+      "adult",
+      "premium"
+    ],
+    "searchTerms": "persian cat longhair fluffy adult premium",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Medium–Large (2.5–5 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–15 Years"
+      ],
+      [
+        "Temperament",
+        "Calm, Quiet & Gentle Lap Cat"
+      ],
+      [
+        "India Climate Fit",
+        "Low–Moderate (Summer AC essential)"
+      ],
+      [
+        "Grooming",
+        "Daily brushing & eye cleaning"
+      ],
+      [
+        "Ideal For",
+        "Peaceful indoor apartments & families"
+      ]
+    ],
+    "desc": "India's #1 most popular pedigree cat — adored for its luxurious long coat, sweet expression, and calm, gentle lap-cat personality. Thrives in quiet, air-conditioned homes.",
+    "bullets": [
+      "Coat & Care: Long dense double coat; needs daily brushing, regular baths & daily eye wiping.",
+      "Favorite Foods: Wet salmon/tuna pâté, boiled boneless chicken & hairball-control kibble.",
+      "Avoid Feeding: Cow's milk, chocolate, onions/garlic, grapes/raisins & xylitol.",
+      "Likes: Gentle chin scratches, plush cushions, slow feather-wand play & sunny window perches.",
+      "Ideal Home: Quiet, peaceful indoor apartment with AC (April–September) & clean litter box."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "siamese-cat",
+    "name": "Siamese Cat",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "images/Cats/02_Siamese_Cat.jpg",
+    "groups": [
+      "adult",
+      "premium"
+    ],
+    "searchTerms": "siamese cat blue eyes vocal shorthair adult premium",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Medium (3–5 kg)"
+      ],
+      [
+        "Lifespan",
+        "15–20 Years"
+      ],
+      [
+        "Temperament",
+        "Intelligent, Social & Vocal"
+      ],
+      [
+        "India Climate Fit",
+        "High (Heat-tolerant)"
+      ],
+      [
+        "Grooming",
+        "Low (Weekly soft brushing)"
+      ],
+      [
+        "Ideal For",
+        "Interactive, playful & WFH homes"
+      ]
+    ],
+    "desc": "Sleek, sapphire-eyed classic breed famous for its affectionate, dog-like loyalty and playful 'conversations'. One of the best-adapted pedigree cats for India's warm climate.",
+    "bullets": [
+      "Coat & Care: Very short, smooth coat; minimal weekly brushing plus plenty of interactive play.",
+      "Favorite Foods: Lean shredded chicken/turkey, ocean fish wet pouches & high-protein dental kibble.",
+      "Avoid Feeding: Cow's milk, onions/garlic, chocolate, caffeine & xylitol.",
+      "Likes: Talking back to owners, puzzle feeders, tall cat trees & sleeping under warm blankets.",
+      "Ideal Home: Enriched indoor home with climbing shelves, toys & regular social company."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "ragdoll-cat",
+    "name": "Ragdoll Cat",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "images/Cats/03_Ragdoll_Cat.jpg",
+    "groups": [
+      "adult",
+      "premium"
+    ],
+    "searchTerms": "ragdoll cat blue eyes fluffy gentle premium",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Large (4.5–9.1 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–17 Years"
+      ],
+      [
+        "Temperament",
+        "Docile, Gentle & Dog-Like"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (Needs AC <26°C)"
+      ],
+      [
+        "Grooming",
+        "Moderate (Brush twice weekly)"
+      ],
+      [
+        "Ideal For",
+        "Families with kids & first-time owners"
+      ]
+    ],
+    "desc": "Large, silky-coated luxury breed with striking blue eyes, famous for relaxing limp in your arms like a ragdoll. Exceptionally gentle with children and other pets.",
+    "bullets": [
+      "Coat & Care: Silky semi-long coat with minimal matting; brush twice weekly & provide large litter box.",
+      "Favorite Foods: High-meat wet food (chicken, duck, salmon), broths & omega-3 coat kibble.",
+      "Avoid Feeding: Chocolate, grapes/raisins, onions/garlic, xylitol & raw yeast dough.",
+      "Likes: Being cradled like a baby, following owners room-to-room & soft plush toys.",
+      "Ideal Home: Spacious, cool indoor home (below 26°C in summer) with loving company."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "british-shorthair",
+    "name": "British Shorthair",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "images/Cats/04_British_Shorthair.jpg",
+    "groups": [
+      "adult",
+      "premium"
+    ],
+    "searchTerms": "british shorthair blue grey plush premium",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Medium–Large (3–8 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–20 Years"
+      ],
+      [
+        "Temperament",
+        "Calm, Loyal & Independent"
+      ],
+      [
+        "India Climate Fit",
+        "Moderate (AC in peak summer)"
+      ],
+      [
+        "Grooming",
+        "Low–Moderate (Regular brushing)"
+      ],
+      [
+        "Ideal For",
+        "Apartments & busy professionals"
+      ]
+    ],
+    "desc": "Iconic teddy-bear-cheeked breed with an ultra-plush coat and copper-orange eyes. Calm, tidy, and quietly affectionate — loves sitting right beside you without being clingy.",
+    "bullets": [
+      "Coat & Care: Short, ultra-dense plush coat; brush regularly in summer & monitor food portions.",
+      "Favorite Foods: Poultry/lamb wet pâtés, dental large-kibble formulas & plain cooked fish.",
+      "Avoid Feeding: Chocolate, onions/garlic, grapes/raisins, xylitol & salty/fatty scraps.",
+      "Likes: Sitting calmly beside you, sturdy scratching posts, catnip mice & cool tiles in summer.",
+      "Ideal Home: Tidy, calm apartment or house with summer AC & predictable routines."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "indian-domestic-shorthair",
+    "name": "Indian Domestic Shorthair",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "images/Cats/05_Indian_Domestic_Shorthair.jpg",
+    "groups": [
+      "adult",
+      "kitten"
+    ],
+    "searchTerms": "indian domestic shorthair indie cat desi billi adult kitten",
+    "highlights": [
+      [
+        "Size & Weight",
+        "Medium (2.5–6 kg)"
+      ],
+      [
+        "Lifespan",
+        "12–18 Years"
+      ],
+      [
+        "Temperament",
+        "Smart, Playful & Adaptable"
+      ],
+      [
+        "India Climate Fit",
+        "Excellent (Naturally built for India)"
+      ],
+      [
+        "Grooming",
+        "Very Low Maintenance"
+      ],
+      [
+        "Ideal For",
+        "First-time cat parents & active families"
+      ]
+    ],
+    "desc": "Smart, agile, and deeply affectionate native Indian cat with strong natural immunity. Thrives effortlessly in India's heat and monsoons with minimal grooming needed.",
+    "bullets": [
+      "Coat & Care: Sleek short coat; minimal brushing, routine vaccinations & indoor play.",
+      "Favorite Foods: Boiled boneless fish/chicken, taurine-complete wet/dry cat food & pumpkin.",
+      "Avoid Feeding: Cow's milk (causes diarrhea), onions/garlic, chocolate, cooked bones & spicy food.",
+      "Likes: Chasing feather wands, climbing high perches, sun-basking & window bird-watching.",
+      "Ideal Home: Compact apartments or independent homes with cat-netted balconies."
+    ],
+    "inStock": true
+  },
+  {
+    "id": "maine-coon-kitten",
+    "name": "Maine Coon Kitten",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "kitten",
+      "premium"
+    ],
+    "searchTerms": "maine coon kitten",
+    "highlights": [
+      [
+        "Breed",
+        "Maine Coon"
+      ],
+      [
+        "Age (Demo)",
+        "3 Months"
+      ],
+      [
+        "Coat",
+        "Medium-Long"
+      ],
+      [
+        "Availability",
+        "Available (Lucknow)"
+      ]
+    ],
+    "desc": "Playful Maine Coon kitten known for its gentle giant personality, tufted ears, and friendly social behavior. (Demo details — editable anytime.)",
+    "bullets": [
+      "Social & affectionate temperament (demo)",
+      "Vet-checked & dewormed",
+      "Starter nutrition guidance provided"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "cute-kitten",
+    "name": "Cute Kitten",
+    "category": "cats",
+    "categoryLabel": "Cats",
+    "img": "https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "kitten"
+    ],
+    "searchTerms": "cute kitten",
+    "highlights": [
+      [
+        "Breed",
+        "Domestic Short Hair"
+      ],
+      [
+        "Age (Demo)",
+        "8–10 Weeks"
+      ],
+      [
+        "Temperament",
+        "Playful & Active"
+      ],
+      [
+        "Availability",
+        "Available (Lucknow)"
+      ]
+    ],
+    "desc": "Adorable, active kitten ready for a loving home. Raised with care, litter-trained, and comfortable around people. (Demo details — editable anytime.)",
+    "bullets": [
+      "Litter-trained & playful (demo)",
+      "Dewormed & health-checked",
+      "Easy-care coat & feeding guide"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "pedigree-dog-food",
+    "name": "Pedigree Dog Food",
+    "category": "food",
+    "categoryLabel": "Pet Food",
+    "img": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "dry",
+      "food",
+      "dog",
+      "food"
+    ],
+    "searchTerms": "pedigree dog food",
+    "highlights": [
+      [
+        "Brand",
+        "Pedigree"
+      ],
+      [
+        "Type",
+        "Dry Dog Food"
+      ],
+      [
+        "Pack Size (Demo)",
+        "3 kg / 10 kg"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Complete and balanced daily nutrition for dogs, formulated with protein, vitamins, and minerals to support healthy skin, coat, and energy. (Demo details — editable anytime.)",
+    "bullets": [
+      "Supports immunity & digestion (demo)",
+      "Available in multiple pack sizes",
+      "Suitable for daily feeding"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "whiskas-cat-food",
+    "name": "Whiskas Cat Food",
+    "category": "food",
+    "categoryLabel": "Pet Food",
+    "img": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "dry",
+      "food",
+      "cat",
+      "food"
+    ],
+    "searchTerms": "whiskas cat food",
+    "highlights": [
+      [
+        "Brand",
+        "Whiskas"
+      ],
+      [
+        "Type",
+        "Dry Cat Food"
+      ],
+      [
+        "Pack Size (Demo)",
+        "1.2 kg / 3 kg"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Nutritious crunchy kibbles with tasty pockets crafted for adult cats to support coat health, vision, and vitality. (Demo details — editable anytime.)",
+    "bullets": [
+      "Balanced protein & omega fatty acids (demo)",
+      "Supports urinary & coat health",
+      "Multiple pack options available"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "healthy-pet-treats",
+    "name": "Healthy Pet Treats",
+    "category": "food",
+    "categoryLabel": "Pet Food",
+    "img": "https://images.unsplash.com/photo-1582798358481-d199fb7347bb?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "treats",
+      "special",
+      "diet"
+    ],
+    "searchTerms": "healthy pet treats",
+    "highlights": [
+      [
+        "Category",
+        "Training Treats"
+      ],
+      [
+        "Type",
+        "Soft & Crunchy"
+      ],
+      [
+        "Pack Size (Demo)",
+        "150g / 300g"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Wholesome, tasty reward treats ideal for daily training sessions and positive reinforcement for dogs and puppies. (Demo details — editable anytime.)",
+    "bullets": [
+      "Easy-to-digest training rewards (demo)",
+      "No harsh artificial fillers",
+      "Great for obedience training"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "premium-dry-food",
+    "name": "Premium Dry Food",
+    "category": "food",
+    "categoryLabel": "Pet Food",
+    "img": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "wet",
+      "food",
+      "special",
+      "diet"
+    ],
+    "searchTerms": "premium dry food",
+    "highlights": [
+      [
+        "Category",
+        "Special Diet"
+      ],
+      [
+        "Type",
+        "High-Protein Formula"
+      ],
+      [
+        "Pack Size (Demo)",
+        "2 kg / 5 kg"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "High-protein, nutrient-rich formula designed for active pets and sensitive stomachs, supporting lean muscle and shiny coats. (Demo details — editable anytime.)",
+    "bullets": [
+      "Rich in natural protein & fiber (demo)",
+      "Gentle on digestion",
+      "Suitable for active breeds"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dog-toy-ball",
+    "name": "Dog Toy Ball",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "img": "https://images.unsplash.com/photo-1535294435445-d7249524ef2e?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "toys"
+    ],
+    "searchTerms": "dog toy ball",
+    "highlights": [
+      [
+        "Type",
+        "Interactive Chew Toy"
+      ],
+      [
+        "Material (Demo)",
+        "Non-Toxic Rubber"
+      ],
+      [
+        "Size",
+        "Medium / Large"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Durable, pet-safe rubber toy ball built for fetch, chewing, and keeping your dog active and entertained indoors or outdoors. (Demo details — editable anytime.)",
+    "bullets": [
+      "Bite-resistant non-toxic rubber (demo)",
+      "Easy to clean & wash",
+      "Helps reduce boredom"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "pet-bed",
+    "name": "Pet Bed",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "img": "https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "beds"
+    ],
+    "searchTerms": "pet bed",
+    "highlights": [
+      [
+        "Type",
+        "Cushioned Lounger"
+      ],
+      [
+        "Material (Demo)",
+        "Soft Plush & Cotton"
+      ],
+      [
+        "Size",
+        "Small / Medium / Large"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Cozy, padded pet bed with raised sides for neck support, giving dogs and cats a warm, comfortable place to rest. (Demo details — editable anytime.)",
+    "bullets": [
+      "Soft, breathable cushioning (demo)",
+      "Washable outer cover",
+      "Non-slip bottom base"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "red-pet-collar",
+    "name": "Red Pet Collar",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "img": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "collars"
+    ],
+    "searchTerms": "red pet collar",
+    "highlights": [
+      [
+        "Type",
+        "Adjustable Collar"
+      ],
+      [
+        "Material (Demo)",
+        "Heavy-Duty Nylon"
+      ],
+      [
+        "Fit",
+        "S / M / L Adjustable"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Strong, comfortable nylon collar with quick-release buckle and sturdy D-ring for leash attachment and ID tags. (Demo details — editable anytime.)",
+    "bullets": [
+      "Soft edges to prevent chafing (demo)",
+      "Rust-resistant metal D-ring",
+      "Easy length adjustment"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "pet-leash",
+    "name": "Pet Leash",
+    "category": "accessories",
+    "categoryLabel": "Accessories",
+    "img": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=85",
+    "groups": [
+      "leashes"
+    ],
+    "searchTerms": "pet leash",
+    "highlights": [
+      [
+        "Type",
+        "Walking Leash"
+      ],
+      [
+        "Material (Demo)",
+        "Braided Nylon"
+      ],
+      [
+        "Length (Demo)",
+        "1.5 Meters"
+      ],
+      [
+        "Availability",
+        "In Stock (Lucknow)"
+      ]
+    ],
+    "desc": "Reliable everyday walking leash with a padded grip handle and 360-degree swivel clasp for tangle-free walks. (Demo details — editable anytime.)",
+    "bullets": [
+      "Comfortable padded handle (demo)",
+      "Strong swivel hook clasp",
+      "Ideal for daily walks & training"
+    ],
+    "inStock": true
+  }
+]

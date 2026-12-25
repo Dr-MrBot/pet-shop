@@ -1,5 +1,8 @@
+# Never commit private secrets, hashed admin credentials, or node_modules
+data/admin.json
 server/.env
+server/.session_secret
 server/node_modules/
-node_modules/
+*.tmp
 .DS_Store
-*.log
+Thumbs.db

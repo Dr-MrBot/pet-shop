@@ -1,117 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#ffffff" name="theme-color"/>
-<title>Accessories | Balaji Pet Shop &amp; Dog Kennel - Lucknow</title>
-<meta content="Explore pet toys, beds, collars and leashes at Balaji Pet Shop in Lucknow. Ask about products by WhatsApp or phone." name="description"/>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff790e'/%3E%3Cellipse cx='17' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cellipse cx='27' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='38' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='47' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cpath d='M32 29c-8.2 0-15.2 6.2-15.2 13.4 0 4.6 3.9 8 9 8 2.6 0 4.2-1 6.2-1s3.6 1 6.2 1c5.1 0 9-3.4 9-8C47.2 35.2 40.2 29 32 29z' fill='%23fff'/%3E%3C/svg%3E"/>
-<link href="category.css" rel="stylesheet"/>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#f4f7fb"/>
+  <meta name="description" content="Explore pet toys, beds, collars and leashes at Balaji Pet Shop in Lucknow. Ask about products by WhatsApp or phone."/>
+  <title>Accessories | Balaji Pet Shop &amp; Dog Kennel — Lucknow</title>
+  <link rel="stylesheet" href="styles/theme.css"/>
 </head>
 <body>
-<div class="shell">
-  <header>
-    <a aria-label="Back to homepage" class="logo-home" href="index.html">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-    </a>
-    <a aria-label="Balaji Pet Shop homepage" class="brand-home" href="index.html">Balaji Pet Shop &amp;<br/>Dog Kennel - <span>Lucknow</span></a>
-    <nav aria-label="Website pages" class="desktop-nav">
-      <a href="index.html">Home</a>
-      <a href="dogs.html">Dogs</a>
-      <a href="cats.html">Cats</a>
-      <a href="food.html">Food</a>
-      <a aria-current="page" href="accessories.html">Accessories</a>
-    </nav>
-    <div class="head-actions">
-      <button aria-controls="menuPanel" aria-expanded="false" aria-label="Open navigation menu" class="icon-btn" id="menuToggle" type="button">☰</button>
-      <nav aria-label="Mobile pages" class="menu-panel" id="menuPanel">
-        <a href="index.html">Home</a>
-        <a href="dogs.html">Dogs</a>
-        <a href="cats.html">Cats</a>
-        <a href="food.html">Food</a>
-        <a aria-current="page" href="accessories.html">Accessories</a>
-      </nav>
-    </div>
-  </header>
+  <header id="site-header"></header>
 
-  <div class="search">
-    <svg aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="2.4" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-    <input aria-label="Search accessories" id="productSearch" placeholder="Search accessories..." type="search"/>
-  </div>
+  <main class="container">
+    <section class="catalog-hero">
+      <div>
+        <h1>Pet Accessories, <em>Style &amp; Care</em></h1>
+        <p>Durable chew toys, padded sleeping beds, sturdy collars, and tangle-free walking leashes for dogs and cats.</p>
+      </div>
+      <div class="catalog-hero-media">
+        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pet collar and accessories" decoding="async"/>
+      </div>
+    </section>
 
-  <section class="hero">
-    <div class="hero-copy">
-      <h1>Pet Accessories<br/><em>Style &amp; Care!</em></h1>
-      <a class="cta" href="#products">Shop Now →</a>
-    </div>
-    <img alt="Pet toys, collar, and leash" class="hero-img" decoding="async" fetchpriority="high" loading="eager" src="images/Accessories/00_Toys_Accessories_Group.jpg"/>
-  </section>
+    <section class="catalog-controls glass">
+      <div class="controls-top">
+        <div class="search-bar">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input id="productSearch" type="search" placeholder="Search toys, beds, collars, leashes..." aria-label="Search accessories"/>
+        </div>
+        <span class="result-count" id="resultCount">Loading...</span>
+      </div>
 
-  <section aria-label="Accessory categories" class="categories">
-    <button aria-label="Filter by Toys" aria-pressed="false" class="category" data-filter="toys" type="button"><span aria-hidden="true" class="emoji">🏐</span><span>Toys</span></button>
-    <button aria-label="Filter by Beds" aria-pressed="false" class="category" data-filter="beds" type="button"><span aria-hidden="true" class="emoji">🛏️</span><span>Beds</span></button>
-    <button aria-label="Filter by Collars" aria-pressed="false" class="category" data-filter="collars" type="button"><span aria-hidden="true" class="emoji">🦮</span><span>Collars</span></button>
-    <button aria-label="Filter by Leashes" aria-pressed="false" class="category" data-filter="leashes" type="button"><span aria-hidden="true" class="emoji">➰</span><span>Leashes</span></button>
-  </section>
+      <div class="quick-tiles">
+        <button type="button" class="quick-tile" data-filter="toys">Toys</button>
+        <button type="button" class="quick-tile" data-filter="beds">Beds</button>
+        <button type="button" class="quick-tile" data-filter="collars">Collars</button>
+        <button type="button" class="quick-tile" data-filter="leashes">Leashes</button>
+      </div>
 
-  <nav aria-label="Accessory filters" class="filters">
-    <button aria-pressed="true" class="filter active" data-filter="" type="button">All</button>
-    <button aria-pressed="false" class="filter" data-filter="toys" type="button">Toys</button>
-    <button aria-pressed="false" class="filter" data-filter="beds" type="button">Beds</button>
-    <button aria-pressed="false" class="filter" data-filter="collars" type="button">Collars</button>
-    <button aria-pressed="false" class="filter" data-filter="leashes" type="button">Leashes</button>
-  </nav>
+      <div class="filter-row" role="tablist" aria-label="Filter accessories">
+        <button type="button" class="chip active" data-filter="">All Accessories</button>
+        <button type="button" class="chip" data-filter="toys">Toys</button>
+        <button type="button" class="chip" data-filter="beds">Beds</button>
+        <button type="button" class="chip" data-filter="collars">Collars</button>
+        <button type="button" class="chip" data-filter="leashes">Leashes</button>
+        <button type="button" class="chip" data-filter="__favs__">Saved Favourites</button>
+      </div>
+    </section>
 
-  <main class="products" id="products">
-    <article class="product" data-group="toys" data-search="dog toy ball rubber fetch">
-      <a aria-label="View details for Dog Toy Ball" class="product-link" href="details.html?id=dog-toy-ball&amp;from=accessories.html"><img alt="Dog Toy Ball" class="product-photo" decoding="async" loading="lazy" src="images/Accessories/01_Dog_Toy_Ball.jpg"/></a>
-      <button aria-label="Add to favourites" aria-pressed="false" class="heart" type="button">♡</button>
-      <div class="details"><a class="product-link" href="details.html?id=dog-toy-ball&amp;from=accessories.html"><div class="name">Dog Toy Ball</div></a><div class="bottom"><button class="inquiry-btn" type="button">Inquiry</button></div></div>
-    </article>
-    <article class="product" data-group="beds" data-search="pet bed lounger cushion">
-      <a aria-label="View details for Pet Bed" class="product-link" href="details.html?id=pet-bed&amp;from=accessories.html"><img alt="Pet Bed" class="product-photo" decoding="async" loading="lazy" src="images/Accessories/02_Pet_Bed.jpg"/></a>
-      <button aria-label="Add to favourites" aria-pressed="false" class="heart" type="button">♡</button>
-      <div class="details"><a class="product-link" href="details.html?id=pet-bed&amp;from=accessories.html"><div class="name">Pet Bed</div></a><div class="bottom"><button class="inquiry-btn" type="button">Inquiry</button></div></div>
-    </article>
-    <article class="product" data-group="collars" data-search="red pet collar nylon buckle">
-      <a aria-label="View details for Red Pet Collar" class="product-link" href="details.html?id=red-pet-collar&amp;from=accessories.html"><img alt="Red Pet Collar" class="product-photo" decoding="async" loading="lazy" src="images/Accessories/03_Red_Pet_Collar.jpg"/></a>
-      <button aria-label="Add to favourites" aria-pressed="false" class="heart" type="button">♡</button>
-      <div class="details"><a class="product-link" href="details.html?id=red-pet-collar&amp;from=accessories.html"><div class="name">Red Pet Collar</div></a><div class="bottom"><button class="inquiry-btn" type="button">Inquiry</button></div></div>
-    </article>
-    <article class="product" data-group="leashes" data-search="pet leash walking braided nylon">
-      <a aria-label="View details for Pet Leash" class="product-link" href="details.html?id=pet-leash&amp;from=accessories.html"><img alt="Pet Leash" class="product-photo" decoding="async" loading="lazy" src="images/Accessories/04_Pet_Leash.jpg"/></a>
-      <button aria-label="Add to favourites" aria-pressed="false" class="heart" type="button">♡</button>
-      <div class="details"><a class="product-link" href="details.html?id=pet-leash&amp;from=accessories.html"><div class="name">Pet Leash</div></a><div class="bottom"><button class="inquiry-btn" type="button">Inquiry</button></div></div>
-    </article>
-    <p class="empty-state" hidden id="emptyState">No matching accessories found. Try another search or tap All.</p>
+    <section class="products-grid" id="productsGrid" aria-live="polite"></section>
   </main>
 
-  <footer>Balaji Pet Shop &amp; Dog Kennel · Lucknow</footer>
-</div>
+  <footer id="site-footer"></footer>
 
-<div aria-hidden="true" class="inq-overlay" id="inquiryOverlay">
-  <section aria-labelledby="inquiryTitle" aria-modal="true" class="inq-dialog" role="dialog">
-    <div class="inq-head">
-      <h2 id="inquiryTitle">Product Inquiry</h2>
-      <button aria-label="Close inquiry" class="inq-close" id="inquiryClose" type="button">×</button>
-    </div>
-    <div class="inq-item" id="inquiryItem"></div>
-    <div class="inq-field">
-      <label for="inquiryCustomer">Your Name (Optional)</label>
-      <input id="inquiryCustomer" placeholder="Enter your name" type="text"/>
-    </div>
-    <div class="inq-field">
-      <label for="inquiryMessage">Inquiry Message</label>
-      <textarea id="inquiryMessage" rows="4"></textarea>
-    </div>
-    <div class="inq-actions">
-      <a class="inq-wa" href="https://wa.me/917755840778" id="inquiryWhatsapp" rel="noopener noreferrer" target="_blank">💬 WhatsApp</a>
-      <a class="inq-call" href="tel:+917755840778">📞 Call Now</a>
-    </div>
-    <p class="inq-note">Balaji Pet Shop &amp; Dog Kennel · Lucknow (+91 77558 40778)</p>
-  </section>
-</div>
-<script src="category.js"></script>
+  <div class="modal-overlay" id="inquiryOverlay" aria-hidden="true">
+    <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
+      <div class="modal-head">
+        <h2 id="inquiryTitle">Quick Inquiry</h2>
+        <button type="button" class="icon-btn" id="inquiryClose" aria-label="Close inquiry">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="alert alert-info" id="inquiryItem" style="font-weight:700;"></div>
+      <div class="field">
+        <label for="inquiryCustomer">Your Name (Optional)</label>
+        <input id="inquiryCustomer" type="text" placeholder="Enter your name"/>
+      </div>
+      <div class="field">
+        <label for="inquiryMessage">Inquiry Message</label>
+        <textarea id="inquiryMessage"></textarea>
+      </div>
+      <div class="two-col-actions">
+        <a class="btn btn-whatsapp" id="inquiryWhatsapp" href="https://wa.me/917755840778" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="btn btn-navy" href="tel:+917755840778">Call Now</a>
+      </div>
+    </section>
+  </div>
+
+  <script>window.CATALOG_PAGE_CONFIG = { category: 'accessories', page: 'accessories.html' };</script>
+  <script src="scripts/icons.js"></script>
+  <script src="scripts/catalog.js"></script>
 </body>
 </html>

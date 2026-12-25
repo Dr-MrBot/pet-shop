@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "businessName": "Balaji Pet Shop & Dog Kennel - Lucknow",
+    "rating": 4.9,
+    "totalReviews": 68,
+    "reviewCountLabel": "4.9 out of 5 · 68 Google Reviews",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 66
+    },
+    "reviewTopics": [
+      "cuteness",
+      "breed",
+      "healthy",
+      "shop",
+      "puppies",
+      "genuine rates",
+      "quality pets",
+      "polite owner"
+    ],
+    "sourceNote": "Extracted from Google Maps (public listing preview). All review photos, avatars, and shop gallery photos are saved locally so they load reliably. View all 68 reviews directly on Google Maps.",
+    "googleMapsUrl": "https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!3m1!4b1!4m6!3m5!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!16s%2Fg%2F11ssj_lg_m"
+  },
+  "gallery": [
+    {
+      "src": "images/gallery/shop-4.jpg",
+      "alt": "Labrador puppy at Balaji Pet Shop & Dog Kennel, Lucknow"
+    },
+    {
+      "src": "images/gallery/shop-5.jpg",
+      "alt": "Rottweiler puppy at Balaji Pet Shop & Dog Kennel, Lucknow"
+    },
+    {
+      "src": "images/gallery/shop-2.jpg",
+      "alt": "Happy puppy pickup with customers in Lucknow"
+    },
+    {
+      "src": "images/gallery/shop-3.jpg",
+      "alt": "Balaji Pet Shop & Dog Kennel owner inside the store"
+    },
+    {
+      "src": "images/gallery/shop-1.jpg",
+      "alt": "Balaji Pet Shop storefront"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "gmap-abhijeet-jain",
+      "author": "Abhijeet Jain",
+      "authorMeta": "7 reviews · 3 photos",
+      "rating": 5,
+      "date": "5 months ago",
+      "source": "Google Maps",
+      "avatarUrl": "images/google-reviews/avatar-abhijeet.jpg",
+      "text": "Had a great experience getting my 40 day old German Shepherd puppy from here. The puppy is healthy, active, has a beautiful coat, and settled in really well. You can tell he was well cared for before coming home.\n\nThe entire process was smooth, from the initial consultation to booking and pickup. I was originally planning to get a Golden Retriever, but since one wasn't available, Chauhan Bhai patiently walked me through different options and helped me choose the perfect German Shepherd. The puppy I selected was ready for pickup the very next day.\n\nHe also included tonics, a food bowl, a collar, and starter food as complimentary gifts, which was a thoughtful touch and made the transition much easier.\n\nOverall, a genuine and trustworthy breeder. I highly recommend them to anyone looking for a healthy, well-raised puppy. Looking forward to bringing home more little fur friends from here in the future!",
+      "images": [
+        "images/google-reviews/review-abhijeet-1.jpg"
+      ],
+      "reply": "I am so glad for your trust our service Nd thank you so much sir"
+    },
+    {
+      "id": "gmap-mr-agarwal",
+      "author": "Mr. Agarwal",
+      "authorMeta": "1 review · 1 photo",
+      "rating": 5,
+      "date": "9 months ago",
+      "source": "Google Maps",
+      "avatarUrl": "images/google-reviews/avatar-agarwal.jpg",
+      "text": "Absolutely thrilled with my recent hamster purchase from this pet shop! This little golden hamster with its fluffy white patches and bright red eyes is the cutest pet ever—super healthy, active, and already loving its new home. The shop owner was super helpful, gave great care tips, and packaged everything safely. Fast delivery and the price was unbeatable for such quality.",
+      "images": [
+        "images/google-reviews/review-agarwal-1.jpg"
+      ],
+      "reply": "Thank you so much sir for trusting our service"
+    },
+    {
+      "id": "gmap-deshraj-sisodiya",
+      "author": "Deshraj Sisodiya",
+      "authorMeta": "Local Guide · 3 reviews · 24 photos",
+      "rating": 5,
+      "date": "2 months ago",
+      "source": "Google Maps",
+      "avatarUrl": "images/google-reviews/avatar-deshraj.jpg",
+      "text": "Best pet shop in India highly recommended",
+      "images": [
+        "images/google-reviews/review-deshraj-1.jpg",
+        "images/google-reviews/review-deshraj-2.jpg",
+        "images/google-reviews/review-deshraj-3.jpg",
+        "images/google-reviews/review-deshraj-4.jpg"
+      ],
+      "reply": "Thanks for trusting our pet service"
+    },
+    {
+      "id": "gmap-pankaj-kumar",
+      "author": "Pankaj Kumar",
+      "authorMeta": "1 review",
+      "rating": 5,
+      "date": "3 weeks ago",
+      "source": "Google Maps",
+      "avatarUrl": "images/google-reviews/avatar-pankaj.jpg",
+      "text": "Best cat dog hamster rabbit and all pets bestest pet shop in lucknow and all over india",
+      "images": [],
+      "reply": "Thank you for trusting our service"
+    },
+    {
+      "id": "gmap-manas-mishra",
+      "author": "Manas Mishra",
+      "authorMeta": "4 reviews · 1 photo",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "source": "Google Maps",
+      "avatarUrl": "images/google-reviews/avatar-manas.jpg",
+      "text": "I bought a German Shepherd from him. Process was smooth and pet is healthy and fit.",
+      "images": [
+        "images/google-reviews/review-manas-1.jpg"
+      ],
+      "reply": "Thank you so much"
+    }
+  ]
+}

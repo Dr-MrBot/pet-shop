@@ -1,1161 +1,484 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="#ffffff" name="theme-color"/>
-<meta content="Balaji Pet Shop &amp; Dog Kennel in Alambagh, Lucknow. Explore dogs, cats, pet food, toys, accessories, grooming and home delivery." name="description"/>
-<title>Balaji Pet Shop &amp; Dog Kennel - Lucknow</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff790e'/%3E%3Cellipse cx='17' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cellipse cx='27' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='38' cy='16' rx='5.5' ry='7.5' fill='%23fff'/%3E%3Cellipse cx='47' cy='25' rx='5.5' ry='7' fill='%23fff'/%3E%3Cpath d='M32 29c-8.2 0-15.2 6.2-15.2 13.4 0 4.6 3.9 8 9 8 2.6 0 4.2-1 6.2-1s3.6 1 6.2 1c5.1 0 9-3.4 9-8C47.2 35.2 40.2 29 32 29z' fill='%23fff'/%3E%3C/svg%3E"/>
-<style>
-  :root {
-    --navy:#0b2540; --navy-deep:#06182c; --orange:#ff6b00; --orange-2:#ff912b; --orange-dark:#e35800;
-    --cream:#fff8ef; --cream-2:#ffefd9; --ivory:#fffdf9; --white:#fff; --muted:#5b6b7f;
-    --line:#efe1d1; --shadow:0 12px 32px rgba(11,37,64,.08); --shadow-lg:0 18px 44px rgba(11,37,64,.13);
-    --radius:24px; --page:1180px;
-  }
-  *{box-sizing:border-box}
-  [hidden]{display:none!important}
-  html{scroll-behavior:smooth;scroll-padding-top:88px}
-  body{margin:0;background:var(--ivory);color:var(--navy);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:100%;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  button{font:inherit}
-  img,svg{display:block;max-width:100%}
-  .container{width:min(var(--page),calc(100% - 36px));margin:auto}
-
-  /* Header & Navigation */
-  .site-header{position:sticky;top:0;z-index:50;padding:10px 0 8px;background:rgba(255,253,249,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-  .nav-shell{position:relative;min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 18px;border:1px solid #f0e2d2;border-radius:22px;background:rgba(255,255,255,.96);box-shadow:0 8px 24px rgba(11,37,64,.07)}
-  .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:0 1 auto}
-  .brand-mark{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,#fff3e3,#ffe2bf);color:var(--orange);box-shadow:inset 0 0 0 1px rgba(255,107,0,.14)}
-  .brand-mark svg{width:27px;height:27px;fill:currentColor}
-  .brand-name{font-size:15px;font-weight:900;line-height:1.18;letter-spacing:-.4px;white-space:nowrap}
-  .brand-name span{color:var(--orange)}
-  .nav-links{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:750;white-space:nowrap}
-  .nav-links a{transition:color .2s,background .2s;padding:8px 13px;border-radius:999px;color:#273b52}
-  .nav-links a:hover{color:var(--orange-dark);background:#fff3e3}
-  .nav-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto;position:relative}
-  .icon-button{width:38px;height:38px;flex:0 0 38px;border:0;background:transparent;color:var(--navy);display:grid;place-items:center;cursor:pointer;border-radius:50%;transition:background .18s}
-  .icon-button:hover,.icon-button[aria-expanded="true"]{background:var(--cream-2);color:var(--orange-dark)}
-  .contact-button,.button-orange{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:999px;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;padding:10px 18px;font-size:13px;font-weight:800;line-height:1.15;box-shadow:0 7px 18px rgba(255,107,0,.28);transition:transform .2s,box-shadow .2s,filter .2s;white-space:nowrap;cursor:pointer;text-decoration:none}
-  .contact-button{min-height:42px;flex:0 0 auto}
-  .contact-button:hover,.button-orange:hover{filter:brightness(1.03);transform:translateY(-2px);box-shadow:0 11px 22px rgba(255,107,0,.34)}
-  .contact-button .contact-phone{width:15px;height:15px;flex:0 0 15px;fill:currentColor}
-  .contact-trigger-active{box-shadow:0 0 0 4px rgba(255,107,0,.18),0 10px 22px rgba(255,107,0,.3)}
-  .menu-button{display:none}
-  .contact-button:focus-visible,.icon-button:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(255,107,0,.45);outline-offset:2px}
-
-  /* Contact Popover anchored directly beneath Contact Us button */
-  .contact-popover{position:absolute;right:0;top:calc(100% + 14px);z-index:90;width:min(350px,calc(100vw - 24px));padding:12px;border:1px solid #ffd29b;border-radius:24px;background:rgba(255,255,255,.98);box-shadow:0 18px 44px rgba(16,43,67,.22),0 5px 16px rgba(255,121,14,.14);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.97);transform-origin:top right;transition:opacity .22s ease,transform .22s ease,visibility .22s}
-  .contact-popover.open{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
-  .contact-popover:before{content:"";position:absolute;right:56px;top:-8px;width:16px;height:16px;background:#ff8306;border-left:1px solid #ffb34d;border-top:1px solid #ffb34d;transform:rotate(45deg);pointer-events:none}
-  .contact-popover-head{position:relative;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:18px;background:linear-gradient(115deg,#ff8a08,#ff6900);color:#fff}
-  .contact-popover-head .head-icon{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border-radius:13px;background:rgba(255,255,255,.22)}
-  .contact-popover-head .head-icon svg{width:22px;height:22px;fill:#fff}
-  .contact-popover-head strong{display:block;font-size:15.5px;font-weight:900}
-  .contact-popover-head span{display:block;margin-top:2px;font-size:11.5px;opacity:.94}
-  .contact-options{display:grid;gap:8px;padding:10px 0 2px}
-  .contact-option{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 11px;border:1px solid #edf0f4;border-radius:16px;background:#fff;text-decoration:none;color:var(--navy);transition:transform .18s,border-color .18s,box-shadow .18s}
-  .contact-option:hover{transform:translateX(3px);border-color:#ffd19a;box-shadow:0 7px 16px rgba(16,43,67,.07)}
-  .contact-option .option-icon{width:41px;height:41px;flex:0 0 41px;display:grid;place-items:center;border-radius:50%;color:#fff;font-size:19px;font-weight:900;box-shadow:0 4px 10px rgba(0,0,0,.12)}
-  .contact-option .option-icon svg{width:20px;height:20px;fill:currentColor}
-  .contact-option .option-copy{min-width:0;flex:1}
-  .contact-option strong{display:block;font-size:13.5px;font-weight:900}
-  .contact-option small{display:block;margin-top:2px;color:#657386;font-size:11px}
-  .contact-option .option-arrow{font-size:20px;font-weight:700;color:#8a98a9}
-  .contact-option.call .option-icon{background:linear-gradient(135deg,#2695ff,#0862d8)}
-  .contact-option.whatsapp .option-icon{background:linear-gradient(135deg,#20df68,#00ae45)}
-  .contact-option.email .option-icon{background:linear-gradient(135deg,#ff9b22,#f06a00)}
-  .contact-option.visit .option-icon{background:linear-gradient(135deg,#b13cff,#7620d8)}
-  .contact-option.email[aria-disabled="true"]{opacity:.68;cursor:not-allowed}
-  .contact-option.email[aria-disabled="true"]:hover{transform:none;border-color:#edf0f4;box-shadow:none}
-  .contact-popover-foot{padding:9px 5px 2px;text-align:center;color:#63748a;font-size:11px;display:flex;align-items:center;justify-content:center;gap:5px}
-  .contact-popover-foot svg{width:13px;height:13px;fill:var(--orange)}
-
-  /* Search & Mobile Menu */
-  .search-panel{display:none;padding:10px 4px 6px}
-  .search-panel.open{display:block}
-  .search-panel-inner{display:flex;align-items:center;gap:10px;padding:4px 6px 4px 16px;background:#fff;border:1.5px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
-  .search-panel-inner:focus-within{border-color:var(--orange)}
-  .search-panel input{flex:1;min-width:0;padding:10px 4px;border:0;background:transparent;font:inherit;font-size:15px;outline:none;color:var(--navy)}
-  .search-clear{border:0;background:#f3f6fa;color:#54657a;border-radius:10px;padding:7px 11px;font-size:12px;font-weight:700;cursor:pointer}
-  .search-clear:hover{background:#e7edf5;color:var(--navy)}
-  .mobile-menu{display:none;padding:10px 12px 12px;margin-top:6px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:var(--shadow)}
-  .mobile-menu.open{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .mobile-menu a{padding:11px 6px;text-align:center;border-radius:12px;background:var(--cream);font-size:12.5px;font-weight:800;color:var(--navy)}
-  .mobile-menu a:hover{background:var(--cream-2);color:var(--orange-dark)}
-
-  /* Hero */
-  .hero{position:relative;overflow:hidden;min-height:460px;border-radius:0 0 36px 36px;background:radial-gradient(circle at 12% 20%,#fff6ea 0%,#faf2e8 42%,#f3dfc5 100%);border-bottom:1px solid #f0e1cf}
-  .hero-inner{min-height:460px;display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;gap:12px;padding:0}
-  .hero-copy{position:relative;z-index:3;padding:38px 14px 40px 26px}
-  .hero-eyebrow{display:inline-flex;align-items:center;gap:7px;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.88);border:1px solid #f3d7b8;color:#9a4400;font-size:12px;font-weight:800;letter-spacing:.2px;box-shadow:0 4px 14px rgba(11,37,64,.05)}
-  .hero-eyebrow .star{color:#f59e0b}
-  .script-label{margin:0 0 8px;color:var(--orange);font-style:italic;font-weight:800;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.3px;line-height:1.1}
-  h1{max-width:500px;margin:0;color:var(--navy);font-size:clamp(34px,4.2vw,52px);font-weight:900;letter-spacing:-1.4px;line-height:1.09}
-  .hero-subtitle{max-width:410px;margin:16px 0 26px;color:#213a54;font-size:clamp(18px,2vw,24px);font-weight:600;line-height:1.38;letter-spacing:-.35px}
-  .hero-subtitle .mission-line{position:relative;display:inline-block;padding-bottom:10px}
-  .hero-subtitle .our-highlight{font-style:normal;color:var(--orange);font-weight:850}
-  .hero-subtitle .mission-line:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;border-top:3.5px solid var(--orange);border-radius:50% 50% 0 0;transform:rotate(-1deg)}
-  .hero-ctas{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-  .button-dark{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;background:linear-gradient(135deg,#123a63,var(--navy));color:#fff;font-size:clamp(14.5px,1.4vw,16.5px);font-weight:800;box-shadow:0 10px 24px rgba(11,37,64,.24);transition:transform .2s,box-shadow .2s}
-  .button-dark:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(11,37,64,.3)}
-  .button-dark .arrow-icon{font-size:1.1em;line-height:1;transition:transform .2s}
-  .button-dark:hover .arrow-icon{transform:translateX(3px)}
-  .button-ghost{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:13px 22px;border-radius:999px;background:rgba(255,255,255,.88);border:1.5px solid #22c55e;color:#15803d;font-size:14.5px;font-weight:800;transition:transform .2s,background .2s}
-  .button-ghost:hover{background:#ecfdf5;transform:translateY(-2px)}
-  .button-ghost svg{width:17px;height:17px;fill:currentColor}
-  .hero-trust{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px;font-size:12px;font-weight:750;color:#40556d}
-  .hero-trust span{display:inline-flex;align-items:center;gap:6px}
-  .hero-trust i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange)}
-  .hero-visual{align-self:stretch;min-height:460px;position:relative;overflow:hidden}
-  .hero-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;mask-image:linear-gradient(90deg,transparent 0%,#000 18%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 18%)}
-  .paw-bubble{position:absolute;right:5%;top:7%;width:60px;height:60px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(18,38,65,.15);z-index:2}
-  .paw-bubble:after{content:"";position:absolute;bottom:2px;left:2px;width:0;height:0;border-style:solid;border-width:10px 13px 0 0;border-color:#fff transparent transparent transparent;transform:rotate(28deg)}
-  .paw-bubble svg{width:31px;height:31px;fill:var(--orange);transform:rotate(-10deg)}
-
-  /* Sections */
-  .section{padding:42px 0}
-  .section-heading{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 26px;text-align:center}
-  .section-heading .paw-icon{width:24px;height:24px;fill:var(--orange);flex:0 0 24px}
-  .section-heading h2{margin:0;font-size:clamp(23px,2.6vw,32px);font-weight:900;letter-spacing:-.8px;color:var(--navy)}
-  .heading-line{width:min(76px,11vw);height:2px;background:linear-gradient(90deg,transparent,#efd8be,transparent);border-radius:2px}
-
-  /* Categories */
-  .category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-  .category-card{overflow:hidden;position:relative;min-width:0;border:1.5px solid #f2dcc3;border-radius:22px;background:#fff;box-shadow:0 8px 22px rgba(11,37,64,.07);transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s,border-color .24s}
-  .category-card:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(11,37,64,.13);border-color:#ff9d42}
-  .category-media{position:relative;overflow:hidden;background:var(--cream)}
-  .category-card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--cream);transition:transform .42s cubic-bezier(.2,.8,.2,1)}
-  .category-card:hover img{transform:scale(1.06)}
-  .cat-count{position:absolute;left:10px;top:10px;padding:4px 10px;border-radius:999px;background:rgba(11,37,64,.82);color:#fff;font-size:11px;font-weight:800;backdrop-filter:blur(6px)}
-  .category-info{position:relative;padding:14px 44px 15px 14px;text-align:left}
-  .category-info h3{margin:0 0 3px;font-size:16px;font-weight:900;color:var(--navy)}
-  .category-info p{margin:0;color:var(--muted);font-size:12px;font-weight:600}
-  .round-arrow{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:29px;height:29px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-weight:900;font-size:13px;transition:transform .2s}
-  .category-card:hover .round-arrow{transform:translate(2px,-50%)}
-  .category-empty{margin:12px auto 0;padding:24px 18px;max-width:460px;text-align:center;color:var(--muted);background:#f8f9fc;border:1px dashed #d5dfec;border-radius:18px;font-size:14px}
-  .category-empty strong{display:block;color:var(--navy);margin-bottom:4px;font-size:15px}
-  .category-empty button{margin-top:10px;border:0;background:var(--orange);color:#fff;padding:8px 16px;border-radius:999px;font-weight:800;font-size:12.5px;cursor:pointer}
-
-  /* What We Offer */
-  .offer-panel{position:relative;overflow:hidden;display:grid;grid-template-columns:1.4fr .6fr;align-items:center;min-height:170px;padding:30px 34px;border-radius:28px;border:1px solid #f4ddc3;background:linear-gradient(115deg,#fff3e3 0%,#fffbf5 72%,#ffeed8 100%);box-shadow:0 10px 28px rgba(11,37,64,.06)}
-  .offer-panel h2{margin:0 0 16px;font-size:clamp(22px,2.4vw,27px);font-weight:900;letter-spacing:-.7px;color:var(--navy)}
-  .offer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;max-width:720px}
-  .offer-item{display:flex;align-items:center;gap:11px;padding:11px 14px;border-radius:14px;background:rgba(255,255,255,.86);border:1px solid #f3e2ce;font-size:13.5px;font-weight:700;color:var(--navy);box-shadow:0 3px 10px rgba(11,37,64,.03)}
-  .check{flex:0 0 22px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--orange-2),var(--orange));color:#fff;font-size:11px;font-weight:900;box-shadow:0 4px 10px rgba(255,107,0,.25)}
-  .offer-art{justify-self:end;padding-right:18px;color:var(--orange);opacity:.88}
-  .offer-art svg{width:104px;height:104px;fill:currentColor;transform:rotate(-12deg);filter:drop-shadow(0 12px 22px rgba(255,107,0,.2))}
-
-  /* Promo Banner */
-  .promo{position:relative;overflow:hidden;min-height:245px;margin-top:8px;border-radius:28px;background:#0c2a41;color:#fff;box-shadow:var(--shadow-lg)}
-  .promo-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right 20%;z-index:0}
-  .promo:before{content:"";position:absolute;left:-4%;right:-4%;bottom:-62px;height:86px;border-radius:50% 50% 0 0;background:linear-gradient(90deg,var(--orange),var(--orange-2));transform:rotate(-2.5deg);z-index:1;opacity:.96}
-  .promo-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,42,65,.94) 0%,rgba(12,42,65,.72) 42%,rgba(12,42,65,0) 70%);z-index:1}
-  .promo-inner{position:relative;z-index:2;min-height:245px;display:flex;align-items:center;padding:24px 38px 38px}
-  .promo-title{margin:0;color:#fff;font-size:clamp(28px,4.2vw,46px);font-weight:900;font-style:italic;line-height:1.1;letter-spacing:-.9px;transform:rotate(-2deg);text-shadow:0 6px 20px rgba(0,0,0,.32)}
-  .promo-title span{color:#ffc038}
-
-  /* Location Strip */
-  .location-strip{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:16px;padding:24px 28px;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
-  .location-copy{display:flex;align-items:center;gap:15px}
-  .location-paw{width:38px;height:38px;flex:0 0 38px;fill:var(--orange)}
-  .location-copy h2{margin:0 0 4px;font-size:21px;font-weight:900;color:var(--navy)}
-  .location-copy p{margin:0;color:var(--muted);font-size:13.5px}
-  .find-button{white-space:nowrap;padding:12px 22px}
-  .find-button svg{width:16px;height:16px;fill:currentColor;flex:0 0 16px}
-
-  /* Footer */
-  .site-footer{margin-top:22px;padding:24px 0 0;background:linear-gradient(180deg,#f6f3ee 0%,#f0f3f8 100%);border-radius:28px 28px 0 0;border-top:1px solid #ece3d8}
-  .footer-main{display:grid;grid-template-columns:1.06fr .94fr;align-items:stretch;gap:18px;padding:4px 0 22px}
-  .socials-panel{display:flex;flex-direction:column;justify-content:center;padding:20px 22px;border:1px solid #cfe4ff;border-radius:24px;background:linear-gradient(145deg,#fff 0%,#f5faff 100%);box-shadow:0 10px 26px rgba(36,126,225,.09);min-width:0}
-  .socials-heading{width:max-content;margin:0 auto 14px;padding:7px 22px;border-radius:999px;background:linear-gradient(100deg,#1687ff,#0862e8);color:#fff;font-size:14.5px;font-weight:900;box-shadow:0 6px 15px rgba(20,115,230,.2)}
-  .socials{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,20px)}
-  .social-item{display:flex;min-width:0;flex:1;flex-direction:column;align-items:center;gap:7px}
-  .socials a,.socials button.social-btn{width:clamp(46px,5vw,60px);height:clamp(46px,5vw,60px);border:0;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 5px 13px rgba(16,43,67,.12);transition:transform .2s,box-shadow .2s;cursor:pointer;padding:0}
-  .socials a:hover,.socials button.social-btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 8px 16px rgba(16,43,67,.18)}
-  .socials svg{width:50%;height:50%;fill:currentColor}
-  .fb{background:#1877f2}.yt{background:#ff0000}.ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}.wa{background:#25d366}
-  .social-placeholder{opacity:.72}
-  .social-label{font-size:clamp(10.5px,1vw,12px);font-weight:800;color:#102b43;white-space:nowrap}
-  .social-note{margin:11px 0 0;text-align:center;color:#627286;font-size:11px;min-height:15px}
-
-  .google-reviews{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:9px;padding:18px 22px;border:1px solid #cfe4ff;border-radius:24px;background:linear-gradient(135deg,#eaf4ff 0%,#f8fbff 65%,#e5f1ff 100%);box-shadow:0 10px 26px rgba(36,126,225,.10);min-width:0;overflow:hidden;isolation:isolate}
-  .google-reviews:before{content:"";position:absolute;z-index:-1;width:120px;height:120px;right:-40px;top:-54px;border-radius:50%;background:rgba(66,133,244,.09);animation:reviewGlow 5s ease-in-out infinite alternate}
-  .reviews-copy{min-width:0}
-  .reviews-brand{display:flex;align-items:center;gap:8px;color:#122641;font-size:clamp(16px,1.7vw,21px);font-weight:900}
-  .google-g{font-family:Arial,sans-serif;font-size:30px;font-weight:900;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 48%,#fbbc05 48% 72%,#ea4335 72%);color:transparent;background-clip:text;-webkit-background-clip:text;line-height:1}
-  .reviews-copy p{margin:4px 0 0;color:#18324e;font-size:13px;line-height:1.4}
-  .reviews-proof{display:flex;align-items:center;gap:9px;color:#102b43;font-size:13px;font-weight:800}
-  .reviews-proof .proof-stars{color:#f5a400;font-size:20px;letter-spacing:1px;white-space:nowrap}
-  .reviews-button{align-self:flex-start;min-width:170px;margin-top:2px;border:0;border-radius:999px;padding:12px 20px;background:linear-gradient(100deg,#1687ff,#0862e8);color:#fff;font-size:13.5px;font-weight:800;font-family:inherit;cursor:pointer;box-shadow:0 7px 17px rgba(20,115,230,.22);transition:transform .2s,box-shadow .2s}
-  .reviews-button:hover{transform:translateY(-2px);box-shadow:0 11px 22px rgba(20,115,230,.3)}
-
-  /* Reviews Modal */
-  .reviews-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:14px;background:rgba(6,20,37,0);opacity:0;visibility:hidden;transition:opacity .26s ease,background .26s ease,visibility .26s ease;backdrop-filter:blur(0)}
-  .reviews-modal.open{opacity:1;visibility:visible;background:rgba(6,20,37,.72);backdrop-filter:blur(7px)}
-  .reviews-dialog{position:relative;width:min(100%,760px);max-height:min(91vh,900px);overflow:auto;padding:clamp(18px,3vw,30px);border:1px solid rgba(255,255,255,.75);border-radius:26px;background:linear-gradient(145deg,#fff 0%,#f8fbff 100%);box-shadow:0 28px 90px rgba(0,0,0,.3);transform:translateY(22px) scale(.97);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
-  .reviews-modal.open .reviews-dialog{transform:translateY(0) scale(1)}
-  .reviews-close{position:sticky;float:right;top:0;z-index:3;width:38px;height:38px;border:0;border-radius:50%;background:#edf2f8;color:#122641;font-size:24px;line-height:1;cursor:pointer;transition:transform .2s,background .2s}
-  .reviews-close:hover{transform:rotate(90deg);background:#e2eaf4}
-  .reviews-head{padding-right:44px}
-  .reviews-kicker{display:inline-flex;align-items:center;gap:7px;color:#4285f4;font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
-  .reviews-kicker .google-g{font-size:20px}
-  .reviews-dialog h2{margin:8px 0 5px;color:#122641;font-size:clamp(22px,4vw,30px);letter-spacing:-.6px}
-  .reviews-subtitle{margin:0;color:#607084;font-size:13.5px;line-height:1.5}
-  .reviews-summary{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:16px;margin:18px 0;padding:16px;border-radius:18px;background:linear-gradient(110deg,#fff3e5,#fffaf4);border:1px solid #ffead2}
-  .reviews-score{min-width:86px;text-align:center}
-  .reviews-score strong{display:block;color:#122641;font-size:34px;line-height:1.05;font-weight:900}
-  .reviews-stars{color:#f5a623;letter-spacing:2px;font-size:16px;white-space:nowrap}
-  .reviews-summary-copy strong{display:block;color:#122641;font-size:14px}
-  .reviews-summary-copy span{display:block;margin-top:4px;color:#657386;font-size:12px;line-height:1.45}
-  .reviews-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 14px;flex-wrap:wrap}
-  .reviews-filter-group{display:flex;align-items:center;gap:8px}
-  .reviews-toolbar label{font-size:12.5px;font-weight:800;color:#425268}
-  .reviews-filter{border:1px solid #d5dfec;border-radius:999px;background:#fff;color:#24364b;padding:8px 14px;font-family:inherit;font-size:12.5px;font-weight:700;outline:none;cursor:pointer}
-  .reviews-status{color:#657386;font-size:12px;font-weight:600}
-  .reviews-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .review-card{position:relative;padding:15px;border:1px solid #e8edf4;border-radius:18px;background:#fff;box-shadow:0 5px 16px rgba(16,43,67,.045);animation:reviewRise .4s both}
-  .review-card-top{display:flex;align-items:center;gap:10px;margin-bottom:9px}
-  .review-avatar{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#e6f0ff,#fff0df);color:#17436a;font-weight:900;overflow:hidden}
-  .review-avatar img{width:100%;height:100%;object-fit:cover}
-  .review-author{min-width:0;flex:1}
-  .review-author strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#172d43;font-size:13px}
-  .review-author span{display:block;margin-top:2px;color:#8290a0;font-size:11px}
-  .review-rating{color:#f5a623;font-size:13px;letter-spacing:1px;white-space:nowrap}
-  .review-text{margin:0;color:#425268;font-size:13px;line-height:1.58;overflow-wrap:anywhere}
-  .review-reply{margin-top:11px;padding:10px 12px;border-left:3px solid #4285f4;border-radius:0 11px 11px 0;background:#f4f8ff;color:#52647a;font-size:12px;line-height:1.5}
-  .review-reply strong{display:block;color:#244c79;margin-bottom:3px}
-  .review-photos{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
-  .review-photo-btn{padding:0;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;width:74px;height:58px;cursor:zoom-in;background:#eef2f7;flex:0 0 auto;transition:transform .16s,box-shadow .16s}
-  .review-photo-btn:hover{transform:scale(1.05);box-shadow:0 6px 14px rgba(16,43,67,.16)}
-  .review-photo-btn img{width:100%;height:100%;object-fit:cover;display:block}
-  .review-breakdown{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:11.5px;color:#52647a;font-weight:700}
-  .review-breakdown span{padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #f0dcc3}
-  .reviews-maps-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 20px;border-radius:999px;background:#1a73e8;color:#fff;font-size:13px;font-weight:800;text-decoration:none;box-shadow:0 6px 16px rgba(26,115,232,.24);transition:transform .18s,background .18s}
-  .reviews-maps-link:hover{background:#1558b0;transform:translateY(-2px)}
-  .reviews-showcase-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-  .reviews-showcase-meta{display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:#f4f8ff;border:1px solid #d7e6fb;font-size:13px;font-weight:800;color:#122641}
-  .reviews-showcase-meta .proof-stars{color:#f5a400;letter-spacing:1px;font-size:15px}
-  .reviews-showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-  .reviews-showcase-grid .review-card:first-child{grid-column:span 2}
-  .reviews-showcase-actions{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
-  .photo-lightbox{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(5,14,25,.88);backdrop-filter:blur(6px)}
-  .photo-lightbox.open{display:flex}
-  .photo-lightbox img{max-width:min(94vw,860px);max-height:86vh;border-radius:16px;box-shadow:0 24px 70px rgba(0,0,0,.5)}
-  .photo-lightbox-close{position:fixed;top:16px;right:16px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
-  .photo-lightbox-close:hover{background:rgba(255,255,255,.28)}
-  @media(max-width:960px){.reviews-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reviews-showcase-grid .review-card:first-child{grid-column:span 2}}
-  @media(max-width:720px){.reviews-showcase-grid{grid-template-columns:1fr}.reviews-showcase-grid .review-card:first-child{grid-column:auto}}
-  .review-empty,.review-error,.review-loading{grid-column:1/-1;padding:24px 18px;border:1px dashed #d6e0eb;border-radius:18px;background:#f8fafc;text-align:center;color:#536478;font-size:13px;line-height:1.6}
-  .review-empty strong,.review-error strong{display:block;color:#17304a;margin-bottom:6px;font-size:14.5px}
-  .review-retry{margin-top:12px;border:0;border-radius:999px;padding:9px 18px;background:#102b43;color:#fff;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
-  .review-retry:hover{background:#194061}
-  .review-spinner{width:28px;height:28px;margin:0 auto 10px;border:3px solid #dce8f8;border-top-color:#4285f4;border-radius:50%;animation:reviewSpin .8s linear infinite}
-  .reviews-more-wrap{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:16px 0 2px}
-  .reviews-more{border:0;border-radius:999px;padding:12px 22px;background:#122d49;color:#fff;font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:transform .2s,background .2s}
-  .reviews-more:hover{transform:translateY(-2px);background:#1b456c}
-  .reviews-more:disabled{opacity:.55;cursor:wait}
-  .reviews-attribution{margin:12px 0 0;color:#8793a2;font-size:10.5px;line-height:1.5;text-align:center}
-  body.reviews-modal-open{overflow:hidden}
-  @keyframes reviewSpin{to{transform:rotate(360deg)}}
-  @keyframes reviewRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes reviewGlow{from{transform:scale(.85);opacity:.55}to{transform:scale(1.15);opacity:1}}
-
-  /* Footer Bottom */
-  .footer-bottom{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:24px 30px 24px 136px;border-radius:20px 20px 0 0;background:#10284a;color:#fff;font-size:clamp(12px,1.2vw,14.5px);font-weight:700}
-  .footer-bottom:before{content:"";position:absolute;left:-26px;bottom:-42px;width:136px;height:132px;border-radius:50%;background:linear-gradient(135deg,#f38723 0%,#fca641 100%);pointer-events:none}
-  .footer-bottom span{position:relative;z-index:1}
-  .footer-bottom span:last-child{white-space:nowrap}
-  .heart-icon{color:#ff5263}
-
-  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
-  /* Tablet */
-  @media(max-width:960px){
-    .brand-name{font-size:13.5px}
-    .nav-links{gap:14px;font-size:12.5px}
-    .hero-inner{grid-template-columns:.92fr 1.08fr}
-    .hero-visual{min-height:360px}
-    .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  }
-
-  /* Mobile */
-  @media(max-width:720px){
-    .container{width:min(100% - 20px,var(--page))}
-    .site-header{padding:6px 0}
-    .nav-shell{min-height:58px;padding:8px 10px;border-radius:16px;gap:8px}
-    .brand{gap:7px;flex:1 1 auto;min-width:0}
-    .brand-mark{width:30px;height:30px;flex:0 0 30px}
-    .brand-mark svg{width:27px;height:27px}
-    .brand-name{font-size:12px;line-height:1.15;white-space:normal}
-    .brand-name .brand-line{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-    .nav-links{display:none}
-    .nav-actions{gap:4px}
-    .icon-button{width:34px;height:34px;flex:0 0 34px}
-    .contact-button{min-height:36px;padding:7px 11px;font-size:11.5px;gap:5px}
-    .contact-button .contact-phone{width:13px;height:13px;flex:0 0 13px}
-    .menu-button{display:grid}
-    .contact-popover{right:-4px;top:calc(100% + 12px);width:min(340px,calc(100vw - 20px))}
-    .contact-popover:before{right:54px}
-    .hero{min-height:0;border-radius:0 0 24px 24px}
-    .hero-inner{min-height:0;grid-template-columns:1fr;gap:0}
-    .hero-copy{padding:22px 18px 18px}
-    .script-label{font-size:21px;margin-bottom:6px}
-    h1{font-size:30px;letter-spacing:-.8px}
-    .hero-subtitle{margin:12px 0 20px;font-size:17px}
-    .button-dark{padding:12px 24px;font-size:14px}
-    .hero-visual{min-height:250px;width:100%}
-    .hero-visual img{mask-image:linear-gradient(180deg,transparent 0%,#000 14%);-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 14%)}
-    .paw-bubble{top:10px;right:12px;width:46px;height:46px}
-    .paw-bubble svg{width:24px;height:24px}
-    .section{padding:26px 0}
-    .section-heading{gap:8px;margin-bottom:16px}
-    .section-heading h2{font-size:21px}
-    .section-heading .paw-icon{width:20px;height:20px;flex-basis:20px}
-    .heading-line{width:24px}
-    .category-grid{gap:10px}
-    .category-card{border-radius:16px}
-    .category-info{padding:9px 32px 10px 10px}
-    .category-info h3{font-size:13.5px}
-    .category-info p{font-size:10.5px}
-    .round-arrow{width:22px;height:22px;font-size:11px;right:8px}
-    .offer-panel{grid-template-columns:1fr;padding:20px 18px;border-radius:20px}
-    .offer-panel h2{font-size:20px;margin-bottom:12px}
-    .offer-list{gap:10px 10px}
-    .offer-item{font-size:12px;gap:7px}
-    .check{width:17px;height:17px;flex-basis:17px;font-size:10px}
-    .offer-art{position:absolute;right:8px;top:10px;padding:0;opacity:.18}
-    .offer-art svg{width:54px;height:54px}
-    .promo{min-height:200px;border-radius:22px}
-    .promo-inner{min-height:200px;padding:18px 20px 30px}
-    .promo-title{font-size:27px}
-    .promo-bg{object-position:80% 18%}
-    .location-strip{flex-direction:column;align-items:flex-start;padding:18px 16px;gap:14px;border-radius:20px}
-    .location-copy h2{font-size:17.5px}
-    .location-copy p{font-size:12px}
-    .find-button{width:100%}
-    .footer-main{grid-template-columns:1fr;gap:14px;padding-bottom:14px}
-    .google-reviews{align-items:center;text-align:center}
-    .reviews-brand,.reviews-proof{justify-content:center}
-    .reviews-button{align-self:center;width:min(100%,240px)}
-    .reviews-list{grid-template-columns:1fr}
-    .reviews-dialog{padding:18px 16px;border-radius:20px}
-    .footer-bottom{flex-wrap:wrap;row-gap:6px;padding:18px 16px 18px 86px;font-size:11px}
-    .footer-bottom:before{left:-22px;bottom:-34px;width:96px;height:92px}
-    .footer-bottom span:last-child{white-space:normal}
-  }
-  @media(max-width:390px){
-    .brand-name{font-size:11px}
-    .contact-button{padding:7px 9px;font-size:10.5px}
-    .contact-label-long{display:none}
-  }
-  @media(prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    *,*:before,*:after{transition:none!important;animation:none!important}
-  }
-</style>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#f4f7fb"/>
+  <meta name="description" content="Balaji Pet Shop &amp; Dog Kennel in Alambagh, Lucknow. Explore dogs, cats, pet food, toys, accessories, grooming and home delivery."/>
+  <title>Balaji Pet Shop &amp; Dog Kennel — Lucknow</title>
+  <link rel="stylesheet" href="styles/theme.css"/>
 </head>
 <body>
-<header class="site-header">
-  <div class="container">
-    <div class="nav-shell">
-      <a aria-label="Balaji Pet Shop home" class="brand" href="#home">
-        <span aria-hidden="true" class="brand-mark">
-          <svg viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        </span>
-        <span class="brand-name">
-          <span class="brand-line">Balaji Pet Shop &amp;</span>
-          <span class="brand-line">Dog Kennel - <span>Lucknow</span></span>
-        </span>
-      </a>
-      <nav aria-label="Main navigation" class="nav-links">
-        <a href="#home">Home</a>
-        <a href="dogs.html">Dogs</a>
-        <a href="cats.html">Cats</a>
-        <a href="food.html">Food</a>
-        <a href="accessories.html">Accessories</a>
-      </nav>
-      <div class="nav-actions">
-        <button aria-controls="search-panel" aria-expanded="false" aria-label="Open search" class="icon-button" id="search-toggle" type="button">
-          <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2.4" viewBox="0 0 24 24" width="20"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
-        </button>
-        <button aria-controls="contact-popover" aria-expanded="false" class="contact-button" id="contact-toggle" type="button">
-          <svg aria-hidden="true" class="contact-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.22 2.2z"/></svg>
-          <span>Contact<span class="contact-label-long"> Us</span></span>
-        </button>
-        <button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle menu" class="icon-button menu-button" id="menu-toggle" type="button">
-          <svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" viewBox="0 0 24 24" width="22"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        </button>
-        <div aria-hidden="true" class="contact-popover" id="contact-popover" role="region" aria-label="Contact options">
-          <div class="contact-popover-head">
-            <span aria-hidden="true" class="head-icon">
-              <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.22 2.2z"/></svg>
+  <!-- 2-Second Animated Glass Loading Screen -->
+  <div class="splash-loader" id="splashLoader" role="status" aria-live="polite" aria-label="Loading Balaji Pet Shop">
+    <div class="splash-orb splash-orb-1" aria-hidden="true"></div>
+    <div class="splash-orb splash-orb-2" aria-hidden="true"></div>
+    <div class="splash-card">
+      <div class="splash-emblem" aria-hidden="true">
+        <svg class="splash-ring" viewBox="0 0 96 96">
+          <defs>
+            <linearGradient id="splashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fb923c"/>
+              <stop offset="100%" stop-color="#0d223d"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-track" cx="48" cy="48" r="44"/>
+          <circle class="ring-progress" cx="48" cy="48" r="44"/>
+        </svg>
+        <div class="splash-mark">
+          <svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6.2" cy="9.5" rx="2" ry="2.6"/><ellipse cx="10.1" cy="6.3" rx="2" ry="2.7"/><ellipse cx="14.4" cy="6.3" rx="2" ry="2.7"/><ellipse cx="18.1" cy="9.5" rx="2" ry="2.6"/><path d="M12.2 11c-3.1 0-5.7 2.3-5.7 5.1 0 1.8 1.4 3 3.4 3 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.4-1.2 3.4-3 0-2.8-2.6-5.1-5.7-5.1z"/></svg>
+        </div>
+      </div>
+      <h2>Balaji Pet Shop</h2>
+      <p>Dog Kennel &amp; Pet Care · Lucknow</p>
+      <div class="splash-track"><div class="splash-bar"></div></div>
+    </div>
+  </div>
+
+  <header id="site-header"></header>
+
+  <main id="home">
+    <!-- Glass Hero -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="eyebrow-pill">
+              <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Alambagh · Lucknow · Open 24 Hours
             </span>
-            <div><strong>How can we help you?</strong><span>Choose your preferred contact option</span></div>
-          </div>
-          <div class="contact-options">
-            <a class="contact-option call" href="tel:+917755840778">
-              <span aria-hidden="true" class="option-icon"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.22 2.2z"/></svg></span>
-              <span class="option-copy"><strong>Call Us</strong><small>Talk to our experts · +91 77558 40778</small></span>
-              <span aria-hidden="true" class="option-arrow">›</span>
-            </a>
-            <a class="contact-option whatsapp" href="https://wa.me/917755840778" rel="noopener noreferrer" target="_blank">
-              <span aria-hidden="true" class="option-icon"><svg viewBox="0 0 24 24"><path d="M12.1 2.5A9.5 9.5 0 0 0 4 16.9L2.6 21.5l4.8-1.3a9.5 9.5 0 1 0 4.7-17.7zm0 17.4c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.8.8.8-2.7-.2-.3a7.9 7.9 0 1 1 6.8 3.6zm4.3-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3 0-.4.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"/></svg></span>
-              <span class="option-copy"><strong>WhatsApp</strong><small>Chat with us instantly</small></span>
-              <span aria-hidden="true" class="option-arrow">›</span>
-            </a>
-            <div aria-disabled="true" class="contact-option email" title="Shop email address will be added when provided">
-              <span aria-hidden="true" class="option-icon"><svg viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H4zm0 2 8 5 8-5v1.6l-8 5-8-5V8z"/></svg></span>
-              <span class="option-copy"><strong>Email Us</strong><small>Coming soon</small></span>
-              <span aria-hidden="true" class="option-arrow">›</span>
+            <h1>Balaji Pet Shop &amp;<br/><span class="accent">Dog Kennel</span></h1>
+            <p class="hero-subtitle">Healthy puppies, gentle kittens, trusted nutrition, and everyday pet care essentials — all under one roof.</p>
+            <div class="hero-cta-row">
+              <a href="#categories" class="btn btn-navy">
+                Explore Categories
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </a>
+              <a href="https://wa.me/917755840778" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="currentColor" style="color:#15803d" aria-hidden="true"><path d="M12.1 2.5A9.5 9.5 0 0 0 4 16.9L2.6 21.5l4.8-1.3a9.5 9.5 0 1 0 4.7-17.7zm0 17.4c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.8.8.8-2.7-.2-.3a7.9 7.9 0 1 1 6.8 3.6zm4.3-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3 0-.4.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"/></svg>
+                WhatsApp Inquiry
+              </a>
             </div>
-            <a class="contact-option visit" href="https://www.google.com/maps/search/?api=1&amp;query=Balaji+Pet+Shop+Dog+Kennel+Alambagh+Lucknow" rel="noopener noreferrer" target="_blank">
-              <span aria-hidden="true" class="option-icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></span>
-              <span class="option-copy"><strong>Visit Us</strong><small>Find our shop in Alambagh, Lucknow</small></span>
-              <span aria-hidden="true" class="option-arrow">›</span>
-            </a>
+            <div class="hero-meta-strip">
+              <div class="hero-meta-item">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+                Verified Healthy Breeds
+              </div>
+              <div class="hero-meta-item">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9m10 0h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+                Home Delivery Available
+              </div>
+            </div>
           </div>
-          <div class="contact-popover-foot">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-            We're always here to help!
+
+          <div class="hero-visual">
+            <img src="images/hero-pets.jpg" alt="Happy golden retriever, puppy, and tabby cat" decoding="async"/>
+            <div class="hero-floating-badge">
+              <div class="rating-num" id="hero-rating-num">4.9</div>
+              <div>
+                <div class="stars-row" id="hero-rating-stars" aria-label="4.9 out of 5 stars"></div>
+                <small>Top-rated in Alambagh</small>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-    <div class="search-panel" id="search-panel">
-      <div class="search-panel-inner">
-        <label class="sr-only" for="site-search">Search categories</label>
-        <input id="site-search" placeholder="Search dogs, cats, food, toys..." type="search"/>
-        <button class="search-clear" hidden id="search-clear" type="button">Clear</button>
-      </div>
-    </div>
-    <nav aria-label="Mobile navigation" class="mobile-menu" id="mobile-menu">
-      <a href="#home">Home</a>
-      <a href="dogs.html">Dogs</a>
-      <a href="cats.html">Cats</a>
-      <a href="food.html">Food</a>
-      <a href="accessories.html">Accessories</a>
-      <a href="#contact" id="mobile-contact-link">Contact</a>
-    </nav>
-  </div>
-</header>
+    </section>
 
-<main id="home">
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-copy">
-        <p class="hero-eyebrow"><span aria-hidden="true" class="star">★</span> 4.9 Rated · 68 Google Reviews · Alambagh</p>
-        <p class="script-label">Welcome to</p>
-        <h1>Balaji Pet Shop &amp;<br/>Dog Kennel</h1>
-        <p class="hero-subtitle">Your Pet’s Happiness<br/><span class="mission-line">is <em class="our-highlight">Our</em> Mission</span></p>
-        <div class="hero-ctas">
-          <a class="button-dark" href="#categories">Explore Pets <span aria-hidden="true" class="arrow-icon">→</span></a>
-          <a class="button-ghost" href="https://wa.me/917755840778" rel="noopener noreferrer" target="_blank">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 2.5A9.5 9.5 0 0 0 4 16.9L2.6 21.5l4.8-1.3a9.5 9.5 0 1 0 4.7-17.7zm0 17.4c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.8.8.8-2.7-.2-.3a7.9 7.9 0 1 1 6.8 3.6zm4.3-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3 0-.4.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"/></svg>
-            <span>WhatsApp Us</span>
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head center">
+          <div class="section-kicker">Browse Our Shop</div>
+          <h2>Explore Categories</h2>
+          <p>Choose from family-friendly breeds, nutritious pet diets, and durable everyday accessories.</p>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card" href="dogs.html">
+            <div class="category-media">
+              <img src="images/Dogs/02_Golden_Retriever.jpg" alt="Golden Retriever dog" loading="lazy" decoding="async"/>
+              <span class="category-count" id="count-dogs">16 Breeds</span>
+            </div>
+            <div class="category-body">
+              <div>
+                <h3>Dogs &amp; Puppies</h3>
+                <p>Healthy &amp; family-friendly</p>
+              </div>
+              <span class="circle-arrow" aria-hidden="true">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="category-card" href="cats.html">
+            <div class="category-media">
+              <img src="images/Cats/01_Persian_Cat.jpg" alt="Persian Cat" loading="lazy" decoding="async"/>
+              <span class="category-count" id="count-cats">7 Breeds</span>
+            </div>
+            <div class="category-body">
+              <div>
+                <h3>Cats &amp; Kittens</h3>
+                <p>Gentle &amp; affectionate</p>
+              </div>
+              <span class="circle-arrow" aria-hidden="true">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="category-card" href="food.html">
+            <div class="category-media">
+              <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Nutritious pet food" loading="lazy" decoding="async"/>
+              <span class="category-count" id="count-food">4 Items</span>
+            </div>
+            <div class="category-body">
+              <div>
+                <h3>Pet Food</h3>
+                <p>Balanced daily nutrition</p>
+              </div>
+              <span class="circle-arrow" aria-hidden="true">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="category-card" href="accessories.html">
+            <div class="category-media">
+              <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Pet beds and accessories" loading="lazy" decoding="async"/>
+              <span class="category-count" id="count-accessories">4 Items</span>
+            </div>
+            <div class="category-body">
+              <div>
+                <h3>Accessories</h3>
+                <p>Beds, toys, collars &amp; more</p>
+              </div>
+              <span class="circle-arrow" aria-hidden="true">
+                <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </span>
+            </div>
           </a>
         </div>
-        <div class="hero-trust">
-          <span><i></i>Open 24 Hours</span>
-          <span><i></i>Healthy Breeds</span>
-          <span><i></i>Home Delivery</span>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="services-panel">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="section-kicker">What We Offer</div>
+              <h2 id="services-title">Complete Pet Care in Lucknow</h2>
+            </div>
+            <a href="tel:+917755840778" class="btn btn-primary btn-sm">Call +91 77558 40778</a>
+          </div>
+          <div class="services-grid" id="servicesGrid"></div>
         </div>
       </div>
-      <div class="hero-visual">
-        <span aria-hidden="true" class="paw-bubble">
-          <svg viewBox="0 0 24 24"><ellipse cx="6.5" cy="10" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.8" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.8" rx="2.1" ry="2.8"/><ellipse cx="18" cy="10" rx="2.1" ry="2.7"/><path d="M12.2 11.2c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        </span>
-        <img alt="Happy golden retriever, puppy, and tabby kitten" decoding="async" fetchpriority="high" loading="eager" src="images/hero_pets.jpg"/>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="categories">
-    <div class="container">
-      <div class="section-heading">
-        <span class="heading-line"></span>
-        <svg aria-hidden="true" class="paw-icon" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        <h2>Our Categories</h2>
-        <svg aria-hidden="true" class="paw-icon" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        <span class="heading-line"></span>
-      </div>
-      <div class="category-grid">
-        <a class="category-card" data-search="dogs puppies dog kennel pet selling labrador golden retriever german shepherd beagle" href="dogs.html" id="dogs">
-          <div class="category-media"><span class="cat-count">16 Breeds</span><img alt="Golden Retriever dog" decoding="async" loading="lazy" src="images/Dogs/02_Golden_Retriever.jpg"/></div>
-          <div class="category-info"><h3>Dogs</h3><p>Healthy &amp; Happy</p><span aria-hidden="true" class="round-arrow">➜</span></div>
-        </a>
-        <a class="category-card" data-search="cats kittens cat persian siamese ragdoll maine coon" href="cats.html" id="cats">
-          <div class="category-media"><span class="cat-count">7 Breeds</span><img alt="Fluffy Maine Coon kitten" decoding="async" loading="lazy" src="images/Cats/06_Maine_Coon_Kitten.jpg"/></div>
-          <div class="category-info"><h3>Cats</h3><p>Lovely &amp; Cute</p><span aria-hidden="true" class="round-arrow">➜</span></div>
-        </a>
-        <a class="category-card" data-search="animal pet food dog food cat food treats wet food dry food nutrition" href="food.html" id="food">
-          <div class="category-media"><span class="cat-count">5 Essentials</span><img alt="Dry pet food in a bowl" decoding="async" loading="lazy" src="images/Food/01_Dog_Food.jpg"/></div>
-          <div class="category-info"><h3>Animal Food</h3><p>Nutritious &amp; Tasty</p><span aria-hidden="true" class="round-arrow">➜</span></div>
-        </a>
-        <a class="category-card" data-search="toys accessories collars leashes beds balls pet products" href="accessories.html" id="accessories">
-          <div class="category-media"><span class="cat-count">4 Essentials</span><img alt="Colorful pet toys, collar, and leash" decoding="async" loading="lazy" src="images/Accessories/00_Toys_Accessories_Group.jpg"/></div>
-          <div class="category-info"><h3>Toys &amp; Accessories</h3><p>Fun &amp; Useful</p><span aria-hidden="true" class="round-arrow">➜</span></div>
-        </a>
-      </div>
-      <div class="category-empty" hidden id="category-empty" role="status">
-        <strong>No matching categories found</strong>
-        Try searching for dogs, cats, food, treats, beds, collars or toys.
-        <br/><button id="category-reset" type="button">Show all categories</button>
-      </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="offer-title" class="section">
-    <div class="container">
-      <div class="offer-panel">
-        <div>
-          <h2 id="offer-title">What We Offer?</h2>
-          <div class="offer-list">
-            <div class="offer-item"><span aria-hidden="true" class="check">✓</span>Pet Selling (Dogs &amp; Cats)</div>
-            <div class="offer-item"><span aria-hidden="true" class="check">✓</span>Home Delivery</div>
-            <div class="offer-item"><span aria-hidden="true" class="check">✓</span>Pet Food &amp; Accessories</div>
-            <div class="offer-item"><span aria-hidden="true" class="check">✓</span>Expert Care</div>
-            <div class="offer-item"><span aria-hidden="true" class="check">✓</span>Grooming Service</div>
-            <div class="offer-item"><span aria-hidden="true" class="check">✓</span>24x7 Support</div>
+    <!-- Visit / Promo Glass Banner -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="promo-glass">
+          <div class="promo-copy">
+            <h2>Visit Our Store in <span>Alambagh</span></h2>
+            <p>Stop by Jafar Khera, Krishna Nagar, Alambagh, Lucknow to meet puppies and kittens in person, get personalized nutrition advice, or explore our complete pet essentials aisle.</p>
+            <div class="promo-meta" style="margin-bottom:22px;">
+              <span class="promo-pill">Open 24 Hours</span>
+              <span class="promo-pill">Boarding &amp; Kennel Care</span>
+              <span class="promo-pill">Expert Guidance</span>
+            </div>
+            <div class="hero-cta-row">
+              <a href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!3m1!4b1!4m6!3m5!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!16s%2Fg%2F11ssj_lg_m" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Directions</a>
+              <a href="https://wa.me/917755840778" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Chat on WhatsApp</a>
+            </div>
+          </div>
+          <div class="promo-media">
+            <img src="images/Dogs/04_Beagle.jpg" alt="Friendly Beagle puppy" loading="lazy"/>
+            <img src="images/Cats/03_Ragdoll_Cat.jpg" alt="Gentle Ragdoll cat" loading="lazy"/>
           </div>
         </div>
-        <div aria-hidden="true" class="offer-art">
-          <svg viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section aria-label="Happy pets promotional banner" class="container promo">
-    <img alt="Happy golden retriever puppy and tabby kitten" class="promo-bg" decoding="async" loading="lazy" src="images/promo_pets.jpg"/>
-    <div aria-hidden="true" class="promo-shade"></div>
-    <div class="promo-inner">
-      <h2 class="promo-title">Happy <span>Pets</span><br/><span>Happy You!</span></h2>
-    </div>
-  </section>
-
-  <section aria-labelledby="customer-reviews-title" class="section" id="reviews">
-    <div class="container">
-      <div class="section-heading">
-        <span class="heading-line"></span>
-        <svg aria-hidden="true" class="paw-icon" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        <h2 id="customer-reviews-title">Google Customer Reviews</h2>
-        <svg aria-hidden="true" class="paw-icon" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-        <span class="heading-line"></span>
-      </div>
-      <div class="reviews-showcase-head">
-        <div class="reviews-showcase-meta">
-          <span aria-hidden="true" class="google-g" style="font-size:20px">G</span>
-          <span aria-label="4.9 out of 5 stars" class="proof-stars">★★★★★</span>
-          <span>4.9 · 68 Google Reviews</span>
-        </div>
-        <div class="review-breakdown">
-          <span>5★ 66</span>
-          <span>3★ 1</span>
-          <span>1★ 1</span>
-        </div>
-      </div>
-      <div class="reviews-showcase-grid" id="reviews-showcase-grid"></div>
-      <div class="reviews-showcase-actions">
-        <button aria-controls="reviews-modal" aria-haspopup="dialog" class="reviews-button" id="open-reviews-top" type="button">Filter &amp; View Reviews <span aria-hidden="true">➜</span></button>
-        <a class="reviews-maps-link" href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!4m8!3m7!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!9m1!1b1!16s%2Fg%2F11ssj_lg_m" rel="noopener noreferrer" target="_blank">Read all 68 reviews on Google Maps ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="container location-strip" id="contact">
-    <div class="location-copy">
-      <svg aria-hidden="true" class="location-paw" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10.2" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="6.2" rx="2.1" ry="2.8"/><ellipse cx="18" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 11c-3.1 0-5.8 2.4-5.8 5.2 0 1.8 1.5 3.1 3.5 3.1 1 0 1.6-.4 2.3-.4s1.3.4 2.3.4c2 0 3.5-1.3 3.5-3.1 0-2.8-2.7-5.2-5.8-5.2z"/></svg>
-      <div><h2>Visit Our Shop Today!</h2><p>Jafar Khera, Krishna Nagar, Alambagh, Lucknow, UP 226023 · Open 24 hours</p></div>
-    </div>
-    <a class="button-orange find-button" href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!3m1!4b1!4m6!3m5!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!16s%2Fg%2F11ssj_lg_m" rel="noopener noreferrer" target="_blank">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
-      <span>Find Us</span>
-      <span aria-hidden="true">➜</span>
-    </a>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-main">
-      <section aria-label="Follow Balaji Pet Shop on social media" class="socials-panel">
-        <h2 class="socials-heading">Follow Us on</h2>
-        <div class="socials">
-          <div class="social-item">
-            <button aria-label="Facebook link coming soon" class="social-btn fb social-placeholder" data-social="Facebook" title="Facebook link will be added soon" type="button">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.6 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.8V21h3.3z"/></svg>
-            </button>
-            <span class="social-label">Facebook</span>
-          </div>
-          <div class="social-item">
-            <button aria-label="YouTube link coming soon" class="social-btn yt social-placeholder" data-social="YouTube" title="YouTube link will be added soon" type="button">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/></svg>
-            </button>
-            <span class="social-label">YouTube</span>
-          </div>
-          <div class="social-item">
-            <a aria-label="Instagram" class="ig" href="https://www.instagram.com/balaji_pet_shop_?bqrl=d3A1NGo2cm4wZTF0" rel="noopener noreferrer" target="_blank">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4.2c2.5 0 2.8 0 3.8.1 1 .1 1.5.2 1.9.4.5.2.8.4 1.1.7.3.3.5.6.7 1.1.2.4.3.9.4 1.9.1 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 1-.2 1.5-.4 1.9-.2.5-.4.8-.7 1.1-.3.3-.6.5-1.1.7-.4.2-.9.3-1.9.4-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-1-.1-1.5-.2-1.9-.4a3.1 3.1 0 0 1-1.8-1.8c-.2-.4-.3-.9-.4-1.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-1 .2-1.5.4-1.9.2-.5.4-.8.7-1.1.3-.3.6-.5 1.1-.7.4-.2.9-.3 1.9-.4 1-.1 1.3-.1 3.8-.1m0-1.7c-2.6 0-2.9 0-3.9.1-1 .1-1.7.2-2.4.5-.6.2-1.2.6-1.7 1.1-.5.5-.9 1.1-1.1 1.7-.3.7-.4 1.4-.5 2.4-.1 1-.1 1.3-.1 3.9s0 2.9.1 3.9c.1 1 .2 1.7.5 2.4.2.6.6 1.2 1.1 1.7.5.5 1.1.9 1.7 1.1.7.3 1.4.4 2.4.5 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c1-.1 1.7-.2 2.4-.5.6-.2 1.2-.6 1.7-1.1.5-.5.9-1.1 1.1-1.7.3-.7.4-1.4.5-2.4.1-1 .1-1.3.1-3.9s0-2.9-.1-3.9c-.1-1-.2-1.7-.5-2.4-.2-.6-.6-1.2-1.1-1.7-.5-.5-1.1-.9-1.7-1.1-.7-.3-1.4-.4-2.4-.5-1-.1-1.3-.1-3.9-.1zm0 4.6a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></svg>
+    <!-- Customer Reviews Showcase -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="reviews-showcase">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Customer Feedback</div>
+              <h2>Trusted by Pet Families</h2>
+              <p>Verified directory excerpts and customer reviews managed from our store portal.</p>
+            </div>
+            <a href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!3m1!4b1!4m6!3m5!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!16s%2Fg%2F11ssj_lg_m" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm" id="gmaps-reviews-link">
+              View All 68 on Google Maps
             </a>
-            <span class="social-label">Instagram</span>
           </div>
-          <div class="social-item">
-            <a aria-label="WhatsApp" class="wa" href="https://wa.me/917755840778" rel="noopener noreferrer" target="_blank">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.1 2.5A9.5 9.5 0 0 0 4 16.9L2.6 21.5l4.8-1.3a9.5 9.5 0 1 0 4.7-17.7zm0 17.4c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.8.8.8-2.7-.2-.3a7.9 7.9 0 1 1 6.8 3.6zm4.3-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3 0-.4.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3 1 2.5c.1.2 1.7 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"/></svg>
-            </a>
-            <span class="social-label">WhatsApp</span>
-          </div>
-        </div>
-        <p aria-live="polite" class="social-note" id="social-note"></p>
-      </section>
 
-      <section aria-label="Google customer reviews" class="google-reviews">
-        <div class="reviews-copy">
-          <div class="reviews-brand"><span aria-hidden="true" class="google-g">G</span> Google Reviews</div>
-          <p>Verified reviews from happy pet families!</p>
+          <div class="reviews-summary-bar">
+            <div class="rating-hero">
+              <div class="rating-big" id="rev-avg">4.9</div>
+              <div>
+                <div class="stars-inline" id="rev-stars-summary"></div>
+                <div style="font-size:13px;font-weight:700;color:var(--navy);margin-top:3px;" id="rev-summary-label">4.9 out of 5 rating</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <label for="rev-filter" class="sr-only">Filter reviews by rating</label>
+              <select id="rev-filter" style="min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid rgba(13,34,61,0.14);background:rgba(255,255,255,0.85);font-weight:600;color:var(--navy);">
+                <option value="all">All ratings</option>
+                <option value="5">5 stars</option>
+                <option value="4">4 stars</option>
+                <option value="3">3 stars</option>
+                <option value="2">2 stars</option>
+                <option value="1">1 star</option>
+              </select>
+              <button type="button" class="btn btn-navy btn-sm" id="load-live-google-btn">Sync Live Google API</button>
+            </div>
+          </div>
+
+          <div class="review-topics" id="revTopics"></div>
+          <div class="review-cards-grid" id="reviewsGrid"></div>
+
+          <div id="shopGalleryWrap" hidden style="margin-top:26px;">
+            <h3 style="margin:0 0 12px;font-size:17px;font-weight:800;color:var(--navy);">Photos from Google Maps</h3>
+            <div class="shop-gallery-grid" id="shopGalleryGrid"></div>
+          </div>
+
+          <div class="review-empty-note">
+            <span id="rev-source-note">Verified public directory excerpts shown. Add real Google Maps reviews &amp; photos anytime from the Admin Portal.</span>
+            <a href="admin-login.html" class="btn btn-glass btn-sm">Manage Reviews</a>
+          </div>
         </div>
-        <div class="reviews-proof"><span aria-label="4.9 out of 5 stars" class="proof-stars">★★★★★</span><span>4.9 (68 Reviews)</span></div>
-        <button aria-controls="reviews-modal" aria-haspopup="dialog" class="reviews-button" id="open-reviews" type="button">View Reviews <span aria-hidden="true">➜</span></button>
-      </section>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Balaji Pet Shop. All Rights Reserved.</span>
-      <span><a href="admin.html" style="text-decoration:underline;opacity:.85;margin-right:12px">Owner Admin</a>Made with <b class="heart-icon">♥</b> for Pets</span>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- Lightbox Modal for Review Images -->
+  <div class="modal-overlay" id="lightboxModal" aria-hidden="true">
+    <div style="position:relative;max-width:92vw;text-align:center;">
+      <button type="button" class="icon-btn" id="lightboxClose" aria-label="Close image preview" style="position:absolute;top:-14px;right:-14px;background:#fff;z-index:2;"></button>
+      <img src="" alt="Customer review photo" class="lightbox-img" id="lightboxImg"/>
     </div>
   </div>
-</footer>
 
-<div aria-hidden="true" aria-labelledby="reviews-modal-title" aria-modal="true" class="reviews-modal" id="reviews-modal" role="dialog">
-  <div class="reviews-dialog">
-    <button aria-label="Close reviews" class="reviews-close" id="close-reviews" type="button">×</button>
-    <div class="reviews-head">
-      <div class="reviews-kicker"><span aria-hidden="true" class="google-g">G</span> Real Google Maps reviews</div>
-      <h2 id="reviews-modal-title">Loved by pet families</h2>
-      <p class="reviews-subtitle">Exact customer reviews &amp; photos from Balaji Pet Shop &amp; Dog Kennel, Jafar Khera, Krishna Nagar, Alambagh, Lucknow.</p>
-    </div>
-    <div class="reviews-summary" id="reviews-summary">
-      <div class="reviews-score">
-        <strong id="reviews-average">4.9</strong>
-        <div aria-label="4.9 out of 5 stars" class="reviews-stars" id="reviews-average-stars">★★★★★</div>
-      </div>
-      <div class="reviews-summary-copy">
-        <strong id="reviews-count">68 Google reviews</strong>
-        <span id="reviews-summary-note">Featured public reviews with real customer photos extracted from Google Maps.</span>
-        <div class="review-breakdown">
-          <span>5★ 66</span>
-          <span>4★ 0</span>
-          <span>3★ 1</span>
-          <span>2★ 0</span>
-          <span>1★ 1</span>
+  <script src="scripts/icons.js"></script>
+  <script>
+    (function () {
+      const UI = window.BalajiUI;
+      UI.mountHeader('home');
+      UI.mountFooter();
+
+      document.getElementById('hero-rating-stars').innerHTML = UI.renderStars(5);
+      document.getElementById('rev-stars-summary').innerHTML = UI.renderStars(5);
+      document.getElementById('lightboxClose').innerHTML = UI.ICONS.close;
+
+      // Render service cards with clean SVG icons (no emojis)
+      const services = [
+        { icon: UI.ICONS.dog, title: 'Dogs & Cats Adoption', desc: 'Healthy, socialized puppies and kittens ready for loving homes.' },
+        { icon: UI.ICONS.truck, title: 'Home Delivery', desc: 'Fast local delivery for pet food, treats, beds, and daily supplies.' },
+        { icon: UI.ICONS.bowl, title: 'Food & Accessories', desc: 'Top nutrition brands, toys, leashes, collars, and cozy loungers.' },
+        { icon: UI.ICONS.scissors, title: 'Grooming & Care', desc: 'Practical coat care guidance and grooming essentials for every breed.' },
+        { icon: UI.ICONS.shieldCheck, title: 'Boarding & Kennel', desc: 'Trusted kennel and pet boarding support in Alambagh, Lucknow.' },
+        { icon: UI.ICONS.headphones, title: '24x7 Support', desc: 'Call or WhatsApp anytime for availability and care questions.' }
+      ];
+      document.getElementById('servicesGrid').innerHTML = services.map(s => `
+        <div class="service-tile">
+          <div class="service-icon">${s.icon}</div>
+          <div>
+            <h3>${s.title}</h3>
+            <p>${s.desc}</p>
+          </div>
         </div>
-      </div>
-    </div>
-    <div class="reviews-toolbar">
-      <div class="reviews-filter-group">
-        <label for="reviews-filter">Show reviews</label>
-        <select class="reviews-filter" id="reviews-filter">
-          <option value="all">All ratings</option>
-          <option value="5">5 stars</option>
-          <option value="4">4 stars</option>
-          <option value="3">3 stars</option>
-          <option value="2">2 stars</option>
-          <option value="1">1 star</option>
-        </select>
-      </div>
-      <span aria-live="polite" class="reviews-status" id="reviews-status">5 featured reviews shown</span>
-    </div>
-    <div aria-live="polite" class="reviews-list" id="reviews-content"></div>
-    <div class="reviews-more-wrap">
-      <button class="reviews-more" hidden id="reviews-more" type="button">Load more reviews</button>
-      <a class="reviews-maps-link" href="https://www.google.com/maps/place/Balaji+Pet+Shop+%26+Dog+Kennel+-+Lucknow/@26.8015918,80.89549,17z/data=!4m8!3m7!1s0x399bff05517da66f:0x37e5e98409e3827d!8m2!3d26.8015918!4d80.89549!9m1!1b1!16s%2Fg%2F11ssj_lg_m" rel="noopener noreferrer" target="_blank">Read all 68 reviews on Google Maps ↗</a>
-    </div>
-    <p class="reviews-attribution">Reviews and customer photos sourced from the public Google Maps listing for Balaji Pet Shop &amp; Dog Kennel - Lucknow. Live pagination for all 68 reviews activates automatically when the optional Node.js backend is configured.</p>
-  </div>
-</div>
+      `).join('');
 
-<div aria-hidden="true" aria-label="Customer review photo preview" aria-modal="true" class="photo-lightbox" id="photo-lightbox" role="dialog">
-  <button aria-label="Close photo preview" class="photo-lightbox-close" id="photo-lightbox-close" type="button">×</button>
-  <img alt="Customer uploaded review photo" id="photo-lightbox-img"/>
-</div>
-
-<script>
-  (function () {
-    const searchToggle = document.getElementById('search-toggle');
-    const searchPanel = document.getElementById('search-panel');
-    const searchInput = document.getElementById('site-search');
-    const searchClear = document.getElementById('search-clear');
-    const categoryCards = Array.from(document.querySelectorAll('.category-card'));
-    const categoryEmpty = document.getElementById('category-empty');
-    const categoryReset = document.getElementById('category-reset');
-    const categoriesSection = document.getElementById('categories');
-
-    const menuToggle = document.getElementById('menu-toggle');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const contactToggle = document.getElementById('contact-toggle');
-    const contactPopover = document.getElementById('contact-popover');
-    const mobileContactLink = document.getElementById('mobile-contact-link');
-    const socialNote = document.getElementById('social-note');
-
-    function setContactOpen(open) {
-      contactPopover.classList.toggle('open', open);
-      contactPopover.setAttribute('aria-hidden', String(!open));
-      contactToggle.setAttribute('aria-expanded', String(open));
-      contactToggle.classList.toggle('contact-trigger-active', open);
-      if (open) {
-        setMenuOpen(false);
-        setSearchOpen(false);
-      }
-    }
-
-    function setMenuOpen(open) {
-      mobileMenu.classList.toggle('open', open);
-      menuToggle.setAttribute('aria-expanded', String(open));
-      if (open) {
-        contactPopover.classList.remove('open');
-        contactPopover.setAttribute('aria-hidden', 'true');
-        contactToggle.setAttribute('aria-expanded', 'false');
-        contactToggle.classList.remove('contact-trigger-active');
-        setSearchOpen(false);
-      }
-    }
-
-    function setSearchOpen(open) {
-      searchPanel.classList.toggle('open', open);
-      searchToggle.setAttribute('aria-expanded', String(open));
-      if (open) {
-        mobileMenu.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        contactPopover.classList.remove('open');
-        contactPopover.setAttribute('aria-hidden', 'true');
-        contactToggle.setAttribute('aria-expanded', 'false');
-        contactToggle.classList.remove('contact-trigger-active');
-        searchInput.focus();
-      }
-    }
-
-    contactToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      setContactOpen(!contactPopover.classList.contains('open'));
-    });
-
-    mobileContactLink.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      setContactOpen(true);
-    });
-
-    menuToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      setMenuOpen(!mobileMenu.classList.contains('open'));
-    });
-
-    mobileMenu.querySelectorAll('a:not(#mobile-contact-link)').forEach((link) => {
-      link.addEventListener('click', () => setMenuOpen(false));
-    });
-
-    searchToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      setSearchOpen(!searchPanel.classList.contains('open'));
-    });
-
-    document.addEventListener('click', (e) => {
-      if (!contactPopover.contains(e.target) && !contactToggle.contains(e.target) && e.target !== mobileContactLink) {
-        contactPopover.classList.remove('open');
-        contactPopover.setAttribute('aria-hidden', 'true');
-        contactToggle.setAttribute('aria-expanded', 'false');
-        contactToggle.classList.remove('contact-trigger-active');
-      }
-      if (!mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) {
-        mobileMenu.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-      }
-    });
-
-    function filterCategories() {
-      const query = searchInput.value.trim().toLowerCase();
-      let visible = 0;
-      categoryCards.forEach((card) => {
-        const match = query === '' || (card.dataset.search || '').includes(query) || card.textContent.toLowerCase().includes(query);
-        card.hidden = !match;
-        if (match) visible++;
+      // Render dynamic Explore Categories grid from /api/categories + /api/catalog
+      Promise.all([UI.loadCategories(), UI.loadCatalog()]).then(([cats, items]) => {
+        const counts = {};
+        items.forEach(i => { counts[i.category] = (counts[i.category] || 0) + 1; });
+        const catGrid = document.querySelector('#categories .category-grid');
+        if (!catGrid || !cats.length) return;
+        catGrid.innerHTML = cats.map(c => {
+          const cnt = counts[c.slug] || 0;
+          const suffix = c.countSuffix || 'Items';
+          const href = c.href || `category.html?cat=${encodeURIComponent(c.slug)}`;
+          return `
+            <a class="category-card" href="${UI.escapeHtml(href)}">
+              <div class="category-media">
+                <img src="${UI.escapeHtml(c.img || 'images/hero-pets.jpg')}" alt="${UI.escapeHtml(c.name)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='images/hero-pets.jpg'"/>
+                <span class="category-count">${cnt} ${UI.escapeHtml(suffix)}</span>
+              </div>
+              <div class="category-body">
+                <div>
+                  <h3>${UI.escapeHtml(c.name)}</h3>
+                  <p>${UI.escapeHtml(c.subtitle || 'Browse listings & inquire')}</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </span>
+              </div>
+            </a>
+          `;
+        }).join('');
       });
-      if (categoryEmpty) categoryEmpty.hidden = visible > 0;
-      if (searchClear) searchClear.hidden = query === '';
-    }
 
-    searchInput.addEventListener('input', filterCategories);
-    searchInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') {
-        e.preventDefault();
-        filterCategories();
-        categoriesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // Reviews loader (tries /api/reviews -> data/reviews.json)
+      let loadedReviews = [];
+      const revGrid = document.getElementById('reviewsGrid');
+      const revFilter = document.getElementById('rev-filter');
+      const lightbox = document.getElementById('lightboxModal');
+      const lightboxImg = document.getElementById('lightboxImg');
+
+      function openLightbox(src) {
+        lightboxImg.src = src;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
       }
-    });
-    if (searchClear) {
-      searchClear.addEventListener('click', () => {
-        searchInput.value = '';
-        filterCategories();
-        searchInput.focus();
-      });
-    }
-    if (categoryReset) {
-      categoryReset.addEventListener('click', () => {
-        searchInput.value = '';
-        filterCategories();
-      });
-    }
-
-    document.querySelectorAll('.social-placeholder').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        if (socialNote) {
-          socialNote.textContent = btn.dataset.social + ' profile link will be added soon. Reach us on Instagram or WhatsApp!';
-        }
-      });
-    });
-
-    // Google Business Profile reviews modal (never redirects away)
-    const reviewsModal = document.getElementById('reviews-modal');
-    const openReviews = document.getElementById('open-reviews');
-    const openReviewsTop = document.getElementById('open-reviews-top');
-    const closeReviews = document.getElementById('close-reviews');
-    const reviewsContent = document.getElementById('reviews-content');
-    const reviewsShowcaseGrid = document.getElementById('reviews-showcase-grid');
-    const reviewsAverage = document.getElementById('reviews-average');
-    const reviewsAverageStars = document.getElementById('reviews-average-stars');
-    const reviewsCount = document.getElementById('reviews-count');
-    const reviewsSummaryNote = document.getElementById('reviews-summary-note');
-    const reviewsStatus = document.getElementById('reviews-status');
-    const reviewsFilter = document.getElementById('reviews-filter');
-    const reviewsMore = document.getElementById('reviews-more');
-    const photoLightbox = document.getElementById('photo-lightbox');
-    const photoLightboxImg = document.getElementById('photo-lightbox-img');
-    const photoLightboxClose = document.getElementById('photo-lightbox-close');
-
-    // Exact public reviews & customer photos extracted verbatim from Google Maps listing
-    // (Balaji Pet Shop & Dog Kennel - Lucknow, 4.9/5 across 68 reviews).
-    const EMBEDDED_REVIEWS = [
-      {
-        reviewer: {
-          displayName: 'Abhijeet Jain',
-          meta: '7 reviews · 3 photos',
-          profilePhotoUrl: 'images/reviews/avatar_abhijeet.jpg'
-        },
-        starRating: 5,
-        relativeDate: '5 months ago',
-        comment: 'Had a great experience getting my 40 day old German Shepherd puppy from here. The puppy is healthy, active, has a beautiful coat, and settled in really well. You can tell he was well cared for before coming home.\n\nThe entire process was smooth, from the initial consultation to booking and pickup. I was originally planning to get a Golden Retriever, but since one wasn’t available, Chauhan Bhai patiently walked me through different options and helped me choose the perfect German Shepherd. The puppy I selected was ready for pickup the very next day.\n\nHe also included tonics, a food bowl, a collar, and starter food as complimentary gifts, which was a thoughtful touch and made the transition much easier.\n\nOverall, a genuine and trustworthy breeder. I highly recommend them to anyone looking for a healthy, well-raised puppy. Looking forward to bringing home more little fur friends from here in the future!',
-        photos: ['images/reviews/abhijeet_photo1.jpg'],
-        reviewReply: {
-          comment: 'I am so glad for your trust our service Nd thank you so much sir'
-        }
-      },
-      {
-        reviewer: {
-          displayName: 'Mr.Agarwal',
-          meta: '1 review · 1 photo',
-          profilePhotoUrl: 'images/reviews/avatar_agarwal.jpg'
-        },
-        starRating: 5,
-        relativeDate: '9 months ago',
-        comment: 'Absolutely thrilled with my recent hamster purchase from this pet shop! 🐹 This little golden hamster with its fluffy white patches and bright red eyes is the cutest pet ever—super healthy, active, and already loving its new home. The shop owner was super helpful, gave great care tips, and packaged everything safely. Fast delivery and the price was unbeatable for such quality.',
-        photos: ['images/reviews/agarwal_photo1.jpg'],
-        reviewReply: {
-          comment: 'Thank you so much sir for trusting our service 🙏🏻'
-        }
-      },
-      {
-        reviewer: {
-          displayName: 'Deshraj Sisodiya',
-          meta: 'Local Guide · 3 reviews · 24 photos',
-          profilePhotoUrl: 'images/reviews/avatar_deshraj.jpg'
-        },
-        starRating: 5,
-        relativeDate: '2 months ago',
-        comment: 'Best pet shop in India highly recommended',
-        photos: [
-          'images/reviews/deshraj_photo1.jpg',
-          'images/reviews/deshraj_photo2.jpg',
-          'images/reviews/deshraj_photo3.jpg',
-          'images/reviews/deshraj_photo4.jpg'
-        ],
-        reviewReply: {
-          comment: 'Thanks for trusting our pet service'
-        }
-      },
-      {
-        reviewer: {
-          displayName: 'Pankaj Kumar',
-          meta: '1 review',
-          profilePhotoUrl: 'images/reviews/avatar_pankaj.jpg'
-        },
-        starRating: 5,
-        relativeDate: '3 weeks ago',
-        comment: 'Best cat dog hamster rabbit and all pets bestest pet shop in lucknow and all over india',
-        photos: [],
-        reviewReply: {
-          comment: 'Thank you for trusting our service'
-        }
-      },
-      {
-        reviewer: {
-          displayName: 'Manas Mishra',
-          meta: '4 reviews · 1 photo',
-          profilePhotoUrl: 'images/reviews/avatar_manas.jpg'
-        },
-        starRating: 5,
-        relativeDate: '2 weeks ago',
-        comment: 'I bought a German Shepherd from him.prosess was smooth and pet is healthy and fit.',
-        photos: ['images/reviews/manas_photo1.jpg'],
-        reviewReply: {
-          comment: 'Thank you so much 😊'
-        }
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
       }
-    ];
+      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
-    const RATING_MAP = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
-    let reviewsNextPage = null;
-    let reviewsLoaded = EMBEDDED_REVIEWS.slice();
-    let reviewsBusy = false;
-    let liveAttempted = false;
-    let activeTrigger = openReviews;
+      function renderReviews() {
+        const val = revFilter.value;
+        const list = val === 'all' ? loadedReviews : loadedReviews.filter(r => Math.round(Number(r.rating)) === Number(val));
+        if (!list.length) {
+          revGrid.innerHTML = '<div class="empty-state glass"><h3>No reviews match this filter</h3><p>Select another star rating or check Google Maps for more feedback.</p></div>';
+          return;
+        }
+        revGrid.innerHTML = list.map(r => {
+          const initials = (r.author || 'C').trim().charAt(0).toUpperCase();
+          const avatarHtml = r.avatarUrl
+            ? `<img src="${UI.escapeHtml(r.avatarUrl)}" alt="${UI.escapeHtml(r.author)}" loading="lazy" onerror="this.parentElement.textContent='${UI.escapeHtml(initials)}'"/>`
+            : UI.escapeHtml(initials);
+          const photos = Array.isArray(r.images) ? r.images.filter(Boolean) : [];
+          return `
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-avatar">${avatarHtml}</div>
+                <div class="review-author">
+                  <strong>${UI.escapeHtml(r.author)}</strong>
+                  <span>${UI.escapeHtml(r.date || 'Verified Review')}${r.authorMeta ? ' · ' + UI.escapeHtml(r.authorMeta) : ''}</span>
+                </div>
+                <div class="stars-inline" aria-label="${Number(r.rating) || 5} out of 5 stars">${UI.renderStars(r.rating)}</div>
+              </div>
+              <span class="review-source-badge">${UI.escapeHtml(r.source || 'Google Maps')}</span>
+              <p class="review-text">${UI.escapeHtml(r.text)}</p>
+              ${photos.length ? `<div class="review-photos">${photos.map(src => `<img class="review-photo-thumb" src="${UI.escapeHtml(src)}" alt="Photo shared by ${UI.escapeHtml(r.author)}" loading="lazy"/>`).join('')}</div>` : ''}
+              ${r.reply ? `<div class="review-reply"><strong>Response from Balaji Pet Shop</strong>${UI.escapeHtml(r.reply)}</div>` : ''}
+            </article>
+          `;
+        }).join('');
 
-    function parseStarRating(value) {
-      if (typeof value === 'number' && Number.isFinite(value)) {
-        return Math.max(0, Math.min(5, Math.round(value)));
-      }
-      if (typeof value === 'string') {
-        const upper = value.trim().toUpperCase();
-        if (RATING_MAP[upper]) return RATING_MAP[upper];
-        const parsed = Number(upper);
-        if (Number.isFinite(parsed)) return Math.max(0, Math.min(5, Math.round(parsed)));
-      }
-      return 0;
-    }
-
-    function renderStarString(count) {
-      const filled = Math.max(0, Math.min(5, Math.round(count)));
-      return '★'.repeat(filled) + '☆'.repeat(5 - filled);
-    }
-
-    function safeText(value, fallback = '') {
-      return typeof value === 'string' && value.trim() ? value.trim() : fallback;
-    }
-
-    function openLightbox(src, alt) {
-      if (!photoLightbox || !photoLightboxImg) return;
-      photoLightboxImg.src = src;
-      photoLightboxImg.alt = alt || 'Customer uploaded review photo';
-      photoLightbox.classList.add('open');
-      photoLightbox.setAttribute('aria-hidden', 'false');
-      if (photoLightboxClose) photoLightboxClose.focus();
-    }
-
-    function closeLightbox() {
-      if (!photoLightbox) return;
-      photoLightbox.classList.remove('open');
-      photoLightbox.setAttribute('aria-hidden', 'true');
-      if (photoLightboxImg) photoLightboxImg.src = '';
-    }
-
-    function createReviewCard(review, index) {
-      const card = document.createElement('article');
-      card.className = 'review-card';
-      card.style.animationDelay = Math.min(index * 40, 280) + 'ms';
-
-      const top = document.createElement('div');
-      top.className = 'review-card-top';
-
-      const avatar = document.createElement('div');
-      avatar.className = 'review-avatar';
-      const reviewer = review.reviewer || {};
-      const author = safeText(reviewer.displayName, 'Google customer');
-      if (reviewer.profilePhotoUrl) {
-        const img = document.createElement('img');
-        img.src = reviewer.profilePhotoUrl;
-        img.alt = author;
-        img.loading = 'lazy';
-        img.referrerPolicy = 'no-referrer';
-        img.onerror = () => { avatar.textContent = author.charAt(0).toUpperCase(); };
-        avatar.append(img);
-      } else {
-        avatar.textContent = author.charAt(0).toUpperCase();
-      }
-
-      const who = document.createElement('div');
-      who.className = 'review-author';
-      const name = document.createElement('strong');
-      name.textContent = author;
-      const date = document.createElement('span');
-      const dateValue = review.createTime || review.updateTime;
-      const dateText = dateValue
-        ? new Date(dateValue).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
-        : safeText(review.relativeDate, 'Google review');
-      date.textContent = reviewer.meta ? dateText + ' · ' + reviewer.meta : dateText;
-      who.append(name, date);
-
-      const starCount = parseStarRating(review.starRating);
-      const stars = document.createElement('div');
-      stars.className = 'review-rating';
-      stars.textContent = renderStarString(starCount);
-      stars.setAttribute('aria-label', starCount + ' out of 5 stars');
-
-      top.append(avatar, who, stars);
-      card.append(top);
-
-      const body = document.createElement('p');
-      body.className = 'review-text';
-      body.style.whiteSpace = 'pre-line';
-      body.textContent = safeText(review.comment, 'This customer left a star rating without written comments.');
-      card.append(body);
-
-      if (Array.isArray(review.photos) && review.photos.length) {
-        const gallery = document.createElement('div');
-        gallery.className = 'review-photos';
-        review.photos.forEach((photoSrc, pIdx) => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'review-photo-btn';
-          btn.setAttribute('aria-label', 'View photo ' + (pIdx + 1) + ' from ' + author);
-          const pImg = document.createElement('img');
-          pImg.src = photoSrc;
-          pImg.alt = 'Customer photo from ' + author;
-          pImg.loading = 'lazy';
-          btn.append(pImg);
-          btn.addEventListener('click', () => openLightbox(photoSrc, 'Photo shared by ' + author));
-          gallery.append(btn);
+        revGrid.querySelectorAll('.review-photo-thumb').forEach(img => {
+          img.addEventListener('click', () => openLightbox(img.src));
         });
-        card.append(gallery);
       }
 
-      if (review.reviewReply && review.reviewReply.comment) {
-        const reply = document.createElement('div');
-        reply.className = 'review-reply';
-        const label = document.createElement('strong');
-        label.textContent = 'Response from the shop';
-        const replyText = document.createElement('span');
-        replyText.textContent = review.reviewReply.comment;
-        reply.append(label, replyText);
-        card.append(reply);
-      }
-
-      return card;
-    }
-
-    function renderShowcase() {
-      if (!reviewsShowcaseGrid) return;
-      reviewsShowcaseGrid.replaceChildren();
-      EMBEDDED_REVIEWS.forEach((review, idx) => {
-        reviewsShowcaseGrid.append(createReviewCard(review, idx));
-      });
-    }
-
-    function renderReviews() {
-      const selected = reviewsFilter.value;
-      const visible = selected === 'all'
-        ? reviewsLoaded
-        : reviewsLoaded.filter((r) => parseStarRating(r.starRating) === Number(selected));
-
-      reviewsContent.replaceChildren();
-      if (!visible.length) {
-        const empty = document.createElement('div');
-        empty.className = 'review-empty';
-        const strong = document.createElement('strong');
-        strong.textContent = 'No featured reviews with ' + selected + ' star' + (selected === '1' ? '' : 's') + ' loaded';
-        const span = document.createElement('span');
-        span.textContent = 'All 68 ratings (66× 5★, 1× 3★, 1× 1★) can be viewed on Google Maps.';
-        empty.append(strong, span);
-        reviewsContent.append(empty);
-        return;
-      }
-
-      visible.forEach((review, index) => {
-        reviewsContent.append(createReviewCard(review, index));
-      });
-      reviewsStatus.textContent = visible.length + ' review' + (visible.length === 1 ? '' : 's') + ' shown';
-    }
-
-    function showReviews(trigger) {
-      activeTrigger = trigger || openReviews;
-      reviewsModal.classList.add('open');
-      reviewsModal.setAttribute('aria-hidden', 'false');
-      document.body.classList.add('reviews-modal-open');
-      renderReviews();
-      closeReviews.focus();
-      if (!liveAttempted && window.location.protocol !== 'file:') {
-        liveAttempted = true;
-        tryUpgradeLiveReviews(false);
-      }
-    }
-
-    function hideReviews() {
-      reviewsModal.classList.remove('open');
-      reviewsModal.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('reviews-modal-open');
-      if (activeTrigger && typeof activeTrigger.focus === 'function') activeTrigger.focus();
-    }
-
-    // Silently upgrades to full live Google Business Profile API feed when Node.js server is running.
-    async function tryUpgradeLiveReviews(nextPage) {
-      if (reviewsBusy) return;
-      reviewsBusy = true;
-      if (nextPage) {
-        reviewsMore.disabled = true;
-        reviewsMore.textContent = 'Loading…';
-      }
-      try {
-        const url = new URL('/api/google-reviews', window.location.origin);
-        if (nextPage && reviewsNextPage) url.searchParams.set('pageToken', reviewsNextPage);
-        const response = await fetch(url.toString(), { headers: { Accept: 'application/json' } });
-        if (!response.ok) return;
-        const data = await response.json().catch(() => ({}));
-        if (!Array.isArray(data.reviews) || !data.reviews.length) return;
-        if (!nextPage) reviewsLoaded = [];
-        reviewsLoaded = reviewsLoaded.concat(data.reviews);
-        reviewsNextPage = data.nextPageToken || null;
-        if (typeof data.averageRating === 'number') {
-          reviewsAverage.textContent = data.averageRating.toFixed(1);
-          reviewsAverageStars.textContent = renderStarString(data.averageRating);
+      async function loadLocalReviews() {
+        const isGhPages = /\.github\.io$/i.test(location.hostname || '');
+        const urls = isGhPages ? ['data/reviews.json'] : ['/api/reviews', 'data/reviews.json'];
+        for (const url of urls) {
+          try {
+            const res = await fetch(url, { cache: 'no-store' });
+            if (res.ok) {
+              const data = await res.json();
+              if (data.summary) {
+                if (data.summary.rating) {
+                  document.getElementById('rev-avg').textContent = Number(data.summary.rating).toFixed(1);
+                  document.getElementById('hero-rating-num').textContent = Number(data.summary.rating).toFixed(1);
+                }
+                if (data.summary.reviewCountLabel) {
+                  document.getElementById('rev-summary-label').textContent = data.summary.reviewCountLabel;
+                }
+                if (data.summary.sourceNote) {
+                  document.getElementById('rev-source-note').textContent = data.summary.sourceNote;
+                }
+                if (data.summary.googleMapsUrl) {
+                  const link = document.getElementById('gmaps-reviews-link');
+                  if (link) link.href = data.summary.googleMapsUrl;
+                }
+                if (Array.isArray(data.summary.reviewTopics) && data.summary.reviewTopics.length) {
+                  document.getElementById('revTopics').innerHTML = data.summary.reviewTopics
+                    .map(t => `<span class="topic-chip">${UI.escapeHtml(t)}</span>`).join('');
+                }
+              }
+              if (Array.isArray(data.gallery) && data.gallery.length) {
+                const wrap = document.getElementById('shopGalleryWrap');
+                const gGrid = document.getElementById('shopGalleryGrid');
+                wrap.hidden = false;
+                gGrid.innerHTML = data.gallery.map(item => `
+                  <div class="shop-gallery-item">
+                    <img src="${UI.escapeHtml(item.src)}" alt="${UI.escapeHtml(item.alt || 'Balaji Pet Shop photo')}" loading="lazy"/>
+                  </div>
+                `).join('');
+                gGrid.querySelectorAll('img').forEach(img => {
+                  img.addEventListener('click', () => openLightbox(img.src));
+                });
+              }
+              loadedReviews = Array.isArray(data.reviews) ? data.reviews : [];
+              renderReviews();
+              return;
+            }
+          } catch {}
         }
-        if (typeof data.totalReviewCount === 'number') {
-          reviewsCount.textContent = data.totalReviewCount.toLocaleString() + ' Google reviews';
-          reviewsSummaryNote.textContent = 'Live feed from our verified Google Business Profile.';
-        }
-        reviewsMore.hidden = !reviewsNextPage;
         renderReviews();
-      } catch {
-        // Keep embedded verified Google Maps reviews displayed cleanly on static hosting.
-      } finally {
-        reviewsBusy = false;
-        reviewsMore.disabled = false;
-        reviewsMore.textContent = 'Load more reviews';
       }
-    }
 
-    renderShowcase();
-    renderReviews();
+      revFilter.addEventListener('change', renderReviews);
 
-    if (openReviews) openReviews.addEventListener('click', () => showReviews(openReviews));
-    if (openReviewsTop) openReviewsTop.addEventListener('click', () => showReviews(openReviewsTop));
-    if (closeReviews) closeReviews.addEventListener('click', hideReviews);
-    if (reviewsMore) reviewsMore.addEventListener('click', () => tryUpgradeLiveReviews(true));
-    if (reviewsFilter) reviewsFilter.addEventListener('change', renderReviews);
-    if (reviewsModal) reviewsModal.addEventListener('click', (e) => { if (e.target === reviewsModal) hideReviews(); });
-    if (photoLightboxClose) photoLightboxClose.addEventListener('click', closeLightbox);
-    if (photoLightbox) photoLightbox.addEventListener('click', (e) => { if (e.target === photoLightbox) closeLightbox(); });
+      document.getElementById('load-live-google-btn').addEventListener('click', async () => {
+        try {
+          const res = await fetch('/api/google-reviews');
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) {
+            UI.toast(data.error || 'Live Google API not configured yet. Showing saved reviews.', 'error');
+            return;
+          }
+          if (typeof data.averageRating === 'number') {
+            document.getElementById('rev-avg').textContent = data.averageRating.toFixed(1);
+          }
+          if (typeof data.totalReviewCount === 'number') {
+            document.getElementById('rev-summary-label').textContent = `${data.totalReviewCount} Google Reviews`;
+          }
+          const starMap = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
+          loadedReviews = (data.reviews || []).map(r => ({
+            author: r.reviewer?.displayName || 'Google Customer',
+            rating: Number(r.starRating) || starMap[r.starRating] || 5,
+            date: r.createTime ? new Date(r.createTime).toLocaleDateString('en-IN', { year: 'numeric', month: 'short' }) : 'Google Review',
+            source: 'Google Maps (Live)',
+            text: r.comment || 'Left a rating on Google Maps.',
+            images: [],
+            reply: r.reviewReply?.comment || ''
+          }));
+          renderReviews();
+          UI.toast('Synced live Google Maps reviews!', 'success');
+        } catch {
+          UI.toast('Could not reach /api/google-reviews backend.', 'error');
+        }
+      });
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key !== 'Escape') return;
-      if (photoLightbox && photoLightbox.classList.contains('open')) {
-        closeLightbox();
-        return;
+      // 2-second animated splash screen on opening the site
+      const splash = document.getElementById('splashLoader');
+      if (splash) {
+        document.body.style.overflow = 'hidden';
+        setTimeout(() => {
+          splash.classList.add('hide');
+          document.body.style.overflow = '';
+          setTimeout(() => splash.remove(), 500);
+        }, 2000);
       }
-      if (reviewsModal.classList.contains('open')) hideReviews();
-      setContactOpen(false);
-      setMenuOpen(false);
-      setSearchOpen(false);
-    });
-  })();
-</script>
+
+      loadLocalReviews();
+    })();
+  </script>
 </body>
 </html>

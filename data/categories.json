@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "dogs",
+    "name": "Dogs & Puppies",
+    "shortName": "Dogs",
+    "subtitle": "Healthy & family-friendly",
+    "href": "dogs.html",
+    "img": "images/Dogs/02_Golden_Retriever.jpg",
+    "countSuffix": "Breeds",
+    "builtIn": true
+  },
+  {
+    "slug": "cats",
+    "name": "Cats & Kittens",
+    "shortName": "Cats",
+    "subtitle": "Gentle & affectionate",
+    "href": "cats.html",
+    "img": "images/Cats/01_Persian_Cat.jpg",
+    "countSuffix": "Breeds",
+    "builtIn": true
+  },
+  {
+    "slug": "food",
+    "name": "Pet Food",
+    "shortName": "Food",
+    "subtitle": "Balanced daily nutrition",
+    "href": "food.html",
+    "img": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=700&q=80",
+    "countSuffix": "Items",
+    "builtIn": true
+  },
+  {
+    "slug": "accessories",
+    "name": "Accessories",
+    "shortName": "Accessories",
+    "subtitle": "Beds, toys, collars & more",
+    "href": "accessories.html",
+    "img": "https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=700&q=80",
+    "countSuffix": "Items",
+    "builtIn": true
+  }
+]

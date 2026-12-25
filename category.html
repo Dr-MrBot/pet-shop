@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#f4f7fb"/>
+  <meta name="description" content="Explore listings at Balaji Pet Shop &amp; Dog Kennel in Alambagh, Lucknow. Send an inquiry by WhatsApp or phone."/>
+  <title>Catalog | Balaji Pet Shop &amp; Dog Kennel — Lucknow</title>
+  <link rel="stylesheet" href="styles/theme.css"/>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <section class="catalog-hero">
+      <div>
+        <h1 id="catHeroTitle">Explore <em>Category</em></h1>
+        <p id="catHeroDesc">Browse available listings in Lucknow. Tap any card for full details or direct WhatsApp inquiry.</p>
+      </div>
+      <div class="catalog-hero-media">
+        <img id="catHeroImg" src="images/hero-pets.jpg" alt="Category showcase" decoding="async"/>
+      </div>
+    </section>
+
+    <section class="catalog-controls glass">
+      <div class="controls-top">
+        <div class="search-bar">
+          <svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input id="productSearch" type="search" placeholder="Search items..." aria-label="Search category items"/>
+        </div>
+        <span class="result-count" id="resultCount">Loading...</span>
+      </div>
+
+      <div class="filter-row" role="tablist" aria-label="Filter items">
+        <button type="button" class="chip active" data-filter="">All Items</button>
+        <button type="button" class="chip" data-filter="__favs__">Saved Favourites</button>
+      </div>
+    </section>
+
+    <section class="products-grid" id="productsGrid" aria-live="polite"></section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <div class="modal-overlay" id="inquiryOverlay" aria-hidden="true">
+    <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
+      <div class="modal-head">
+        <h2 id="inquiryTitle">Quick Inquiry</h2>
+        <button type="button" class="icon-btn" id="inquiryClose" aria-label="Close inquiry">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="alert alert-info" id="inquiryItem" style="font-weight:700;"></div>
+      <div class="field">
+        <label for="inquiryCustomer">Your Name (Optional)</label>
+        <input id="inquiryCustomer" type="text" placeholder="Enter your name"/>
+      </div>
+      <div class="field">
+        <label for="inquiryMessage">Inquiry Message</label>
+        <textarea id="inquiryMessage"></textarea>
+      </div>
+      <div class="two-col-actions">
+        <a class="btn btn-whatsapp" id="inquiryWhatsapp" href="https://wa.me/917755840778" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="btn btn-navy" href="tel:+917755840778">Call Now</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="scripts/icons.js"></script>
+  <script>
+    (async function () {
+      const UI = window.BalajiUI;
+      const params = new URLSearchParams(window.location.search);
+      const slug = (params.get('cat') || 'dogs').toLowerCase();
+      window.CATALOG_PAGE_CONFIG = { category: slug, page: 'category.html?cat=' + encodeURIComponent(slug) };
+
+      const cats = await UI.loadCategories();
+      const cat = cats.find(c => c.slug === slug);
+      if (cat) {
+        document.title = cat.name + ' | Balaji Pet Shop & Dog Kennel — Lucknow';
+        document.getElementById('catHeroTitle').innerHTML = UI.escapeHtml(cat.name);
+        document.getElementById('catHeroDesc').textContent = cat.subtitle || 'Browse listings and send a direct WhatsApp or phone inquiry.';
+        const heroImg = document.getElementById('catHeroImg');
+        heroImg.src = cat.img || 'images/hero-pets.jpg';
+        heroImg.alt = cat.name;
+      } else {
+        document.getElementById('catHeroTitle').textContent = 'Category Not Found';
+        document.getElementById('catHeroDesc').textContent = 'This category may have been removed by the admin.';
+      }
+    })();
+  </script>
+  <script src="scripts/catalog.js"></script>
+</body>
+</html>
