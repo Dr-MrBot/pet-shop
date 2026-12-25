@@ -23,10 +23,6 @@
       <h1 id="loginTitle">Admin Sign In</h1>
       <p class="auth-sub">Sign in to manage catalog listings, customer reviews, and your account password.</p>
 
-      <div id="ghPagesNotice" class="alert alert-info" hidden style="margin-bottom:14px;font-size:12.5px;line-height:1.5;">
-        <strong>GitHub Pages Mode:</strong> Sign-in works right in your browser using salted <strong>SHA-256 JSON storage</strong> (no database). Changes appear live in this browser, and you can export JSON files from the dashboard.
-      </div>
-
       <div id="loginAlert" class="alert alert-error" hidden></div>
 
       <form id="loginForm" novalidate>
@@ -45,10 +41,6 @@
 
         <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;margin-top:6px;">Sign In to Dashboard</button>
       </form>
-
-      <div class="alert alert-info" style="margin-top:18px;margin-bottom:0;font-size:12px;line-height:1.5;">
-        Credentials are verified server-side against a salted <strong>scrypt hash</strong> stored in <code>data/admin.json</code> (no database used).
-      </div>
     </section>
   </main>
 
@@ -60,10 +52,6 @@
       const API = window.BalajiStaticAPI;
       UI.mountHeader('');
       document.getElementById('authLogo').innerHTML = UI.ICONS.lock;
-
-      if (API.IS_STATIC) {
-        document.getElementById('ghPagesNotice').hidden = false;
-      }
 
       // Redirect immediately if already authenticated
       API.fetch('/api/admin/me', { credentials: 'same-origin' })
